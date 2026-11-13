@@ -1,0 +1,2483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>⚽ The Business of the World Cup: Pitch-Perfect Pronunciation 🏆</title>
+  
+  <!-- Modern Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      /* HIGNFY Television Studio Theme Palette */
+      --bg-dark: #080c16;          /* Dark studio background */
+      --bg-panel: #0f172a;         /* Dark slate panel cards */
+      --bg-card: #1e293b;          /* Medium dark control elements */
+      --bg-newsprint: #faf8f0;     /* Textured warm off-white newsprint paper */
+      
+      /* Studio Accent Colors */
+      --hignfy-blue: #1e3a8a;      /* Deep royal blue */
+      --hignfy-cyan: #0ea5e9;      /* Glowing neon cyan */
+      --hignfy-gold: #f59e0b;      /* Studio spotlights yellow/gold */
+      --hignfy-crimson: #dc2626;   /* Rich red print/buzzer */
+      
+      --accent-green: #15803d;     /* Solid green success */
+      --accent-gold: #b45309;      /* Warm rich brown/gold */
+      --accent-cyan: #0369a1;      /* Deep sky blue */
+      --accent-pink: #be185d;      /* Dark pink */
+      --accent-blue: #1d4ed8;      /* Deep blue */
+      
+      --text-main: #f1f5f9;        /* Light grey for UI labels */
+      --text-muted: #94a3b8;       /* Slate grey for secondary UI labels */
+      --text-dark: #111827;        /* Near black for readability on newsprint */
+      --text-highlight: #dc2626;   /* Highlight red */
+      
+      --font-outfit: 'Outfit', sans-serif;
+      --font-inter: 'Inter', sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+      --transition-smooth: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--font-inter);
+      background-color: var(--bg-dark);
+      background-image: 
+        radial-gradient(at 10% 10%, rgba(14, 165, 233, 0.06) 0px, transparent 40%),
+        radial-gradient(at 90% 90%, rgba(245, 158, 11, 0.05) 0px, transparent 40%),
+        radial-gradient(at 50% 50%, rgba(8, 12, 22, 0.95) 0px, transparent 100%);
+      color: var(--text-main);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      padding: 1.5rem;
+      overflow-x: hidden;
+    }
+
+    .master-container {
+      width: 100%;
+      max-width: 1400px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+      flex-grow: 1;
+    }
+
+    /* Studio Header Panel */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.25rem 2rem;
+      background: var(--bg-panel);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-bottom: 3px solid var(--hignfy-gold);
+      border-radius: 8px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    }
+
+    .brand-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+    }
+
+    /* HIGNFY Styled Custom Logo */
+    .hignfy-logo {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      margin-bottom: 0.4rem;
+    }
+
+    .logo-block-yellow {
+      background: var(--hignfy-gold);
+      color: #000000;
+      font-family: var(--font-outfit);
+      font-weight: 900;
+      font-size: 0.75rem;
+      letter-spacing: 0.15em;
+      padding: 0.15rem 0.5rem;
+      border-radius: 2px;
+      width: fit-content;
+      line-height: 1;
+      text-transform: uppercase;
+    }
+
+    .logo-text-serif {
+      color: #ffffff;
+      font-family: 'Georgia', Times, serif;
+      font-weight: 900;
+      font-size: 2rem;
+      letter-spacing: -0.01em;
+      line-height: 1.1;
+      text-transform: uppercase;
+    }
+
+    header h1 {
+      font-family: var(--font-outfit);
+      font-size: 1.4rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: #ffffff;
+      margin-top: 0.25rem;
+    }
+
+    header p {
+      color: var(--text-muted);
+      font-size: 0.85rem;
+    }
+
+    .header-controls {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .voice-setting-box {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+    }
+
+    .setting-label {
+      font-size: 0.65rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .select-wrapper {
+      position: relative;
+    }
+
+    select {
+      background: #090d16;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      color: var(--text-main);
+      padding: 0.5rem 2.2rem 0.5rem 1rem;
+      border-radius: 6px;
+      font-family: var(--font-inter);
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      appearance: none;
+      outline: none;
+      transition: var(--transition-smooth);
+    }
+
+    select:focus {
+      border-color: var(--hignfy-cyan);
+      box-shadow: 0 0 10px rgba(14, 165, 233, 0.2);
+    }
+
+    .select-wrapper::after {
+      content: '▼';
+      font-size: 0.6rem;
+      color: var(--text-muted);
+      position: absolute;
+      right: 0.75rem;
+      top: 50%;
+      transform: translateY(-50%);
+      pointer-events: none;
+    }
+
+    /* Television Panel tab console Switcher */
+    .tab-nav {
+      display: flex;
+      gap: 0.4rem;
+      padding: 0.35rem;
+      background: var(--bg-panel);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 8px;
+      align-self: center;
+      overflow-x: auto;
+      max-width: 100%;
+    }
+
+    .tab-btn {
+      background: transparent;
+      border: 1px solid transparent;
+      padding: 0.65rem 1.25rem;
+      font-family: var(--font-outfit);
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      cursor: pointer;
+      border-radius: 6px;
+      transition: var(--transition-smooth);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      white-space: nowrap;
+    }
+
+    .tab-btn:hover {
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    .tab-btn.active {
+      color: var(--hignfy-cyan);
+      background: rgba(14, 165, 233, 0.06);
+      border: 1px solid rgba(14, 165, 233, 0.25);
+      box-shadow: 0 2px 8px rgba(14, 165, 233, 0.1);
+    }
+
+    /* Main Tab Content Panes */
+    .tab-content {
+      position: relative;
+      flex-grow: 1;
+      width: 100%;
+    }
+
+    .tab-pane {
+      display: none;
+      opacity: 0;
+      transform: translateY(8px);
+      transition: opacity 0.3s ease, transform 0.3s ease;
+      width: 100%;
+    }
+
+    .tab-pane.active {
+      display: flex;
+      flex-direction: column;
+      opacity: 1;
+      transform: translateY(0);
+      gap: 1.25rem;
+    }
+
+    /* Dark Panel Cards representing TV console slots */
+    .glass-card {
+      background: var(--bg-panel);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 8px;
+      padding: 1.5rem;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+      transition: var(--transition-smooth);
+      position: relative;
+    }
+
+    .glass-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background: var(--hignfy-cyan);
+      border-top-left-radius: 8px;
+      border-top-right-radius: 8px;
+    }
+
+    .glass-card:hover {
+      border-color: rgba(255, 255, 255, 0.15);
+    }
+
+    .card-title {
+      font-family: var(--font-outfit);
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--hignfy-gold);
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      padding-bottom: 0.5rem;
+    }
+
+    .card-title span {
+      color: #ffffff;
+    }
+
+    /* Timetable / Roadmap Grid */
+    .roadmap-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.8fr;
+      gap: 1.25rem;
+      align-items: stretch;
+    }
+
+    .welcome-banner {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      justify-content: center;
+      background: linear-gradient(135deg, #0e1629 0%, #080c16 100%);
+      border-left: 3px solid var(--hignfy-cyan);
+    }
+
+    .welcome-banner::before {
+      display: none;
+    }
+
+    .welcome-banner h2 {
+      font-family: var(--font-outfit);
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--hignfy-cyan);
+    }
+
+    .welcome-banner p {
+      font-size: 0.95rem;
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    .welcome-banner strong {
+      color: var(--hignfy-gold);
+    }
+
+    .syllabus-roadmap {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .roadmap-step {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+      padding: 1rem;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      cursor: pointer;
+      transition: var(--transition-smooth);
+    }
+
+    .roadmap-step:hover {
+      background: rgba(255, 255, 255, 0.04);
+      border-color: var(--hignfy-cyan);
+      transform: translateX(4px);
+    }
+
+    .step-num {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.04);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-outfit);
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      transition: var(--transition-smooth);
+      flex-shrink: 0;
+    }
+
+    .roadmap-step:hover .step-num {
+      background: var(--hignfy-cyan);
+      color: #000000;
+      border-color: var(--hignfy-cyan);
+      box-shadow: 0 0 8px rgba(14, 165, 233, 0.4);
+    }
+
+    .step-info {
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+      overflow: hidden;
+    }
+
+    .step-header-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .step-info h4 {
+      font-family: var(--font-outfit);
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: #ffffff;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .step-badge {
+      font-size: 0.65rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 0.15rem 0.5rem;
+      border-radius: 4px;
+      flex-shrink: 0;
+    }
+
+    .badge-green { background: rgba(21, 128, 61, 0.2); color: #4ade80; }
+    .badge-gold { background: rgba(245, 158, 11, 0.15); color: #f59e0b; }
+    .badge-blue { background: rgba(14, 165, 233, 0.15); color: #38bdf8; }
+
+    /* Drills & Vocab Card Grid */
+    .vocab-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.25rem;
+    }
+
+    .vocab-section-title {
+      font-family: var(--font-outfit);
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 0.85rem;
+      padding-bottom: 0.25rem;
+      border-bottom: 1px dashed rgba(255, 255, 255, 0.08);
+    }
+
+    .drill-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    /* Drills Card Styled as physical Broadsheet newspaper clipboards */
+    .drill-card {
+      background: var(--bg-newsprint);
+      border: 1px solid #dcdad0;
+      border-radius: 4px;
+      padding: 0.85rem 1.15rem;
+      cursor: pointer;
+      color: var(--text-dark);
+      transition: var(--transition-smooth);
+      box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+      position: relative;
+    }
+
+    .drill-card:hover {
+      background: #fdfcf7;
+      border-color: #c2c0b0;
+    }
+
+    .drill-card.expanded {
+      background: #faf8f0;
+      border-color: var(--hignfy-cyan);
+      box-shadow: 4px 4px 12px rgba(0,0,0,0.15);
+    }
+
+    .drill-main-line {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .drill-word-container {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .drill-word {
+      font-family: 'Georgia', Times, serif;
+      font-weight: 900;
+      font-size: 1.15rem;
+      color: var(--text-dark);
+    }
+
+    .drill-ipa {
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--hignfy-crimson);
+      background: rgba(220, 38, 38, 0.05);
+      padding: 0.15rem 0.5rem;
+      border-radius: 4px;
+      border: 1px solid rgba(220, 38, 38, 0.2);
+    }
+
+    .drill-pair-connector {
+      font-size: 0.8rem;
+      color: #6b7280;
+      font-style: italic;
+    }
+
+    .speaker-btn-row {
+      display: flex;
+      gap: 0.5rem;
+    }
+
+    .btn-audio-circle {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      color: var(--text-dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 0.8rem;
+      transition: var(--transition-smooth);
+    }
+
+    .btn-audio-circle:hover {
+      background: var(--hignfy-cyan);
+      color: #000000;
+      border-color: var(--hignfy-cyan);
+      box-shadow: 0 2px 6px rgba(14, 165, 233, 0.3);
+    }
+
+    .reveal-details {
+      max-height: 0;
+      overflow: hidden;
+      opacity: 0;
+      transition: max-height 0.3s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.2s ease;
+    }
+
+    .drill-card.expanded .reveal-details {
+      max-height: 250px;
+      opacity: 1;
+      margin-top: 0.85rem;
+      padding-top: 0.85rem;
+      border-top: 1px dashed #dcdad0;
+    }
+
+    .guide-box {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      font-size: 0.85rem;
+      line-height: 1.45;
+    }
+
+    .guide-section {
+      padding: 0.75rem;
+      border-radius: 4px;
+    }
+
+    .guide-section.listening {
+      background: #fef3c7; /* Soft yellow news cutout */
+      border-left: 3px solid var(--accent-gold);
+    }
+
+    .guide-section.listening strong {
+      color: var(--accent-gold);
+      display: block;
+      margin-bottom: 0.25rem;
+    }
+
+    .guide-section.correction {
+      background: #dcfce7; /* Soft green news cutout */
+      border-left: 3px solid var(--accent-green);
+    }
+
+    .guide-section.correction strong {
+      color: var(--accent-green);
+      display: block;
+      margin-bottom: 0.25rem;
+    }
+
+    /* Broadcaster Commentary Challenge Layout */
+    .commentary-layout {
+      display: grid;
+      grid-template-columns: 1.9fr 1.1fr;
+      gap: 1.25rem;
+    }
+
+    .commentary-board {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .board-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      padding-bottom: 0.85rem;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .view-toggles {
+      display: flex;
+      background: #0f172a;
+      padding: 0.2rem;
+      border-radius: 6px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .btn-toggle {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      padding: 0.45rem 1rem;
+      font-size: 0.8rem;
+      font-family: var(--font-outfit);
+      font-weight: 700;
+      cursor: pointer;
+      border-radius: 4px;
+      transition: var(--transition-smooth);
+    }
+
+    .btn-toggle.active {
+      background: var(--bg-card);
+      color: var(--hignfy-cyan);
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
+      border: 1px solid rgba(255,255,255,0.05);
+    }
+
+    /* Script block styled as a warm news sheet clippings board */
+    .commentary-text-area {
+      font-size: 1.2rem;
+      line-height: 1.85;
+      font-family: 'Georgia', Times, serif;
+      color: var(--text-dark);
+      padding: 1.5rem;
+      border-radius: 4px;
+      background: var(--bg-newsprint);
+      border: 2px double #cbd5e1;
+      max-height: 380px;
+      overflow-y: auto;
+      letter-spacing: 0.01em;
+      white-space: pre-wrap;
+      box-shadow: inset 0 0 10px rgba(0,0,0,0.05);
+    }
+
+    /* Audio Playback control panel */
+    .playback-controls {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #0b0f19;
+      padding: 0.85rem 1.25rem;
+      border-radius: 6px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .control-buttons {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+    }
+
+    .btn-audio {
+      background: var(--hignfy-gold);
+      border: 1px solid var(--hignfy-gold);
+      color: #000000;
+      padding: 0.55rem 1.25rem;
+      font-family: var(--font-outfit);
+      font-size: 0.85rem;
+      font-weight: 800;
+      cursor: pointer;
+      border-radius: 4px;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      transition: var(--transition-smooth);
+    }
+
+    .btn-audio:hover {
+      background: #ffffff;
+      border-color: #ffffff;
+      box-shadow: 0 2px 8px rgba(245, 158, 11, 0.3);
+    }
+
+    .btn-audio.btn-stop {
+      background: transparent;
+      border: 1px solid var(--hignfy-crimson);
+      color: var(--hignfy-crimson);
+    }
+
+    .btn-audio.btn-stop:hover {
+      background: rgba(220, 38, 38, 0.1);
+    }
+
+    .slider-group {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .slider-label {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+
+    .speed-slider {
+      appearance: none;
+      background: #1e293b;
+      height: 6px;
+      border-radius: 3px;
+      width: 100px;
+      outline: none;
+      cursor: pointer;
+    }
+
+    .speed-slider::-webkit-slider-thumb {
+      appearance: none;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: var(--hignfy-cyan);
+    }
+
+    .speed-val {
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--hignfy-cyan);
+      width: 32px;
+      font-weight: bold;
+    }
+
+    /* Legends & Markups */
+    .markup-legend {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.65rem;
+      padding: 1rem;
+      background: rgba(255, 255, 255, 0.01);
+      border-radius: 6px;
+      border: 1px dashed rgba(255, 255, 255, 0.1);
+    }
+
+    .legend-item {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.8rem;
+      color: var(--text-main);
+      line-height: 1.4;
+    }
+
+    .legend-indicator {
+      padding: 0.15rem 0.4rem;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 0.75rem;
+      flex-shrink: 0;
+    }
+
+    /* Styling marked text in commentary challenge (red/blue hand editor corrections) */
+    .silent-r {
+      text-decoration: line-through;
+      color: #b45309; /* Reddish brown ink */
+      font-weight: 700;
+    }
+
+    .broad-a {
+      color: #1d4ed8; /* Blue editor ink */
+      font-weight: 700;
+      border-bottom: 2px dotted #1d4ed8;
+      position: relative;
+    }
+
+    .broad-a::after {
+      content: '/ɑː/';
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
+      color: #1d4ed8;
+      position: absolute;
+      top: -1.2rem;
+      left: 50%;
+      transform: translateX(-50%);
+      opacity: 0;
+      transition: var(--transition-smooth);
+    }
+
+    .view-rp .broad-a::after {
+      opacity: 1;
+    }
+
+    .crisp-t {
+      color: #15803d; /* Green editor ink */
+      font-weight: 700;
+    }
+
+    /* Connected Speech markup styles */
+    .mark-link {
+      border-bottom: 2px double #0891b2; /* Cyan link marker */
+      color: #0891b2;
+      font-weight: 700;
+    }
+
+    .mark-blend {
+      color: #be185d; /* Pink marker */
+      font-weight: 700;
+      position: relative;
+    }
+
+    .mark-weak {
+      color: #6d28d9; /* Violet marker */
+      font-style: italic;
+    }
+
+    .mark-weak::after {
+      content: '(ə)';
+      font-size: 0.7rem;
+      font-family: var(--font-mono);
+      vertical-align: super;
+      margin-left: 0.1rem;
+    }
+
+    .mark-elide {
+      text-decoration: line-through;
+      color: #15803d;
+      font-weight: 700;
+      opacity: 0.8;
+    }
+
+    /* Switch off markup in standard view */
+    .view-std .silent-r { text-decoration: none; color: inherit; font-weight: inherit; }
+    .view-std .broad-a { color: inherit; font-weight: inherit; border: none; }
+    .view-std .crisp-t { color: inherit; font-weight: inherit; }
+    .view-std .mark-link { border: none; color: inherit; font-weight: inherit; }
+    .view-std .mark-blend { color: inherit; font-weight: inherit; }
+    .view-std .mark-weak { color: inherit; font-style: normal; }
+    .view-std .mark-weak::after { display: none; }
+    .view-std .mark-elide { text-decoration: none; color: inherit; opacity: 1; font-weight: inherit; }
+
+    /* Switch off connected markup in RP view */
+    .view-rp .mark-link { border: none; color: inherit; font-weight: inherit; }
+    .view-rp .mark-blend { color: inherit; font-weight: inherit; }
+    .view-rp .mark-weak { color: inherit; font-style: normal; }
+    .view-rp .mark-weak::after { display: none; }
+    .view-rp .mark-elide { text-decoration: none; color: inherit; opacity: 1; font-weight: inherit; }
+
+    /* Switch off RP markup in Connected view */
+    .view-connect .silent-r { text-decoration: none; color: inherit; font-weight: inherit; }
+    .view-connect .broad-a { color: inherit; font-weight: inherit; border: none; }
+    .view-connect .crisp-t { color: inherit; font-weight: inherit; }
+
+    /* News Cards CSS - TV Monitors Grid */
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.25rem;
+      margin-top: 1rem;
+    }
+
+    .card-container {
+      perspective: 1000px;
+      height: 260px;
+      cursor: pointer;
+    }
+
+    .news-card-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transition: transform 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.2);
+      transform-style: preserve-3d;
+    }
+
+    .card-container.flipped .news-card-inner {
+      transform: rotateY(180deg);
+    }
+
+    .card-front, .card-back {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      backface-visibility: hidden;
+      border-radius: 6px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 1.25rem;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    /* Front: Glowing CRT Television Screen */
+    .card-front {
+      background-color: #0c1527;
+      background-image: 
+        linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), 
+        linear-gradient(90deg, rgba(14, 165, 233, 0.05), rgba(245, 158, 11, 0.02), rgba(14, 165, 233, 0.05));
+      background-size: 100% 4px, 6px 100%;
+      border: 3px solid #1e293b;
+      border-top-color: var(--hignfy-gold);
+      border-bottom-color: var(--hignfy-gold);
+      color: var(--hignfy-cyan);
+      font-family: var(--font-outfit);
+      font-size: 3.5rem;
+      font-weight: 900;
+      text-shadow: 0 0 10px rgba(14, 165, 233, 0.6);
+      transition: var(--transition-smooth);
+    }
+
+    .card-front::after {
+      content: 'HIGNFY MONITOR';
+      font-size: 0.6rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      color: var(--text-muted);
+      position: absolute;
+      bottom: 0.85rem;
+      text-shadow: none;
+    }
+
+    .card-front:hover {
+      border-color: var(--hignfy-cyan);
+      box-shadow: 0 0 15px rgba(14, 165, 233, 0.4);
+      transform: translateY(-4px);
+    }
+
+    /* Back: Broadsheet Newspaper clipping sheet */
+    .card-back {
+      background: var(--bg-newsprint);
+      color: var(--text-dark);
+      transform: rotateY(180deg);
+      align-items: stretch;
+      justify-content: space-between;
+      gap: 0.4rem;
+      font-size: 0.85rem;
+      border: 1px solid #dcdad0;
+      border-top: 6px solid var(--hignfy-crimson);
+      box-shadow: 2px 2px 10px rgba(0,0,0,0.15);
+    }
+
+    .card-back h4 {
+      font-family: 'Georgia', Times, serif;
+      font-size: 1.05rem;
+      font-weight: 900;
+      color: var(--text-dark);
+      line-height: 1.3;
+      margin-bottom: 0.25rem;
+      border-bottom: 2px double #cbd5e1;
+      padding-bottom: 0.25rem;
+    }
+
+    .card-back-text {
+      color: #2b2b2b;
+      font-size: 0.82rem;
+      line-height: 1.45;
+      overflow-y: auto;
+      flex-grow: 1;
+      margin-bottom: 0.25rem;
+    }
+
+    .card-back-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: auto;
+      padding-top: 0.5rem;
+      border-top: 1px dashed #c2c0b0;
+    }
+
+    .card-target-sound {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: #ffffff;
+      background: var(--hignfy-blue);
+      padding: 0.15rem 0.5rem;
+      border-radius: 4px;
+      font-weight: bold;
+    }
+
+    /* Vocal Tract & Voice Recorder Layout */
+    .practice-lab-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 1.25rem;
+    }
+
+    .svg-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .vocal-tract-svg {
+      width: 100%;
+      max-height: 280px;
+      background: #0b0f19;
+      border-radius: 6px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 10px;
+    }
+
+    .articulator {
+      fill: none;
+      stroke: #475569;
+      stroke-width: 5;
+      stroke-linecap: round;
+      transition: var(--transition-smooth);
+    }
+
+    .articulator-fill {
+      fill: rgba(71, 85, 105, 0.1);
+      stroke: #475569;
+      stroke-width: 2;
+      stroke-linecap: round;
+      transition: var(--transition-smooth);
+    }
+
+    svg .active[data-part="lips"] { stroke: #ef4444; filter: drop-shadow(0 0 6px rgba(239,68,68,0.7)); }
+    svg .active[data-part="teeth"] { stroke: #f1f5f9; filter: drop-shadow(0 0 6px rgba(241,245,249,0.7)); }
+    svg .active[data-part="alveolar"] { stroke: var(--hignfy-cyan); filter: drop-shadow(0 0 6px rgba(14,165,233,0.7)); }
+    svg .active[data-part="palate"] { stroke: var(--hignfy-gold); filter: drop-shadow(0 0 6px rgba(245,158,11,0.7)); }
+    svg .active[data-part="velum"] { stroke: #ec4899; filter: drop-shadow(0 0 6px rgba(236,72,153,0.7)); }
+    svg .active[data-part="tongue-tip"] { stroke: #f97316; filter: drop-shadow(0 0 6px rgba(249,115,22,0.7)); }
+    svg .active[data-part="tongue-body"] { stroke: #ef4444; fill: rgba(239, 68, 68, 0.15); filter: drop-shadow(0 0 6px rgba(239,68,68,0.7)); }
+    svg .active[data-part="throat"] { stroke: var(--hignfy-cyan); filter: drop-shadow(0 0 6px rgba(14,165,233,0.7)); }
+
+    .legend-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0.5rem;
+      width: 100%;
+      margin-top: 1rem;
+      font-size: 0.72rem;
+    }
+
+    .legend-item-vocal {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.4rem;
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      border-radius: 4px;
+      cursor: pointer;
+      transition: var(--transition-smooth);
+      text-align: center;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .legend-item-vocal:hover { background: rgba(255, 255, 255, 0.04); color: #ffffff; }
+    .legend-item-vocal.active { background: rgba(255, 255, 255, 0.08); font-weight: bold; border-color: rgba(255, 255, 255, 0.15); color: #ffffff; }
+    .legend-item-vocal.lips { border-left: 3px solid #ef4444; }
+    .legend-item-vocal.teeth { border-left: 3px solid #f1f5f9; }
+    .legend-item-vocal.alveolar { border-left: 3px solid var(--hignfy-cyan); }
+    .legend-item-vocal.palate { border-left: 3px solid var(--hignfy-gold); }
+    .legend-item-vocal.velum { border-left: 3px solid #ec4899; }
+    .legend-item-vocal.tongue-tip { border-left: 3px solid #f97316; }
+    .legend-item-vocal.tongue-body { border-left: 3px solid #ef4444; }
+    .legend-item-vocal.throat { border-left: 3px solid var(--hignfy-cyan); }
+
+    .legend-info-box {
+      margin-top: 0.85rem;
+      font-size: 0.82rem;
+      line-height: 1.5;
+      background: #0b0f19;
+      border-radius: 4px;
+      padding: 0.75rem 1rem;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      width: 100%;
+      min-height: 65px;
+      color: var(--text-main);
+    }
+
+    /* Voice Recorder Styles */
+    .recorder-widget {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      height: 100%;
+      justify-content: space-between;
+    }
+
+    .canvas-container {
+      position: relative;
+      width: 100%;
+      height: 140px;
+      background: #030712;
+      border-radius: 6px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    #waveform-canvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .recorder-controls {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #0b0f19;
+      padding: 0.85rem 1.25rem;
+      border-radius: 6px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      gap: 1rem;
+    }
+
+    .btn-record {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(220, 38, 38, 0.15);
+      border: 1px solid rgba(220, 38, 38, 0.3);
+      color: #fca5a5;
+      padding: 0.55rem 1.25rem;
+      font-family: var(--font-outfit);
+      font-weight: 700;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: var(--transition-smooth);
+    }
+
+    .btn-record:hover {
+      background: rgba(220, 38, 38, 0.25);
+    }
+
+    .btn-record.recording {
+      background: #dc2626;
+      color: white;
+      border-color: #dc2626;
+      animation: recordPulse 1.5s infinite;
+    }
+
+    .pulse-dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #dc2626;
+    }
+
+    .btn-record.recording .pulse-dot {
+      background: white;
+    }
+
+    @keyframes recordPulse {
+      0% { box-shadow: 0 0 0 0 rgba(220, 38, 38, 0.7); }
+      70% { box-shadow: 0 0 0 10px rgba(220, 38, 38, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(220, 38, 38, 0); }
+    }
+
+    .rec-time {
+      font-family: var(--font-mono);
+      font-size: 1rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    /* Teacher's Notes & Guide Tab Layout */
+    .guide-tab-layout {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 1.25rem;
+    }
+
+    .notes-box {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .notes-textarea {
+      width: 100%;
+      height: 180px;
+      background: #0b0f19;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 6px;
+      padding: 1rem;
+      color: var(--text-main);
+      font-family: var(--font-inter);
+      font-size: 0.9rem;
+      line-height: 1.5;
+      resize: none;
+      outline: none;
+      transition: var(--transition-smooth);
+    }
+
+    .notes-textarea:focus {
+      border-color: var(--hignfy-cyan);
+      box-shadow: 0 0 6px rgba(14, 165, 233, 0.1);
+    }
+
+    .homework-item {
+      display: flex;
+      gap: 0.75rem;
+      align-items: flex-start;
+      margin-bottom: 0.65rem;
+      font-size: 0.88rem;
+      line-height: 1.45;
+      color: var(--text-main);
+    }
+
+    .homework-item input[type="checkbox"] {
+      margin-top: 3px;
+      cursor: pointer;
+      accent-color: var(--hignfy-cyan);
+    }
+
+    .video-card {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      background: rgba(220, 38, 38, 0.05);
+      border: 1px dashed rgba(220, 38, 38, 0.25);
+      border-radius: 6px;
+      padding: 1rem;
+      text-decoration: none;
+      color: inherit;
+      margin-top: 1rem;
+      transition: var(--transition-smooth);
+    }
+
+    .video-card:hover {
+      background: rgba(220, 38, 38, 0.08);
+      border-color: rgba(220, 38, 38, 0.4);
+    }
+
+    .video-play-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--hignfy-gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #000000;
+      font-size: 1rem;
+      flex-shrink: 0;
+      font-weight: 800;
+    }
+
+    .video-info h5 {
+      font-family: var(--font-outfit);
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .video-info p {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .dc-callout {
+      background: rgba(245, 158, 11, 0.1);
+      border-left: 4px solid var(--hignfy-gold);
+      border-radius: 6px;
+      padding: 1rem;
+      font-size: 0.88rem;
+      line-height: 1.5;
+      color: var(--text-main);
+      border-top: 1px solid rgba(245, 158, 11, 0.15);
+      border-bottom: 1px solid rgba(245, 158, 11, 0.15);
+      border-right: 1px solid rgba(245, 158, 11, 0.15);
+    }
+
+    .dc-callout strong {
+      color: var(--hignfy-gold);
+    }
+
+    /* Print styles */
+    @media print {
+      body {
+        background: white !important;
+        color: black !important;
+        padding: 0;
+      }
+      .master-container {
+        max-width: 100%;
+      }
+      header, .tab-nav, .playback-controls, .recorder-controls, .btn-toggle, .view-toggles, .legend-grid {
+        display: none !important;
+      }
+      .tab-pane {
+        display: block !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+      .glass-card {
+        border: none !important;
+        background: transparent !important;
+        box-shadow: none !important;
+        padding: 1rem 0 !important;
+        page-break-inside: avoid;
+      }
+      .commentary-text-area {
+        background: #f1f5f9 !important;
+        color: black !important;
+        border: 1px solid #cbd5e1 !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="master-container">
+    <!-- HIGNFY Studio Header -->
+    <header>
+      <div class="brand-group">
+        <div class="hignfy-logo">
+          <span class="logo-block-yellow">HAVE I GOT</span>
+          <span class="logo-text-serif">NEWS FOR YOU</span>
+        </div>
+        <h1>The Business of the World Cup: Pitch-Perfect Pronunciation</h1>
+        <p>Interactive RP Accent & Connected Speech Guide for Vinh (Tutor Special Edition)</p>
+      </div>
+
+      <!-- Accent/Voice Selector -->
+      <div class="header-controls">
+        <div class="voice-setting-box">
+          <span class="setting-label">British RP Audio Engine</span>
+          <div class="select-wrapper">
+            <select id="voice-selector">
+              <option value="">Default OS British Voice</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Navigation Tabs -->
+    <nav class="tab-nav">
+      <button class="tab-btn active" data-tab="overview">
+        ⚽ Lesson Overview
+      </button>
+      <button class="tab-btn" data-tab="drills">
+        🗣️ Pronunciation Drills
+      </button>
+      <button class="tab-btn" data-tab="commentary">
+        🎙️ Broadcast Commentary
+      </button>
+      <button class="tab-btn" data-tab="news">
+        📰 Have I Got News
+      </button>
+      <button class="tab-btn" data-tab="lab">
+        👄 Vocal Tract Lab
+      </button>
+      <button class="tab-btn" data-tab="guide">
+        📖 Tutor Handbook
+      </button>
+    </nav>
+
+    <!-- Main Content Area -->
+    <div class="tab-content">
+      
+      <!-- TAB 1: Lesson Overview -->
+      <section class="tab-pane active" id="pane-overview">
+        <div class="roadmap-grid">
+          
+          <div class="glass-card welcome-banner">
+            <h2>Welcome to Vinh's Special Lesson!</h2>
+            <p>Today is a major milestone: the World Cup kicks off today! Vinh is a 30-year-old financial professional who loves business and sports. Let's capture that excitement to make pronunciation study fun and directly useful.</p>
+            <p>This interactive guide focuses on typical phonetic transfers for native Vietnamese speakers: releasing final stops (`/t, d, p, k/`), mastering plural/past tense clusters (`/ps, kts, rts, mz/`), and smoothing connected speech via linking and elision.</p>
+            <p><strong>Goal:</strong> Sound confident, fluid, and authoritative in both social sports chat and boardroom business presentations.</p>
+          </div>
+
+          <div class="glass-card syllabus-roadmap">
+            <h3 class="card-title">⚽ Timetable & Schedule (45 Minutes)</h3>
+            
+            <div class="roadmap-step" data-target-tab="drills">
+              <div class="step-num">01</div>
+              <div class="step-info">
+                <div class="step-header-row">
+                  <h4>Articulator Setup & Word Drills</h4>
+                  <span class="step-badge badge-green">Warm-up & Vocab (10 Min)</span>
+                </div>
+                <p>Physical awareness of mouth contacts. Practice 8 high-stakes World Cup Business terms and minimal pairs.</p>
+              </div>
+            </div>
+
+            <div class="roadmap-step" data-target-tab="commentary">
+              <div class="step-num">02</div>
+              <div class="step-info">
+                <div class="step-header-row">
+                  <h4>broadcaster Commentary Challenge</h4>
+                  <span class="step-badge badge-gold">RP Reading (10 Min)</span>
+                </div>
+                <p>Read a sports finance analysis in a classic RP accent. Toggle RP markings for broad As, silent Rs, and crisp endings.</p>
+              </div>
+            </div>
+
+            <div class="roadmap-step" data-target-tab="news">
+              <div class="step-num">03</div>
+              <div class="step-info">
+                <div class="step-header-row">
+                  <h4>Have I Got News Topics Board</h4>
+                  <span class="step-badge badge-green">Speaking Game (10 Min)</span>
+                </div>
+                <p>BBC-style interactive board. Vinh selects numbered cards (like Card 10) to reveal news topics with pronunciation targets and discussion questions.</p>
+              </div>
+            </div>
+
+            <div class="roadmap-step" data-target-tab="lab">
+              <div class="step-num">04</div>
+              <div class="step-info">
+                <div class="step-header-row">
+                  <h4>Vocal Tract & Recording Lab</h4>
+                  <span class="step-badge badge-blue">Interactive Practice (10 Min)</span>
+                </div>
+                <p>Click parts of the vocal tract to see details. Record Vinh's voice, analyze the wave, and compare with the British reference.</p>
+              </div>
+            </div>
+
+            <div class="roadmap-step" data-target-tab="guide">
+              <div class="step-num">05</div>
+              <div class="step-info">
+                <div class="step-header-row">
+                  <h4>Connected Dialogue & Review</h4>
+                  <span class="step-badge badge-green">Discussion (5 Min)</span>
+                </div>
+                <p>Practice a conversation about the investments surrounding the World Cup. Assign homework and save lesson notes.</p>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- TAB 2: Pronunciation Drills -->
+      <section class="tab-pane" id="pane-drills">
+        <div class="vocab-layout">
+          
+          <!-- Left: High Yield Vocabulary -->
+          <div class="glass-card">
+            <h3 class="vocab-section-title">⚽ World Cup Business Vocabulary</h3>
+            <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1rem;">Click a card to reveal target listening guides and physical correction cues.</p>
+            
+            <div class="drill-list" id="vocab-drill-list">
+              <!-- Dynamically populated -->
+            </div>
+          </div>
+
+          <!-- Right: Minimal Pairs & Sentence Practice -->
+          <div class="glass-card">
+            <h3 class="vocab-section-title">⚖️ Minimal Pairs & Sentences</h3>
+            <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1rem;">Contrast fortis (voiceless/clipped) vs lenis (voiced/stretched) final stops.</p>
+            
+            <div class="drill-list" id="pairs-drill-list">
+              <!-- Dynamically populated -->
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- TAB 3: Broadcast Commentary Challenge -->
+      <section class="tab-pane" id="pane-commentary">
+        <div class="commentary-layout">
+          
+          <!-- Commentary Text Board -->
+          <div class="glass-card commentary-board">
+            <div class="board-header">
+              <div>
+                <h3 style="font-family: var(--font-outfit); font-size: 1.35rem; color: var(--text-main);">🎙️ Broadcaster Commentary Box</h3>
+                <p style="font-size: 0.8rem; color: var(--text-muted);">Vinh acts as a sports business broadcaster for BBC. Practice with the text overlays below.</p>
+              </div>
+              <div class="view-toggles">
+                <button class="btn-toggle active" data-view="view-std">Standard</button>
+                <button class="btn-toggle" data-view="view-rp">RP Markers</button>
+                <button class="btn-toggle" data-view="view-connect">Connected Flow</button>
+              </div>
+            </div>
+
+            <!-- Interactive Text Pane -->
+            <div class="commentary-text-area view-std" id="commentary-text-pane">
+              <!-- Populated by JS with styled tags -->
+            </div>
+
+            <!-- Playback Panel -->
+            <div class="playback-controls">
+              <div class="control-buttons">
+                <button class="btn-audio" id="btn-play-commentary">
+                  <span>▶</span> Play Reference (RP)
+                </button>
+                <button class="btn-audio btn-stop" id="btn-stop-commentary" style="display: none;">
+                  <span>■</span> Stop
+                </button>
+              </div>
+              
+              <div class="slider-group">
+                <span class="slider-label">Pacing:</span>
+                <input type="range" class="speed-slider" id="speed-slider-commentary" min="0.5" max="1.5" step="0.1" value="0.9">
+                <span class="speed-val" id="speed-val-commentary">0.9x</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Commentary Sidebar & Rules -->
+          <div class="glass-card" style="display: flex; flex-direction: column; gap: 1rem;">
+            <h3 class="card-title">📖 Commentary <span>Accent Guides</span></h3>
+            <p style="font-size: 0.85rem; color: var(--text-muted);">Use the view toggles to highlight different phonological layers in the broadcast script.</p>
+            
+            <!-- RP Legend -->
+            <div class="markup-legend" id="legend-rp" style="display: none;">
+              <div class="legend-item">
+                <span class="legend-indicator" style="background: rgba(239, 68, 68, 0.15); color: #f87171; text-decoration: line-through;">ststa(r)ted</span>
+                <span><strong>Silent post-vocalic R:</strong> Do not pronounce 'r' after vowels. Keep the vowel pure and long.</span>
+              </div>
+              <div class="legend-item">
+                <span class="legend-indicator" style="background: rgba(56, 189, 248, 0.15); color: var(--accent-blue); border-bottom: 2px dotted var(--accent-blue);">ststa(r)ted</span>
+                <span><strong>Broad bath vowel /ɑː/:</strong> Open the mouth wide, like saying "ah" at the doctor.</span>
+              </div>
+              <div class="legend-item">
+                <span class="legend-indicator" style="background: rgba(0, 255, 135, 0.1); color: var(--accent-green); text-shadow: 0 0 6px rgba(0,255,135,0.2);">startet</span>
+                <span><strong>Released final stops:</strong> Do not swallow final plosives. Let a tiny puff of air escape.</span>
+              </div>
+            </div>
+
+            <!-- Connected Speech Legend -->
+            <div class="markup-legend" id="legend-connect" style="display: none;">
+              <div class="legend-item">
+                <span class="legend-indicator" style="background: rgba(0, 242, 254, 0.1); color: var(--accent-cyan); border-bottom: 2px double var(--accent-cyan);">kick_off</span>
+                <span><strong>Consonant-to-Vowel Link:</strong> Hop the final consonant onto the next vowel (e.g. "ki-koff").</span>
+              </div>
+              <div class="legend-item">
+                <span class="legend-indicator" style="background: rgba(255, 0, 127, 0.1); color: var(--accent-pink);">would_you</span>
+                <span><strong>Yod Blending:</strong> Merge /t/ or /d/ with /j/ of "you" to make /tʃ/ (ch) or /dʒ/ (j).</span>
+              </div>
+              <div class="legend-item">
+                <span class="legend-indicator" style="background: rgba(192, 132, 252, 0.1); color: #c084fc; font-style: italic;">to (ə)</span>
+                <span><strong>Weak Form schwa /ə/:</strong> Reduce unstressed vowels to a lazy, unstressed sigh sound.</span>
+              </div>
+              <div class="legend-item">
+                <span class="legend-indicator" style="background: rgba(0, 255, 135, 0.1); color: var(--accent-green); text-decoration: line-through;">las(t) night</span>
+                <span><strong>Consonant Elision:</strong> Omit /t/ or /d/ when trapped in consonant clusters before a consonant.</span>
+              </div>
+            </div>
+
+            <div class="dc-callout" style="margin-top: auto;">
+              <strong>Broadcaster Tip:</strong> Financial newscasters speak at a controlled pace (around 140-150 words per minute) to project confidence. Pacing down allows you to hit every final consonant cluster!
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- TAB 3.5: Have I Got News Topics Board -->
+      <section class="tab-pane" id="pane-news">
+        <div class="glass-card">
+          <h3 class="card-title">📰 Have I Got Pronunciation News For You <span>(BBC UK Style)</span></h3>
+          <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1.5rem;">
+            Click a card to flip it and reveal a non-political news topic. Vinh can read it out loud focusing on Received Pronunciation, listen to the audio guide, and discuss the prompt.
+          </p>
+          
+          <div class="news-grid" id="news-cards-grid">
+            <!-- 12 Cards dynamically populated by JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 4: Vocal Tract Lab & Recorder -->
+      <section class="tab-pane" id="pane-lab">
+        <div class="practice-lab-layout">
+          
+          <!-- Left: Vocal Tract SVG -->
+          <div class="glass-card svg-container">
+            <h3 class="card-title">👄 Vocal Tract Articulators</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.75rem;">Click an articulator or legend button to see physical guidance.</p>
+            
+            <svg viewBox="0 0 260 260" class="vocal-tract-svg" id="vocal-tract">
+              <!-- Throat back wall -->
+              <path id="part-throat" class="articulator" data-part="throat" d="M 180,80 L 180,220" />
+              <!-- Face reference outline -->
+              <path d="M 40,20 C 40,50 30,70 30,80 Q 20,90 20,100 C 35,105 35,110 30,115 C 25,120 20,122 20,128 C 20,134 35,136 30,142 C 25,148 15,150 18,158 C 20,166 35,170 30,185 C 25,200 20,210 20,230" fill="none" stroke="rgba(255,255,255,0.03)" stroke-width="2" />
+              
+              <!-- Lips -->
+              <path id="part-lips-upper" class="articulator" data-part="lips" d="M 60,95 C 70,95 78,97 82,105" />
+              <path id="part-lips-lower" class="articulator" data-part="lips" d="M 58,142 C 68,142 76,139 79,130" />
+              
+              <!-- Teeth -->
+              <path id="part-teeth" class="articulator" data-part="teeth" d="M 82,105 L 81,113 M 79,130 L 79,122" stroke-width="3" />
+              
+              <!-- Alveolar Ridge -->
+              <path id="part-alveolar" class="articulator" data-part="alveolar" d="M 82,105 C 92,105 100,101 106,92" />
+              
+              <!-- Hard Palate -->
+              <path id="part-palate" class="articulator" data-part="palate" d="M 106,92 C 115,80 135,80 150,92" />
+              
+              <!-- Soft Palate / Velum -->
+              <path id="part-velum" class="articulator" data-part="velum" d="M 150,92 C 160,102 165,112 162,125" />
+              
+              <!-- Tongue Tip -->
+              <path id="part-tongue-tip" class="articulator" data-part="tongue-tip" d="M 83,122 C 92,122 100,120 106,114" stroke-width="6" />
+              
+              <!-- Tongue Body -->
+              <path id="part-tongue-body" class="articulator-fill" data-part="tongue-body" d="M 106,114 C 120,107 145,112 155,140 C 162,160 162,185 158,195 L 122,195 C 126,180 122,150 106,140 Z" />
+              
+              <!-- Vocal folds area -->
+              <path class="articulator" data-part="throat" d="M 122,195 L 122,220" />
+              <path class="articulator" data-part="throat" d="M 158,195 L 158,220" />
+            </svg>
+
+            <div class="legend-grid">
+              <div class="legend-item-vocal lips" data-part="lips">Lips</div>
+              <div class="legend-item-vocal teeth" data-part="teeth">Teeth</div>
+              <div class="legend-item-vocal alveolar" data-part="alveolar">Alveolar</div>
+              <div class="legend-item-vocal palate" data-part="palate">H. Palate</div>
+              <div class="legend-item-vocal velum" data-part="velum">Velum</div>
+              <div class="legend-item-vocal tongue-tip" data-part="tongue-tip">T. Tip</div>
+              <div class="legend-item-vocal tongue-body" data-part="tongue-body">T. Body</div>
+              <div class="legend-item-vocal throat" data-part="throat">Larynx</div>
+            </div>
+
+            <div class="legend-info-box" id="vocal-info-text">
+              Click an articulator or legend label to learn its role in World Cup Business pronunciation!
+            </div>
+          </div>
+
+          <!-- Right: Audio Recorder & Waveform -->
+          <div class="glass-card" style="display: flex; flex-direction: column; justify-content: space-between;">
+            <div>
+              <h3 class="card-title">🎙️ Audio Recorder & Visualizer</h3>
+              <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1rem;">Record Vinh's pronunciation during drills to analyze pitch levels and final plosive releases.</p>
+            </div>
+            
+            <div class="recorder-widget">
+              <div class="canvas-container">
+                <canvas id="waveform-canvas"></canvas>
+              </div>
+              
+              <div class="recorder-controls">
+                <button class="btn-record" id="btn-record-voice">
+                  <span class="pulse-dot"></span> <span id="record-text">Record Voice</span>
+                </button>
+                <button class="btn-audio" id="btn-play-voice" style="background: rgba(255, 255, 255, 0.05); color: var(--text-main); border: 1px solid var(--border-color); box-shadow: none;" disabled>
+                  ▶ Playback
+                </button>
+                <span class="rec-time" id="recorder-timer">00:00</span>
+              </div>
+            </div>
+
+            <div class="dc-callout" style="margin-top: 1rem;">
+              <strong>Waveform Guide:</strong> Look for a final "tail spike" in the wave when releasing plosives (`/t, k, p/`). If the waveform cuts off flat at the end, it means the stop was unreleased!
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- TAB 5: Tutor Handbook -->
+      <section class="tab-pane" id="pane-guide">
+        <div class="guide-tab-layout">
+          
+          <!-- Left: Session Plan & Notes -->
+          <div class="notes-box">
+            <div class="glass-card">
+              <h3 class="card-title">📝 Tutor Session Notes</h3>
+              <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.5rem;">Diagnose pronunciation pitfalls during the live lesson. Notes are saved automatically.</p>
+              <textarea class="notes-textarea" id="session-notes-box" placeholder="Example: Vinh is still dropping final /ts/ on 'contracts' and 'rights'. Worked on slowing down and separating the /t/ release and the /s/ hiss..."></textarea>
+            </div>
+
+            <div class="glass-card">
+              <h3 class="card-title">⚽ Connected Speech Practice Dialogue</h3>
+              <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.75rem;">A brief business dialogue for Vinh to practice linking and elision. Underlined words indicate connected speed spots.</p>
+              <div style="font-size: 0.9rem; line-height: 1.6; color: #cbd5e1; background: rgba(0,0,0,0.2); padding: 1rem; border-radius: 8px;">
+                <p><strong>Tutor:</strong> <span class="mark-blend" style="color:var(--accent-pink);">Would you</span> agree that the <span class="mark-elide" style="color:var(--accent-green);">Worl(d)</span> Cup creates <span class="mark-link" style="color:var(--accent-cyan);">a lot of</span> business opportunities?</p>
+                <p style="margin-top: 0.5rem;"><strong>Vinh:</strong> Yes! It drives tourism, increases retail sales, <span class="mark-weak" style="color:#c084fc;">and</span> boosts broadcasting revenue. Many corporations signed contracts <span class="mark-elide" style="color:var(--accent-green);">las(t)</span> month.</p>
+                <p style="margin-top: 0.5rem;"><strong>Tutor:</strong> <span class="mark-blend" style="color:var(--accent-pink);">Did you</span> see the ticket prices? They are incredibly high, yet stadiums <span class="mark-link" style="color:var(--accent-cyan);">are completely</span> full.</p>
+                <p style="margin-top: 0.5rem;"><strong>Vinh:</strong> Absolutely. The demand <span class="mark-link" style="color:var(--accent-cyan);">is massive</span>, which is good news <span class="mark-weak" style="color:#c084fc;">for our</span> investment portfolio.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Homework & Reference Materials -->
+          <div class="glass-card" style="display: flex; flex-direction: column; gap: 1rem;">
+            <h3 class="card-title">🏡 Vinh's Homework Plan</h3>
+            <div id="homework-list-container">
+              <div class="homework-item">
+                <input type="checkbox" id="hw-1">
+                <label for="hw-1">Record reading the BBC Broadcaster Commentary Challenge in a formal, slow RP accent. Send to teacher.</label>
+              </div>
+              <div class="homework-item">
+                <input type="checkbox" id="hw-2">
+                <label for="hw-2">Practice releasing final plosives `/p, t, k/` in the 8 target terms: sponsorships, contracts, broadcast rights, check, pitch, strategy, stadiums, franchise.</label>
+              </div>
+              <div class="homework-item">
+                <input type="checkbox" id="hw-3">
+                <label for="hw-3">Practice the yod-coalescence linking combinations: "Would you" -> /wʊdʒuː/, "Did you" -> /dɪdʒuː/.</label>
+              </div>
+            </div>
+
+            <h3 class="card-title" style="margin-top: 1rem; margin-bottom: 0;">🎥 Reference Video</h3>
+            <a href="https://www.youtube.com/results?search_query=Geoff+Lindsey+Connected+Speech" target="_blank" class="video-card">
+              <div class="video-play-btn">▶</div>
+              <div class="video-info">
+                <h5>Geoff Lindsey - Connected Speech in British English</h5>
+                <p>Learn how linking, elision, and assimilation occur in modern British accents.</p>
+              </div>
+            </a>
+
+            <div class="dc-callout" style="margin-top: auto;">
+              <strong>Tutor Tip:</strong> Vinh thrives on business-oriented ROI. Frame pronunciation corrections in terms of "professional authority" and "closing transactions smoothly."
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <script>
+    // ==========================================
+    // DATA DEFINITIONS
+    // ==========================================
+    const newsCardsData = [
+      {
+        num: 1,
+        headline: "AI Art: The Death of Culture?",
+        text: "Artificial intelligence startups claim that human artists and writers will be completely obsolete within five years. Critics blast this as the death of human culture.",
+        target: "alveolar /s, z/",
+        prompt: "Do you think AI art and writing have any real soul, or are they just advanced theft?"
+      },
+      {
+        num: 2,
+        headline: "World Cup Corporate Greed",
+        text: "Fans protest massive ticket prices and corporate sponsorships, arguing that broadcast contracts and corporate greed have destroyed the sports spirit.",
+        target: "clusters /kts, st/",
+        prompt: "Is modern professional soccer just a corrupt business, or is the entertainment worth it?"
+      },
+      {
+        num: 3,
+        headline: "Wall Street Blasts 'Quiet Quitting'",
+        text: "A Wall Street study reveals that quiet quitting is costing corporations billions. Tech CEOs demand a return to mandatory office days to audit productivity.",
+        target: "alveolar /t, d/",
+        prompt: "Is quiet quitting a legitimate protest against corporate exploitation, or just laziness?"
+      },
+      {
+        num: 4,
+        headline: "Historic Cities Ban Tourists",
+        text: "Popular destinations like Venice and Kyoto are introducing tourist bans and hefty fees to protect heritage from swarms of visitors this summer.",
+        target: "silent RP 'r'",
+        prompt: "Should historic cities have the right to ban international tourists to preserve their local lifestyle?"
+      },
+      {
+        num: 5,
+        headline: "Billionaire Space Race Waste",
+        text: "Billionaires launch rocket projects for space tourism while climate activists protest the massive carbon footprints and waste of global resources.",
+        target: "clusters /ts, ks/",
+        prompt: "Is space tourism a vital stepping stone for humanity, or a vanity project for the ultra-rich?"
+      },
+      {
+        num: 6,
+        headline: "Global Taxes on Real Meat",
+        text: "Climate scientists propose a global tax on meat, urging consumers to switch to lab-grown alternatives to reduce greenhouse emissions.",
+        target: "weak forms /schwas/",
+        prompt: "Would you eat lab-grown steak to save the planet, or is it unnatural?"
+      },
+      {
+        num: 7,
+        headline: "Social Media Bans for Teens",
+        text: "Next month, the UK and several US states will enforce strict social media bans for teenagers, citing severe threats to mental health.",
+        target: "alveolar elision",
+        prompt: "Should governments ban teenagers from social media, or is that parental responsibility?"
+      },
+      {
+        num: 8,
+        headline: "The Cryptocurrency Gamble",
+        text: "A major cryptocurrency exchange collapsed today, wiping out billions of customer assets and reigniting debates about state regulation.",
+        target: "pre-fortis clipping",
+        prompt: "Is crypto a revolutionary financial future, or just a speculative bubble for gamblers?"
+      },
+      {
+        num: 9,
+        headline: "Universal Basic Income Trials",
+        text: "Trial markets for Universal Basic Income returned positive results today, giving citizens free cash without work requirements.",
+        target: "voiced endings /d, z, v/",
+        prompt: "Would UBI make citizens lazy, or would it free them to pursue creative passions?"
+      },
+      {
+        num: 10,
+        headline: "Graham Hancock's Alternative History",
+        text: "The controversial author discussed his path back to health on Steven Bartlett's podcast, while archaeologists blast his ancient civilization theories as pseudo-science.",
+        target: "dental fricatives /θ, ð/",
+        prompt: "Do you believe there was a lost advanced civilization before the Ice Age, or is it historical fiction?"
+      },
+      {
+        num: 11,
+        headline: "Taxing the Super-Rich",
+        text: "Politicians push for a global wealth tax on billionaires to fund public education and adjust the massive wealth gap.",
+        target: "affricates /tʃ, dʒ/",
+        prompt: "Should billionaires exist, or is extreme wealth accumulation fundamentally unethical?"
+      },
+      {
+        num: 12,
+        headline: "The 30-Year-Old Startup Peak",
+        text: "A controversial study claims that tech founders hit their peak mental capacity at exactly thirty years old, declining rapidly afterward.",
+        target: "stops /p, t, k/",
+        prompt: "Vinh is thirty today and lives in America! Is thirty indeed the peak of a career, or is age just a number in entrepreneurship?"
+      }
+    ];
+
+    const vocabData = [
+      {
+        word: "sponsorships",
+        ipa: "/ˈspɒnsəʃɪps/",
+        guide: "Vietnamese speakers tend to drop final consonant clusters (/ps/ or /ʃ/). Check for silent RP 'r'.",
+        cue: "Say spon-sor-ship, pause lips on /p/, then squeeze out /s/ hiss.",
+        studentCue: "Close your lips for 'ship-p', then hiss the 's' immediately: 'ship-ps'."
+      },
+      {
+        word: "contracts",
+        ipa: "/ˈkɒntrækts/",
+        guide: "Omission of the complex final cluster (/kts/). Avoid making it sound like 'contrack'.",
+        cue: "Touch soft palate for /k/, tap alveolar ridge for /t/, hiss /s/.",
+        studentCue: "Click back of throat for 'k', tap front for 't', hiss 's' without any delay."
+      },
+      {
+        word: "broadcast rights",
+        ipa: "/ˈbrɔːdkɑːst raɪts/",
+        guide: "Broad bath vowel /ɑː/ (no 'r'). Omission of final /st/ and /ts/ plosive clusters.",
+        cue: "Clip vowel in rights before voiceless /ts/. No 'r' in broadcast.",
+        studentCue: "Broad open mouth: 'broad-cahst' (no 'r'). Finish 'rights' with a sharp 'ts' spit."
+      },
+      {
+        word: "revenue streams",
+        ipa: "/ˈrevənjuː striːmz/",
+        guide: "Ensure schwa in revenue (/ən/). Voiced final /z/ after /m/ in streams must buzz.",
+        cue: "Stretch the vowel in streams. Let the final /z/ buzz like a bee.",
+        studentCue: "Say 'stree-mmm' then buzz your throat: 'stree-mmzzz'."
+      },
+      {
+        word: "stadiums",
+        ipa: "/ˈsteɪdiəmz/",
+        guide: "Omission of the final plural /mz/. Pronounce middle as weak /iəm/.",
+        cue: "End with a complete /m/ lip seal followed by voiced /z/ buzz.",
+        studentCue: "Seal your lips for 'um', then make your throat vibrate for 'um-zzz'."
+      },
+      {
+        word: "strategy",
+        ipa: "/ˈstrætədʒi/",
+        guide: "Ensure clear affricate /dʒ/ in the middle. Vietnamese speakers often say /z/ or drop it.",
+        cue: "Press tongue flat against palate, release with wet friction.",
+        studentCue: "Pronounce like 'stra-tuh-jee', making a crisp, strong 'j' sound."
+      },
+      {
+        word: "franchise",
+        ipa: "/ˈfræntʃaɪz/",
+        guide: "Ensure clear affricate /tʃ/ in middle and buzzing final /z/ friction.",
+        cue: "Make a crisp 'ch' in middle, hiss a buzzing 'z' at the end.",
+        studentCue: "Pronounce as 'fran-chyze' with a strong vocal buzz at the very end."
+      },
+      {
+        word: "spectators",
+        ipa: "/spekˈteɪtəz/",
+        guide: "Non-rhotic RP ending (/əz/ - no 'r'). Verify final /z/ voicing.",
+        cue: "No 'r' sound. Vowel reduction to schwa: spec-tay-tuhz.",
+        studentCue: "End with a lazy, relaxed grunt: 'spec-tay-tuh-zzz' (do not pronounce 'r')."
+      }
+    ];
+
+    const pairsData = [
+      {
+        wordA: "pitch", ipaA: "/pɪtʃ/", guideA: "Clipped short vowel, voiceless affricate.", cueA: "Cut vowel short, release tongue sharply.", studentCueA: "Clip 'pih' short, release with 'ch'.",
+        wordB: "bid", ipaB: "/bɪd/", guideB: "Stretched long vowel, voiced alveolar stop.", cueB: "Lengthen vowel, keep throat vibrating.", studentCueB: "Stretch 'bi-i-id' with voiced end."
+      },
+      {
+        wordA: "net", ipaA: "/net/", guideA: "Clipped vowel, voiceless released /t/.", cueA: "Cut vowel short, tap alveolar ridge.", studentCueA: "Clip 'neh' short, release crisp 't'.",
+        wordB: "lead", ipaB: "/liːd/", guideB: "Stretched long vowel, voiced /d/.", cueB: "Stretch 'lee', end with soft voiced landing.", studentCueB: "Stretch 'lee-ee-ed' with voiced landing."
+      },
+      {
+        wordA: "rate", ipaA: "/reɪt/", guideA: "Clipped diphthong, sharp /t/ stop.", cueA: "Shorten diphthong, snap tongue down.", studentCueA: "Clip 'ray-t' short with a puff.",
+        wordB: "raid", ipaB: "/reɪd/", guideB: "Stretched diphthong, soft /d/.", cueB: "Stretch 'ray' then land on voiced /d/.", studentCueB: "Stretch 'ray-eed' with soft voiced 'd'."
+      },
+      {
+        wordA: "check", ipaA: "/tʃek/", guideA: "Clipped short vowel, voiceless velar click.", cueA: "Clip vowel, release back of tongue.", studentCueA: "Clip 'cheh' short, click 'k' at back.",
+        wordB: "bag", ipaB: "/bæɡ/", guideB: "Stretched vowel, voiced velar stop.", cueB: "Lengthen vowel, add throat voicing at end.", studentCueB: "Stretch 'baa-aa-ag' with throat vibration."
+      }
+    ];
+
+    // Commentary text markup with html tags
+    const commentaryTextMarkup = {
+      "view-std": `The World Cup kick-off has started today! Millions of spectators have walked into the stadiums. Major brands have signed massive sponsorships, and broadcast rights have reached record heights. This is not just a game; it is a global business strategy that will yield huge profits.`,
+      
+      "view-rp": `The World Cup <span class="crisp-t">kick-off</span> has <span class="broad-a">sta<span class="silent-r">r</span>ted</span> <span class="crisp-t">today</span>! Millions of <span class="broad-a">specta<span class="silent-r">r</span>to<span class="crisp-t">t</span>s</span> have <span class="crisp-t">walked</span> into the <span class="crisp-t">stadiums</span>. Major brands have <span class="crisp-t">signed</span> massive <span class="crisp-t">sponsorships</span>, and <span class="broad-a">broadcas<span class="crisp-t">t</span></span> <span class="crisp-t">rights</span> have <span class="crisp-t">reached</span> record <span class="crisp-t">heights</span>. This is <span class="crisp-t">not</span> <span class="crisp-t">jus<span class="crisp-t">t</span></span> a game; it is a global business <span class="broad-a">stra<span class="crisp-t">t</span>egy</span> <span class="crisp-t">that</span> will <span class="crisp-t">yield</span> huge <span class="crisp-t">profits</span>.`,
+      
+      "view-connect": `The World <span class="mark-elide">Cup</span> <span class="mark-link">kick-off</span> has started today! Millions <span class="mark-weak">of</span> spectators <span class="mark-link">have walked</span> <span class="mark-link">into the</span> stadiums. Major brands <span class="mark-weak">have</span> signed massive sponsorships, <span class="mark-weak">and</span> <span class="mark-elide">broadcas(t)</span> rights <span class="mark-link">have reached</span> record heights. This <span class="mark-link">is no(t)</span> <span class="mark-elide">jus(t)</span> <span class="mark-link">a game</span>; <span class="mark-link">it is</span> <span class="mark-link">a global</span> business strategy <span class="mark-weak">that</span> will <span class="mark-link">yield_huge</span> profits.`
+    };
+
+    // ==========================================
+    // INITIALIZATION & TAB SWITCHING
+    // ==========================================
+    const tabButtons = document.querySelectorAll(".tab-btn");
+    const tabPanes = document.querySelectorAll(".tab-pane");
+
+    tabButtons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        const targetTab = btn.getAttribute("data-tab");
+        
+        tabButtons.forEach(b => b.classList.remove("active"));
+        tabPanes.forEach(p => p.classList.remove("active"));
+        
+        btn.classList.add("active");
+        const targetPane = document.getElementById(`pane-${targetTab}`);
+        if (targetPane) targetPane.classList.add("active");
+        
+        playClickSound();
+      });
+    });
+
+    // Overview roadmap step clicks
+    document.querySelectorAll(".roadmap-step").forEach(step => {
+      step.addEventListener("click", () => {
+        const targetTab = step.getAttribute("data-target-tab");
+        const btn = document.querySelector(`.tab-btn[data-tab="${targetTab}"]`);
+        if (btn) btn.click();
+      });
+    });
+
+    // ==========================================
+    // SPEECH SYNTHESIS (TTS) ENGINE
+    // ==========================================
+    let voices = [];
+    const voiceSelector = document.getElementById("voice-selector");
+    let currentUtterance = null;
+
+    function populateVoices() {
+      if (typeof speechSynthesis === 'undefined') return;
+      voices = speechSynthesis.getVoices();
+      
+      voiceSelector.innerHTML = "";
+      
+      // Filter for English UK or US voices, prioritizing UK (Received Pronunciation)
+      const ukVoices = voices.filter(v => v.lang.toLowerCase().includes('en-gb'));
+      const otherEnVoices = voices.filter(v => v.lang.toLowerCase().startsWith('en') && !v.lang.toLowerCase().includes('en-gb'));
+      const filtered = [...ukVoices, ...otherEnVoices];
+      
+      filtered.forEach(voice => {
+        const option = document.createElement("option");
+        option.value = voice.name;
+        option.textContent = `${voice.name} (${voice.lang})`;
+        if (voice.name.includes("Google UK English") || voice.name.includes("Microsoft Hazel") || voice.lang.includes("en-GB")) {
+          option.selected = true; // Select standard British RP voice if possible
+        }
+        voiceSelector.appendChild(option);
+      });
+
+      if (voiceSelector.children.length === 0) {
+        const option = document.createElement("option");
+        option.value = "";
+        option.textContent = "Default System Voice";
+        voiceSelector.appendChild(option);
+      }
+    }
+
+    if (typeof speechSynthesis !== 'undefined') {
+      speechSynthesis.onvoiceschanged = populateVoices;
+      populateVoices();
+    }
+
+    function speakText(text, rate = 0.9, onEndCallback = null) {
+      if (typeof speechSynthesis === 'undefined') return;
+      
+      speechSynthesis.cancel(); // Cancel active speech
+      
+      const utterance = new SpeechSynthesisUtterance(text);
+      utterance.rate = rate;
+      
+      const selectedName = voiceSelector.value;
+      if (selectedName) {
+        const voice = voices.find(v => v.name === selectedName);
+        if (voice) utterance.voice = voice;
+      } else {
+        const defaultUK = voices.find(v => v.lang.toLowerCase().includes('en-gb'));
+        if (defaultUK) utterance.voice = defaultUK;
+      }
+
+      utterance.onend = () => {
+        currentUtterance = null;
+        if (onEndCallback) onEndCallback();
+      };
+
+      currentUtterance = utterance;
+      speechSynthesis.speak(utterance);
+    }
+
+    function cancelSpeech() {
+      if (typeof speechSynthesis !== 'undefined') {
+        speechSynthesis.cancel();
+      }
+      currentUtterance = null;
+    }
+
+    function playClickSound() {
+      try {
+        const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(600, audioCtx.currentTime);
+        osc.frequency.exponentialRampToValueAtTime(150, audioCtx.currentTime + 0.05);
+        gain.gain.setValueAtTime(0.015, audioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.05);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start();
+        osc.stop(audioCtx.currentTime + 0.05);
+      } catch (e) {}
+    }
+
+    // ==========================================
+    // VOCABULARY DRILLS AND PAIRS BUILDER
+    // ==========================================
+    const vocabContainer = document.getElementById("vocab-drill-list");
+    const pairsContainer = document.getElementById("pairs-drill-list");
+
+    function renderVocabDrills() {
+      vocabContainer.innerHTML = "";
+      vocabData.forEach((item, idx) => {
+        const card = document.createElement("div");
+        card.className = "drill-card";
+        card.onclick = () => {
+          playClickSound();
+          card.classList.toggle("expanded");
+        };
+        card.innerHTML = `
+          <div class="drill-main-line">
+            <div class="drill-word-container">
+              <span class="drill-word">${item.word}</span>
+              <span class="drill-ipa">${item.ipa}</span>
+            </div>
+            <div class="speaker-btn-row">
+              <button class="btn-audio-circle" onclick="event.stopPropagation(); playWord('${item.word}')">🔊</button>
+            </div>
+          </div>
+          <div class="reveal-details">
+            <div class="guide-box">
+              <div class="guide-section listening">
+                <strong>👂 Listening Target:</strong>
+                <p>${item.guide}</p>
+              </div>
+              <div class="guide-section correction">
+                <strong>👄 Mouth Cue:</strong>
+                <p>${item.cue}</p>
+              </div>
+            </div>
+          </div>
+        `;
+        vocabContainer.appendChild(card);
+      });
+    }
+
+    function renderPairsDrills() {
+      pairsContainer.innerHTML = "";
+      pairsData.forEach((item, idx) => {
+        const card = document.createElement("div");
+        card.className = "drill-card";
+        card.onclick = () => {
+          playClickSound();
+          card.classList.toggle("expanded");
+        };
+        card.innerHTML = `
+          <div class="drill-main-line">
+            <div class="drill-word-container">
+              <span class="drill-word">${item.wordA}</span>
+              <span class="drill-ipa">${item.ipaA}</span>
+              <span class="drill-pair-connector">vs</span>
+              <span class="drill-word">${item.wordB}</span>
+              <span class="drill-ipa">${item.ipaB}</span>
+            </div>
+            <div class="speaker-btn-row">
+              <button class="btn-audio-circle" onclick="event.stopPropagation(); playWord('${item.wordA}')" title="Play A">A</button>
+              <button class="btn-audio-circle" onclick="event.stopPropagation(); playWord('${item.wordB}')" title="Play B">B</button>
+            </div>
+          </div>
+          <div class="reveal-details">
+            <div class="guide-box">
+              <div class="guide-section listening">
+                <strong>👂 ${item.wordA}:</strong>
+                <p>${item.guideA}</p>
+                <hr style="margin:6px 0; border:none; border-top:1px dashed rgba(255,255,255,0.08);">
+                <strong>👂 ${item.wordB}:</strong>
+                <p>${item.guideB}</p>
+              </div>
+              <div class="guide-section correction">
+                <strong>👄 ${item.wordA}:</strong>
+                <p>${item.cueA}</p>
+                <hr style="margin:6px 0; border:none; border-top:1px dashed rgba(255,255,255,0.08);">
+                <strong>👄 ${item.wordB}:</strong>
+                <p>${item.cueB}</p>
+              </div>
+            </div>
+          </div>
+        `;
+        pairsContainer.appendChild(card);
+      });
+    }
+
+    function playWord(word) {
+      speakText(word, 0.85);
+    }
+
+    // ==========================================
+    // PART 3: BROADCASTER COMMENTARY CHALLENGE
+    // ==========================================
+    const textPane = document.getElementById("commentary-text-pane");
+    const commentaryToggles = document.querySelectorAll(".btn-toggle");
+    const playCommentaryBtn = document.getElementById("btn-play-commentary");
+    const stopCommentaryBtn = document.getElementById("btn-stop-commentary");
+    const commentarySpeedSlider = document.getElementById("speed-slider-commentary");
+    const commentarySpeedVal = document.getElementById("speed-val-commentary");
+    const legendRp = document.getElementById("legend-rp");
+    const legendConnect = document.getElementById("legend-connect");
+
+    // Load standard view text on load
+    textPane.innerHTML = commentaryTextMarkup["view-std"];
+
+    commentaryToggles.forEach(btn => {
+      btn.addEventListener("click", () => {
+        commentaryToggles.forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        
+        const view = btn.getAttribute("data-view");
+        
+        // Update class and content of text pane
+        textPane.className = "commentary-text-area " + view;
+        textPane.innerHTML = commentaryTextMarkup[view];
+        
+        // Toggle legends
+        if (view === 'view-rp') {
+          legendRp.style.display = 'grid';
+          legendConnect.style.display = 'none';
+        } else if (view === 'view-connect') {
+          legendRp.style.display = 'none';
+          legendConnect.style.display = 'grid';
+        } else {
+          legendRp.style.display = 'none';
+          legendConnect.style.display = 'none';
+        }
+      });
+    });
+
+    commentarySpeedSlider.addEventListener("input", (e) => {
+      commentarySpeedVal.textContent = e.target.value + "x";
+    });
+
+    playCommentaryBtn.addEventListener("click", () => {
+      playClickSound();
+      const rawText = textPane.textContent; // Speak pure text content without tags
+      const speed = parseFloat(commentarySpeedSlider.value);
+      
+      playCommentaryBtn.style.display = "none";
+      stopCommentaryBtn.style.display = "inline-flex";
+
+      speakText(rawText, speed, () => {
+        playCommentaryBtn.style.display = "inline-flex";
+        stopCommentaryBtn.style.display = "none";
+      });
+    });
+
+    stopCommentaryBtn.addEventListener("click", () => {
+      playClickSound();
+      cancelSpeech();
+      playCommentaryBtn.style.display = "inline-flex";
+      stopCommentaryBtn.style.display = "none";
+    });
+
+    // ==========================================
+    // PART 4: VOCAL TRACT & INTERACTIVE SVGS
+    // ==========================================
+    const vocalSvg = document.getElementById("vocal-tract");
+    const legendLabels = document.querySelectorAll(".legend-item-vocal");
+    const infoBox = document.getElementById("vocal-info-text");
+
+    const articulatorDescriptions = {
+      lips: "<strong>Lips:</strong> Used for bilabial plosives `/p, b/` and nasal `/m/` (e.g. *sponsorships*, *stadiums*). Bring lips together completely to seal air, then release cleanly.",
+      teeth: "<strong>Teeth & Lips:</strong> Bite lower lip with upper teeth for fricatives `/f, v/` (e.g. *franchise*, *revenue*). Ensure constant air leak, and voice the vibration on `/v/`.",
+      alveolar: "<strong>Alveolar Ridge (Alveolar R.):</strong> The bumpy ridge behind upper front teeth. Touch tongue tip here for alveolar stops `/t, d/` and fricatives `/s, z/` (e.g. *contracts*, *broadcast rights*, *revenue streams*). Close fully for stops, and keep a small groove for hisses.",
+      palate: "<strong>Hard Palate:</strong> The roof of the mouth. Place tongue flat against roof for post-alveolar fricative `/ʃ/` and affricates `/tʃ, dʒ/` (e.g. *strategy*, *franchise*). Ensure a clean release of air.",
+      velum: "<strong>Soft Palate (Velum):</strong> Back part of roof of mouth. Touch back of tongue here for velar stops `/k, ɡ/` (e.g. *contracts*, *kick-off*). Vinh must release this contact cleanly so it doesn't sound unreleased.",
+      "tongue-tip": "<strong>Tongue Tip:</strong> Vital for contacts at the teeth (dental fricatives `/θ, ð/` in *bath, wealth*) and alveolar ridge (stops `/t, d/`). Make tongue-tip gestures sharp and fast.",
+      "tongue-body": "<strong>Tongue Body:</strong> Rises to palate or soft palate to create velar sounds `/k, ɡ, ŋ/` (e.g. *check*, *bank*). Keep it relaxed for neutral schwa `/ə/` vowels.",
+      throat: "<strong>Larynx / Vocal Cords:</strong> Vibrates to create voice for lenis sounds (`/b, d, ɡ, z, v, dʒ/` in *streams*, *stadiums*, *yield*). Turn voice off for fortis sounds (`/p, t, k, s, f, tʃ/` in *rights*, *contracts*)."
+    };
+
+    // Add interactivity to vocal tract SVG
+    const svgParts = vocalSvg.querySelectorAll("[data-part]");
+    svgParts.forEach(part => {
+      part.addEventListener("click", () => {
+        const partName = part.getAttribute("data-part");
+        highlightArticulator(partName);
+        playClickSound();
+      });
+    });
+
+    legendLabels.forEach(label => {
+      label.addEventListener("click", () => {
+        const partName = label.getAttribute("data-part");
+        highlightArticulator(partName);
+        playClickSound();
+      });
+    });
+
+    function highlightArticulator(name) {
+      // Deactivate all
+      svgParts.forEach(p => p.classList.remove("active"));
+      legendLabels.forEach(l => l.classList.remove("active"));
+      
+      // Activate target
+      vocalSvg.querySelectorAll(`[data-part="${name}"]`).forEach(p => p.classList.add("active"));
+      const label = vocalSvg.parentElement.querySelector(`.legend-item-vocal[data-part="${name}"]`);
+      if (label) label.classList.add("active");
+      
+      // Update text info box
+      infoBox.innerHTML = articulatorDescriptions[name];
+    }
+
+    // ==========================================
+    // AUDIO RECORDING & WAVEFORM ANALYZER
+    // ==========================================
+    let mediaRecorder = null;
+    let audioChunks = [];
+    let isRecording = false;
+    let audioContext = null;
+    let analyser = null;
+    let canvas = document.getElementById("waveform-canvas");
+    let canvasCtx = canvas.getContext("2d");
+    let recordedBlob = null;
+    let recordedUrl = null;
+    let recordedPlayer = new Audio();
+    let recordTimerInterval = null;
+    let recordSeconds = 0;
+    let animationId = null;
+
+    const recordBtn = document.getElementById("btn-record-voice");
+    const recordText = document.getElementById("record-text");
+    const playVoiceBtn = document.getElementById("btn-play-voice");
+    const timerDisplay = document.getElementById("recorder-timer");
+
+    // Initialize Canvas dimensions
+    function resizeCanvas() {
+      canvas.width = canvas.parentElement.clientWidth;
+      canvas.height = canvas.parentElement.clientHeight;
+    }
+    window.addEventListener("resize", resizeCanvas);
+    resizeCanvas();
+
+    // Fill canvas initially
+    canvasCtx.fillStyle = '#030712';
+    canvasCtx.fillRect(0, 0, canvas.width, canvas.height);
+
+    recordBtn.addEventListener("click", async () => {
+      playClickSound();
+      if (!isRecording) {
+        startRecording();
+      } else {
+        stopRecording();
+      }
+    });
+
+    playVoiceBtn.addEventListener("click", () => {
+      playClickSound();
+      if (recordedUrl) {
+        recordedPlayer.src = recordedUrl;
+        recordedPlayer.play();
+      }
+    });
+
+    async function startRecording() {
+      audioChunks = [];
+      try {
+        const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+        
+        audioContext = new (window.AudioContext || window.webkitAudioContext)();
+        analyser = audioContext.createAnalyser();
+        analyser.fftSize = 2048;
+        const source = audioContext.createMediaStreamSource(stream);
+        source.connect(analyser);
+
+        mediaRecorder = new MediaRecorder(stream);
+        mediaRecorder.ondataavailable = event => {
+          audioChunks.push(event.data);
+        };
+
+        mediaRecorder.onstop = () => {
+          recordedBlob = new Blob(audioChunks, { type: 'audio/webm' });
+          recordedUrl = URL.createObjectURL(recordedBlob);
+          playVoiceBtn.disabled = false;
+        };
+
+        mediaRecorder.start();
+        isRecording = true;
+        recordBtn.classList.add("recording");
+        recordText.textContent = "Stop Recording";
+        
+        // Start timer
+        recordSeconds = 0;
+        timerDisplay.textContent = "00:00";
+        recordTimerInterval = setInterval(() => {
+          recordSeconds++;
+          const mins = String(Math.floor(recordSeconds / 60)).padStart(2, '0');
+          const secs = String(recordSeconds % 60).padStart(2, '0');
+          timerDisplay.textContent = `${mins}:${secs}`;
+        }, 1000);
+
+        // Draw waveform
+        drawWaveform();
+
+      } catch (err) {
+        console.error("Microphone access denied or error:", err);
+        alert("Please allow microphone permissions to record your voice!");
+      }
+    }
+
+    function stopRecording() {
+      if (mediaRecorder && isRecording) {
+        mediaRecorder.stop();
+        mediaRecorder.stream.getTracks().forEach(track => track.stop());
+      }
+      isRecording = false;
+      recordBtn.classList.remove("recording");
+      recordText.textContent = "Record Voice";
+      
+      clearInterval(recordTimerInterval);
+      if (animationId) cancelAnimationFrame(animationId);
+      
+      // Clear waveform canvas to static line
+      setTimeout(() => {
+        canvasCtx.fillStyle = '#030712';
+        canvasCtx.fillRect(0, 0, canvas.width, canvas.height);
+        canvasCtx.lineWidth = 2;
+        canvasCtx.strokeStyle = 'rgba(14, 165, 233, 0.3)';
+        canvasCtx.beginPath();
+        canvasCtx.moveTo(0, canvas.height / 2);
+        canvasCtx.lineTo(canvas.width, canvas.height / 2);
+        canvasCtx.stroke();
+      }, 100);
+    }
+
+    function drawWaveform() {
+      if (!isRecording) return;
+      animationId = requestAnimationFrame(drawWaveform);
+      
+      const bufferLength = analyser.frequencyBinCount;
+      const dataArray = new Uint8Array(bufferLength);
+      analyser.getByteTimeDomainData(dataArray);
+      
+      canvasCtx.fillStyle = '#030712';
+      canvasCtx.fillRect(0, 0, canvas.width, canvas.height);
+      
+      canvasCtx.lineWidth = 2;
+      canvasCtx.strokeStyle = '#0ea5e9';
+      canvasCtx.beginPath();
+      
+      const sliceWidth = canvas.width * 1.0 / bufferLength;
+      let x = 0;
+      
+      for (let i = 0; i < bufferLength; i++) {
+        const v = dataArray[i] / 128.0;
+        const y = v * canvas.height / 2;
+        
+        if (i === 0) {
+          canvasCtx.moveTo(x, y);
+        } else {
+          canvasCtx.lineTo(x, y);
+        }
+        
+        x += sliceWidth;
+      }
+      
+      canvasCtx.lineTo(canvas.width, canvas.height / 2);
+      canvasCtx.stroke();
+    }
+
+    // ==========================================
+    // AUTO-SAVING SESSION NOTES & HOMEWORK
+    // ==========================================
+    const notesBox = document.getElementById("session-notes-box");
+
+    // Load saved notes
+    const savedNotes = localStorage.getItem("world_cup_lesson_notes") || "";
+    notesBox.value = savedNotes;
+
+    notesBox.addEventListener("input", (e) => {
+      localStorage.setItem("world_cup_lesson_notes", e.target.value);
+    });
+
+    // Homework check syncing
+    const checkboxes = document.querySelectorAll("#homework-list-container input[type='checkbox']");
+    checkboxes.forEach((chk, index) => {
+      const state = localStorage.getItem(`world_cup_hw_${index}`) === 'true';
+      chk.checked = state;
+      
+      chk.addEventListener("change", () => {
+        localStorage.setItem(`world_cup_hw_${index}`, chk.checked);
+        playClickSound();
+      });
+    });
+
+    // ==========================================
+    // PART 5: HAVE I GOT NEWS (TOPICS BOARD)
+    // ==========================================
+    const newsCardsGrid = document.getElementById("news-cards-grid");
+
+    function renderNewsCards() {
+      if (!newsCardsGrid) return;
+      newsCardsGrid.innerHTML = "";
+      
+      newsCardsData.forEach(item => {
+        const container = document.createElement("div");
+        container.className = "card-container";
+        
+        container.innerHTML = `
+          <div class="news-card-inner">
+            <div class="card-front">
+              ${item.num}
+            </div>
+            <div class="card-back">
+              <div>
+                <h4>${item.headline}</h4>
+                <div class="card-back-text">
+                  ${item.text}
+                </div>
+              </div>
+              <div style="font-size:0.72rem; color:var(--accent-gold); font-weight:600; margin-top:2px;">
+                Discussion: "${item.prompt}"
+              </div>
+              <div class="card-back-meta">
+                <span class="card-target-sound">${item.target}</span>
+                <button class="btn-audio-circle" style="width:26px; height:26px; font-size:0.7rem;" onclick="event.stopPropagation(); speakText('${item.headline}. ${item.text}', 0.95)" title="Listen to RP Accent">🔊</button>
+              </div>
+            </div>
+          </div>
+        `;
+        
+        container.addEventListener("click", (e) => {
+          if (e.target.closest('.btn-audio-circle')) return;
+          playClickSound();
+          container.classList.toggle("flipped");
+        });
+        
+        newsCardsGrid.appendChild(container);
+      });
+    }
+
+    // ==========================================
+    // STARTUP RENDERING
+    // ==========================================
+    window.onload = () => {
+      renderVocabDrills();
+      renderPairsDrills();
+      renderNewsCards();
+      populateVoices();
+      
+      // Draw flat line on recorder canvas
+      canvasCtx.lineWidth = 2;
+      canvasCtx.strokeStyle = 'rgba(14, 165, 233, 0.3)';
+      canvasCtx.beginPath();
+      canvasCtx.moveTo(0, canvas.height / 2);
+      canvasCtx.lineTo(canvas.width, canvas.height / 2);
+      canvasCtx.stroke();
+    };
+  </script>
+</body>
+</html>
