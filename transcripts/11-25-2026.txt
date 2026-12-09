@@ -1,0 +1,1217 @@
+﻿# Krisp ID: 01a20da5f9f374eca7780a74f5118dcb | Started (BKK): 2026-11-25 08:01 | Duration: 96.3 min
+Lewis | 00:00
+ Hey, how are you doing today?
+Vinh D. | 00:02
+ Hey, Lois. Hey, how are you?
+Lewis | 00:06
+ How should we be?
+Vinh D. | 00:08
+ Yeah, good. Yeah, the interview last week was I think it was successful. Interview.
+Lewis | 00:16
+ So tell me. I would love to know. Tell me about it.
+Vinh D. | 00:19
+ So I mean, it's just the first round, so basically they just go over, basic things and, I'll meet the hiring managers, next round. So it's gonna be. Yeah. But basically, it's. We just go over like, some, foundation things of our construction, industry.
+And. Yeah, and I just I told her honestly, I told her like, okay, so this is not my the industry that I have worked before, so but I'm willing to learn and that. Yeah. But basically, it's just some steps. IE.
+Lewis | 01:00
+ Yeah, well, what kind of concepts were they about purchasing, scheduling, what kind of things do they want you to know? Okay, at the concepts...
+Vinh D. | 01:14
+ It's just the building process. The, estimating project. The RFI RFP. But this one is more focused, more on, the not a pre construction, but it's the after we fit, we have the project. We've won the bid and we managed the project on ongoing project, not the preconstruction.
+So, things so the my job is now is just more on the, estimating. And if we win the bid, we're gonna send it over to the billing team, who managed the project daily basis. But this...
+Lewis | 01:59
+ Yes.
+Vinh D. | 01:59
+ Is more focus on the prec. The yeah...
+Lewis | 02:02
+ Okay, so the tender of the project putting out for tender is that right?
+Vinh D. | 02:09
+ No, this is going to control the daily progress of the project like to keep... Yeah, check everything like the building is correct, everything. But I mean, it's not really hard. It's compared to my current job...
+Lewis | 02:26
+ I just want to make sure I think I know I'm getting confused. Are you saying building or billing? Building, okay, billing, so that's why I was getting confused, so billing, okay, no problem at all.
+Okay, yeah, I thought you were saying building. I was like, "No, that's absolutely right." Okay, so...
+Vinh D. | 02:49
+ To be honest, I didn't talk to anybody for a whole day, so it maybe went out.
+Lewis | 02:53
+ [Laughter] fair...
+Vinh D. | 02:54
+ Yeah...
+Lewis | 02:55
+ Enough. Okay, so, alright, billing. Okay, yeah, now I'm with it. Yeah...
+Vinh D. | 03:00
+ How about you?
+Lewis | 03:00
+ Completely. Okay...
+Vinh D. | 03:01
+ How's your weekend?
+Lewis | 03:03
+ I feel like it's been quite normal. Everything has been... It's been raining for three days straight in Hanoi, so I've been doing nothing except for being mischievous. So I learned to cheat code this week, and it's basically combining AI with Zallo.
+Yeah.
+Vinh D. | 03:26
+ Combining the AI channel? What do you mean by that?
+Lewis | 03:30
+ So you know Zallo...
+Vinh D. | 03:32
+ Yeah. The...
+Lewis | 03:32
+ The messaging...
+Vinh D. | 03:33
+ App yet?
+Lewis | 03:33
+ Service. Yeah, so I put a Zallo messenger inside AI to, how can I say, organize shippers in Vietnam. So I had the AI talking to everybody in the shipping process, the people sending it, the people receiving it, the shipper, the end post, the adult post, or whatever it is, their boss and everyone, and it's coordinating them more.
+Vinh D. | 04:09
+ Yes.
+Lewis | 04:09
+ Because before it was very difficult, the shipper wouldn't arrive. The auntie was asleep.
+Vinh D. | 04:19
+ A to...
+Lewis | 04:21
+ Yeah, the thing wasn't packaged everything the court...
+Vinh D. | 04:26
+ Yeah.
+Lewis | 04:26
+ I gave up. I was like, "I can't stand shipping anymore." So I just said to the AI, "Ship this product," and it did it. It paid it, created the accounts, and it did everything amazingly. So, it's my new toy now, using AI on Zallo.
+Vinh D. | 04:52
+ But I...
+Lewis | 04:52
+ Yes.
+Vinh D. | 04:52
+ Just have a question. I'm confused. So you are the one who's going to work for the van houses and manage the ship shippers deliver guys or are you on the other side, like the receiver side?
+Lewis | 05:11
+ I was the receiver in the first case. I was the receiver. However, you know how disorganized it can be. For example, the delivery driver just turns up when he wants, and then the person will be asleep, and then the delivery driver will disappear, and then you have to deal with their boss, the coordinator, right?
+So I got really tired of it, so I gave the job to AI and I gave it a Zallo account, and then it just did it all.
+Vinh D. | 05:45
+ But you weren't there physically.
+Lewis | 05:47
+ No.
+Vinh D. | 05:47
+ How can you...?
+Lewis | 05:50
+ Would you like to see an example of one?
+Vinh D. | 05:52
+ Yeah, that's true. Cool.
+Lewis | 05:54
+ Yeah...
+Vinh D. | 05:54
+ Yeah, I'm just curious. If you don't mind.
+Lewis | 05:56
+ It's okay. So I am... There's a lot of... For example, this one here, it's still in delivery, but the AI did everything because the website was crashing as well, so let me share.
+Vinh D. | 06:11
+ So you are professional. White coder.
+Lewis | 06:13
+ Yes, yeah, I think so. So this is going to... Here we go. It's in Hanoi now, but I'm getting it delivered to where I am today. Here we go. Exit share... There we get so correct. Yeah, so for example, this is just Gemini AI. Okay.
+And this is endless because it's done so many updates, but we have the person whose house it was coming from, okay? Then I have the shipper. Then I have his boss. I just gave the details in a JSON file.
+Okay, so I created a JSON file, and I just put his name in there. His name and my name, and as you can see, the AI has been talking to him, okay? Hoang, where is it? He's not a very happy guy, right? Anching is not a very happy guy, but he's old, right? He's quite old.
+An update on Viet messing up the luggage. This is from months and months ago. I left some luggage at his when I first came to Hanoi outside. So it's coordinating with Anching completely, okay?
+Then always updating him, but at the same time, it's coordinating with the driver, so it's sending the messages to the driver. It's trying to keep him on target constantly.
+Vinh D. | 08:20
+ Yeah.
+Lewis | 08:21
+ The luggage was shared. The picture. No, that's his picture of the luggage. It paid. It paid him... Well, which is crazy. There we go and then...
+Vinh D. | 08:38
+ So AI... [Laughter]...
+Lewis | 08:40
+ Yeah, but...
+Vinh D. | 08:41
+ The way that this answer is... It's long and in the professional way.
+Lewis | 08:47
+ Yeah, and in sense... But for example, this one was easy, but we had to keep on hassling her. I think it's her, I'm sure. Yeah. Ching, yeah. So but it did all this from nothing. I can't explain.
+The website keeps on crashing for a post. So it put a post into here and then it's been completely running it. So what it did was I was putting it using the quick post originally and it didn't work.
+So what it would do is it set up a business account, save the addresses separately as saved contacts, then populated the form but it didn't because it was a saved contact and then it ran it on a business address.
+It's been doing updates every... Sometimes every fifteen minutes, sometimes every two hours, but it's completely done. Everything where I couldn't even get the website to work properly. Yeah, which is pretty...
+Vinh D. | 10:04
+ Yeah, but...
+Lewis | 10:04
+ Okay.
+Vinh D. | 10:05
+ It must be hard. It's I think it's so easy to do it. Yeah, I can see.
+Lewis | 10:11
+ It was more that Ching was at work. Even though this and that and everybody and I did nothing. I let the AI do it right easily.
+Vinh D. | 10:23
+ But basically, I don't. To be honest, I don't like. I don't like the back and forth with the shippers. When I was in Vietnam, they came and we wasn't at home at the time and only like thirty seconds.
+And when we...
+Lewis | 10:38
+ Yeah.
+Vinh D. | 10:42
+ Was home, they drank the bell, they disappeared. When we get to the door, they disappear. I mean, they're always in a rush and I hit...
+Lewis | 10:56
+ The driver disappeared the day the first day he disappeared. So that's why the AI was constantly messaging her at the local pick up place even though it's really close and contacting and... But it works so well, and obviously they know it's AI right? Obviously, they know, right? Anyone can tell, but it's fine.
+Anching, the AI specifically told Anching because Anching knows me obviously that it's AI, right? Yeah, and it worked amazingly, and I didn't have to... Anching is a very angry guy. He has diabetes, and... He sleeps all day. He's a teacher, he's a geography teacher, and so...
+Vinh D. | 11:41
+ Yes.
+Lewis | 11:41
+ He's very cranky. He always wants to shout and argue, and he's a nice guy. He's just sick at the moment. His sugar levels are crazy, and he doesn't take Ozempic. He doesn't take insulin, and he should... He's a nice guy, but he's just going through a bad time, so this is great to get this... Shipped. Yeah, so now I think I'm going to use it all the time. Yeah, because I can't explain enough. It did it from nothing. I just said go, and it has my API for my payment system, right? So for my QR scanning, it has the API so... It can take the payments. I was like, "My gosh. This is crazy." But I even tried to get... Because I thought I was doing something wrong. I asked the Vietnamese friend to help me with the website. They couldn't do the website, so I was like, "Okay."
+So, yeah, this is...
+Vinh D. | 12:53
+ What AI model did you use?
+Lewis | 12:55
+ This is just Gemini.
+Vinh D. | 12:57
+ G me then sorry, didn't get the...
+Lewis | 13:02
+ Gemini is not that good, but it's cheap.
+Vinh D. | 13:06
+ Yeah, you both said it's... You have a lot of... About the Gemini like there. So we will call them the stupidest model currently.
+Lewis | 13:21
+ It is the stupidest, but it doesn't matter. When you keep on getting it to fix itself...
+Vinh D. | 13:29
+ Yeah...
+Lewis | 13:29
+ Right? It just because it's so che it just fixes. You just leave it on and it's not graceful. It's not graceful. But when it works, when you get it to work, it just works. Which is very...
+Vinh D. | 13:46
+ But if you don't, I think we... If we don't need any complicated things, like build a whole app or anything, I think building every model is going to be fine-tuned.
+Lewis | 14:01
+ Yeah. So now, this is how I'm going to communicate in Vietnam. I'm going to put it next on my study groups page and see what they see if they notice. But I will tweak it. I'll say, "Don't let them know you're AI right." Don't know, don't...
+Vinh D. | 14:20
+ Yeah.
+Lewis | 14:20
+ Let them know.
+Vinh D. | 14:20
+ Yeah. It's. It's. It's so...
+Lewis | 14:21
+ Yeah.
+Vinh D. | 14:23
+ Obvious that...
+Lewis | 14:25
+ So I'm going to have some fun later today with the model, with what it's learnt from the thing. Besides that, that's what I've done. Anything else, it's just rained...
+Vinh D. | 14:40
+ Did you buy any Clow?
+Lewis | 14:43
+ Any what's so...
+Vinh D. | 14:44
+ Sorry. Yeah, you, no, the company they published this week, right?
+Lewis | 14:52
+ With which company? Sorry...
+Vinh D. | 14:53
+ Cla Cla Ii I couldn't pronounce the name I.
+And Anthropic...
+Lewis | 15:08
+ I actually do it backwards have wa a second.
+Vinh D. | 15:13
+ I hit better than next...
+Lewis | 15:16
+ You could definitely set it so it's... So pick...
+Vinh D. | 15:28
+ Pick a pick.
+Lewis | 15:53
+ Be good, yeah. Then the lot easy bit and Anthropic good andropic good. So it's for you. It's this sound here, but the tongue goes underneath the teeth here. The Anthropic... Yeah, good, much better, way better Anthropic.
+So these two aren't the problem. So can you say throw this row wrong, but you have to put your thumb there...
+Vinh D. | 17:04
+ Let me offer you a little bit bigger, so... Okay. Yeah.
+Lewis | 17:15
+ Yeah, and the roic...
+Vinh D. | 17:27
+ No, let me if it I speak it in, the whole sentences. Can you able to hear the sh sounds that I make or.
+Lewis | 17:40
+ Okay, one... Let me. Can you say "How about you say this yesterday, tomorrow we will throw down?"
+Vinh D. | 17:59
+ Tomorrow we will throw down...
+Lewis | 18:01
+ It's great, yeah...
+Vinh D. | 18:04
+ Tomorrow we will throw them.
+Lewis | 18:07
+ Good, perfect, yeah.
+Vinh D. | 18:11
+ Okay, tomorrow we will scroll down. But, if the TS is in the beginning of the word, it's easy. But when it's in the middle of something... Sometimes I cannot pronounce it correctly.
+Lewis | 18:29
+ So you can cheat, right? And so Anthropic yeah, good yeah, Anthropic yeah, good, Anthropic good amazing yeah, Anthropic did you buy some Anthropic Scot stocks?
+Vinh D. | 18:57
+ No, I didn't buy any Anthropic stocks. Okay...
+Lewis | 19:04
+ Neith, did I? No, I was, distracted. I was distracted quite a lot. I completely forgot to write Anthropic stock st stocks. I can't say stocks today. Do you know what this means?
+Vinh D. | 19:25
+ Tomorrow we will throw down. No...
+Lewis | 19:28
+ To do what...?
+Vinh D. | 19:29
+ Really down.
+Lewis | 19:31
+ Throw down means to fight.
+Vinh D. | 19:34
+ Really. Okay, I didn't know about the roll down...
+Lewis | 19:37
+ So tomorrow we will fight, we will throw down. Tomorrow we'll fight. This is really...
+Vinh D. | 19:43
+ Okay...
+Lewis | 19:43
+ American. We don't say this in England. This is really American. They're going to throw down. They threw down, right? It's...
+Vinh D. | 19:52
+ Because I...
+Lewis | 19:53
+ Gonna fight...
+Vinh D. | 19:53
+ Maybe nobody's going to use this in professional work, and that's why I don't know.
+Lewis | 20:00
+ Yeah, it's quite funny. So what have you done in the interview last Thursday?
+Vinh D. | 20:09
+ Yeah, it was on. No, it was on last Friday. I told you that the twig that always put it on Friday.
+Lewis | 20:16
+ Yeah, that's right. What did you do on the weekend? Did you go out? Did you go shopping?
+Vinh D. | 20:24
+ No, I was studying all weekend last week. No, I went out, actually, a few hours on Sunday. We...
+Lewis | 20:35
+ No.
+Vinh D. | 20:36
+ Took a walk around the lake because now I couldn't fish. It isn't biting in this season, so just took a walk. Walk and, surprisingly, a lot of people were there. They did the barbecue at 50 Celsius. Look for the Celsius like maybe 10 degrees Fahrenheit and they still did the barbecue. Yeah. It was crazy.
+But the smell was really good.
+Lewis | 21:16
+ Yeah. So what did they have? So did you have a barbecue or someone else did?
+Vinh D. | 21:23
+ No, someone else that this world crazy, it's come on, it's really cold and why you guy here and do the barbecue and they were just laughing.
+Lewis | 21:39
+ Do you have Thanksgiving coming?
+Vinh D. | 21:42
+ Yeah, it's going to be the next few days. But we don't have family here, so we don't really celebrate. Just a few days out. Few day out, but last year was really fun. Yeah, my whole family was here. How about you?
+Like in England?
+Lewis | 22:02
+ No... What do we do? Thanksgiving, it's not an English thing, right?
+Vinh D. | 22:13
+ Okay.
+Lewis | 22:13
+ So, we only celebrate with American friends. We only celebrate because it's... Isn't it? It didn't happen in England, right? Even though it's English people, some English people that did it never came back. The tradition never came back. We're aware of it.
+But, if we have American friends, we will have Thanksgiving with them because they're in England, but we do not celebrate it.
+Vinh D. | 22:47
+ You see...
+Lewis | 22:47
+ But we have the sales, right? We have...
+Vinh D. | 22:50
+ The Black...
+Lewis | 22:50
+ The same sales, yes, so. In Vietnam, their sales... Yeah,
+Vinh D. | 22:58
+ Yeah, how w how is that like is it like...
+Lewis | 23:02
+ It's very good.
+Vinh D. | 23:03
+ Real really do they sh do you shop on this time of the year?
+Lewis | 23:09
+ I never normally do because there's nothing I really want. I don't really buy things, I think, but this year, yes, I'm going to buy microcomputers. Micro, computers, like raspberry pies. Do you know raspberry pies?
+Vinh D. | 23:27
+ Yeah. Yeah, I have heard a little bit about it, but haven't seen it in late lately. Touch it on...
+Lewis | 23:35
+ So they're going to be on offer like the single compute for one dollar. So my plan is to have the AI model as my house as a system. So I'm going to put them around the house so I can talk directly to the IDE instead of an AI assistant. I'm going to talk straight to the agents...
+Vinh D. | 24:03
+ Okay...
+Lewis | 24:04
+ Instead. So that's my plan to make it so I can do more work. Not near the computer. It's my plan.
+Vinh D. | 24:13
+ Gonna be same laer, Alexa.
+Lewis | 24:16
+ No, the same idea, but instead of it. You know, Alexa, I can't say to Alexa, hey, Alexa, create me a file. Or hey, Alexa, go through my computer and delete anything in the download files. My Alexa will not do that, but I can make I can have the same Alexa, but make it so I can it will run.
+You know Microsoft, what's it called visual Bait. No, Visual Studio. Right?
+Vinh D. | 24:48
+ Okay?
+Lewis | 24:49
+ So if it...
+Vinh D. | 24:49
+ Yeah...
+Lewis | 24:49
+ Can run Visual Studio and run the command line, it can do anything like. So that's the idea. So it's Alexa, but super height super.
+Vinh D. | 25:01
+ Well, that must be cool. You. Yeah...
+Lewis | 25:04
+ Yeah, and I need to sync basic computers. They're literally tiny, right? For the processing of the audio and to send to the main computer. So they're going to be a dollar in the blockchain sale, so I'm going to buy twenty of them.
+Vinh D. | 25:25
+ That's cheap...
+Lewis | 25:26
+ Yeah. Really cheap. They're about...
+Vinh D. | 25:28
+ For, like a chip in it like a processor...
+Lewis | 25:31
+ Let me...
+Vinh D. | 25:32
+ Is that's gonna be a...
+Lewis | 25:32
+ Yeah...
+Vinh D. | 25:33
+ A processor in it?
+Lewis | 25:34
+ Let me show you. Its called raspberry pie.
+Vinh D. | 25:39
+ I have...
+Lewis | 25:39
+ No...
+Vinh D. | 25:40
+ From my brother. He was studying hardware engineer, the electrical engineer, and then he told me about this.
+Look at this. $70 for one year.
+Lewis | 26:01
+ That's different, that's slightly different. I'll show you the one here. So I need to reconfigure my screen because it's a bit messy. Super zoomed in. Here we go.
+I'm going to change motorcycles as well.
+Vinh D. | 26:27
+ You going to buy a new one?
+Lewis | 26:29
+ Yeah, I'm going to get a full manual bike. I have a semi-automatic, but I want a full manual, so not nothing great, just a winner. So here we go, just with the...
+Vinh D. | 26:46
+ Wind. It's a harder one.
+Lewis | 26:48
+ Yeah. So I'm going to try and get a good deal if there's a good deal, because I want the power. I've never had a manual, just semi-automatic. I want the automatic. So it's a good deal, but this is the computer, right?
+Normally it's $15.10, but they're going to be $1 this weekend. So I'm going to grab a whole load of them and buy microphones for them and build my own Alexa, right?
+But the Alexa will work on the command level, so I can say, "Install this from GitHub," right?
+Vinh D. | 27:30
+ So... Is able to access your computer, do...
+Lewis | 27:34
+ Yeah, everything, because it works on the command line, whereas Alexa doesn't work on the command line, right? She can't work the terminal, but this will be able to. So I can say, "I want you to order me a pizza from Grab," and it will spin up an emulation of Grab on a phone Android, and then it will navigate, and then it will order the food through emulation.
+So we have a fake Android phone on the computer, and it can control a whole phone, right? But it will be able to control an iPhone, an Android phone, a Linux computer, a Microsoft, and a Windows computer. It can control websites. It can control, you know, lots of stuff just from a small computer and then the microphones in the house so that I can work while doing other things is my is the goal, especially at the price.
+Yeah, so what?
+Vinh D. | 28:48
+ But. Yeah, and please sell me one and maybe I will scare my. I can scare my wife with this, right? But you have...
+Lewis | 28:54
+ Yeah.
+Vinh D. | 28:57
+ To turn on your computer like 24 on seven.
+Lewis | 29:01
+ So I bought, you might have them in your office, do you know, like Del Optiplex or here we got Alexa. 3070, I think it is. So I.
+Vinh D. | 29:16
+ You got that?
+Lewis | 29:17
+ Yeah. So these are computers, but they have laptop motherboards inside, so they're very power efficient. And then I put Linux on them so they're even more power efficient. And then I just lead them on and it is okay to run this.
+And they're cheap, they're very cheap. Like $50 $60 secondhand... Because they're, like, from Japanese offices. And then I just. And then the AI is on that.
+Vinh D. | 29:50
+ Okay, it but it still run smoothly.
+Lewis | 29:50
+ Yeah, super smoothly. Yeah, it's got a... They got I 5858 8500s in. So they got pretty okay processes.
+Vinh D. | 30:09
+ Maybe...
+Lewis | 30:09
+ Right?
+Vinh D. | 30:09
+ It's 4 core and, all both...
+Lewis | 30:12
+ Yeah...
+Vinh D. | 30:13
+ Right for...
+Lewis | 30:14
+ It's good enough. It's that perfect level. It's not great, but it's not bad.
+Vinh D. | 30:21
+ Yes.
+Lewis | 30:21
+ It's the $60 5060 dollars, is amazing. Yeah.
+Vinh D. | 30:27
+ Okay. Yes.
+Lewis | 30:28
+ Yeah. Yeah. Because Japan sells computers to Vietnam, right? They sell the old office ones, and the Vietnamese computer shops buy them in bulk. They buy whole things. Then I just go into the shop with some fruit and get a good discount.
+Yeah, so it's pretty... Okay, so what are you going to get in the sales? What are you looking for?
+Vinh D. | 31:01
+ Really, I don't like to shop special. Go to the mall at this time because it's going to be crazy.
+Lewis | 31:12
+ Hey...
+Vinh D. | 31:13
+ The price is not actually going down a lot, but let's see what I'm going to buy. Maybe clothes, sneakers, and Stripe.
+Lewis | 31:29
+ I need to get new shoes. I need that to be one thing I need to get. I lost a pair of trainers. I lost one pair of trainers. Destroyed. I left them in my... And there was some water and sand and the trainers fell apart and then I just lost a pair of trainers. I left them somewhere.
+Vinh D. | 31:51
+ What? What is it? I'm sorry...
+Lewis | 31:53
+ Shoes. Running shoes, my...
+Vinh D. | 31:55
+ What? And the name of the shoe is bad.
+Lewis | 31:58
+ There, no, sorry, my running shoes we called in English in England, we call them trainers.
+Vinh D. | 32:06
+ Twainer okay...
+Lewis | 32:06
+ Yeah. Trainers. So I had a pair of expensive trainers, and they had sand and a little bit of water. They were a little bit wet from the beach, and I left them in the bottom of my... Because of the sand and the water, they literally exploded. The shoe just came apart. All the glue came off.
+Then I left a pair of running shoes in a gym, and they're gone, obviously, and so I need to buy another pair.
+Vinh D. | 32:43
+ Because yeah, maybe of the assorted water. I forgot. You...
+Lewis | 32:47
+ Yes. Okay, yeah...
+Vinh D. | 32:47
+ Go buy fishing stuff because it's going to be on sale. This is... Because they have to wait until they get to come out with a new product, so it's going to be on sale.
+Lewis | 33:01
+ So what are you going to buy? What fishing equipment do you need? What do you want?
+Vinh D. | 33:07
+ It's never... We have a system that... The coke that never... Enough anything that we can buy, we're going to buy extra. For example, for bass fishing, we use this called the... I don't know, yeah...
+Lewis | 33:24
+ Yeah, let me close this window. Ii wow...
+Vinh D. | 33:28
+ Like this, yeah, like...
+Lewis | 33:32
+ Yeah, it's like a dragon...
+Vinh D. | 33:33
+ Sometimes we make it by ourselves.
+Lewis | 33:35
+ Fly. Yeah...
+Vinh D. | 33:36
+ Yeah, I don't know why they ate it, but this is a really good one. When we reel it's going to make some sound by... Just going to check it... We got... We call it Cha Bay. It's going to lay checking and it makes sound, and the fish is going to chase them.
+Lewis | 34:00
+ That's pretty cool, that's really cool. And...
+Vinh D. | 34:02
+ And some Hamlet in here, I think for the fly fishing. We put a lot of this kind of... Lower, in the parks. So people can share and pick it up at the park. I don't know, some people just take off.
+Lewis | 34:20
+ Yeah...
+Vinh D. | 34:20
+ Took off.
+Lewis | 34:22
+ So on the lure, do you put bait as well? No, just a...
+Vinh D. | 34:29
+ I don't use a bait. We use...
+Lewis | 34:32
+ Wow w...
+Vinh D. | 34:32
+ Like with... I mean, that I don't use live bait or any, like, smell, because we don't. Yeah, we only use. I only use, like, the, what? Plastics...
+Lewis | 34:45
+ Yeah, wow, that's pretty impressive. Do you play any jeez, do you play fishing games?
+Vinh D. | 34:55
+ No.
+Lewis | 34:58
+ After the lesson, I'll send you. I'll see if I can get the file for you. But there is... I saw it when I was looking at Grand Theft Auto being hacked, but there is a fishing and hiking game, and I was like, "Yeah." Ding. Let me see where it is. I was dinging... I'm sure he likes hiking, right?
+Yeah, and fishing, it's a cozy fishing-hiking game. But I will find it because I don't think it's going to load. What?
+Vinh D. | 35:31
+ The hiking game. Hiking is just the experience left you being outdoor and being in the nature and...
+Lewis | 35:39
+ Yeah, let me...
+Vinh D. | 35:40
+ They put it in the game.
+Lewis | 35:42
+ Yeah, because it's...
+Vinh D. | 35:42
+ That's crazy.
+Lewis | 35:42
+ Like a cozy game, you know, like... Here...
+Vinh D. | 35:45
+ Yeah...
+Lewis | 35:45
+ We go. It's literally called "Fish and Hike." You would go to the show the page. Let me send it to you. I was... Okay, I'll download it for Bing and then put it on GitHub, because I'm sure it's not way that much, but that's the link there.
+Vinh D. | 36:12
+ Look cute.
+Lewis | 36:14
+ Yeah, it's like a yeah, it's mostly positive. It's positive. It's got positive reviews. Only 21, though.
+Vinh D. | 36:22
+ This might be a good game if, we can play like, cor...
+Lewis | 36:28
+ Yeah...
+Vinh D. | 36:28
+ What are the people?
+Lewis | 36:31
+ It's single-player this one...
+Vinh D. | 36:33
+ Yeah...
+Lewis | 36:34
+ Single player is there any co op fishing games co op but have, co op fishing games what did it do?
+Vinh D. | 36:50
+ I see that you play the "Oxygen," something. I forgotten it.
+Lewis | 36:57
+ Yeah, oxygen not included.
+Vinh D. | 36:59
+ Yeah...
+Lewis | 37:00
+ Yeah...
+Vinh D. | 37:00
+ I used to play it at... Well...
+Lewis | 37:03
+ I used to play it as well.
+Vinh D. | 37:04
+ Yeah, just not much. A few hours, maybe. Yeah, I...
+Lewis | 37:09
+ Okay. Just a few.
+Vinh D. | 37:12
+ Maybe I don't want to. I cannot travel to our other planets. I just stay on that planet. I try to build my empire on that planet.
+Lewis | 37:28
+ Yeah. I do love that game, right? Hang on, but I think it's the best game to play in the background, right? To have in the background because you...
+Vinh D. | 37:42
+ Yes...
+Lewis | 37:42
+ You can plan and you don't have to really do anything, right? So when you're doing studying or you're doing work, you can have it running in the background and then you can come back to it, right? That's what I like about it, but I think I have... I don't know how many hours, right? I don't know, maybe it's not a lot, maybe it's not a lot, but I feel like it is.
+But it's fantastic. Yeah, but I agree. Getting into space is very difficult because you have to do all the heavy industry. Okay...
+Vinh D. | 38:14
+ Yeah, like collect the yeah, like some way. How do you call it? Like the me matter is crystal things. The crystal things that we have to mine them.
+Lewis | 38:34
+ The crystal things, the wheezy...
+Vinh D. | 38:38
+ I'm not sure. It's all about the... Crystal things that we have to mine to be able to build things to travel, add...
+Lewis | 38:50
+ I can...
+Vinh D. | 38:50
+ Some fuel or think. Yeah...
+Lewis | 38:53
+ Okay, I can't remember, I normally... I love the farming games. I like games with farming. Now, if you like that game, there's a better game. Which is probably one of my favorite games ever. It's called Don't Starve, and...
+Vinh D. | 39:11
+ I know it. I'm. My friends. I'm. My friend. I just this were like ten or fifteen years ago. We played all night. Yeah. Don't stop. Together...
+Lewis | 39:22
+ Yeah, I...
+Vinh D. | 39:23
+ Yeah.
+Lewis | 39:24
+ Used to have a like a group. There used to be like twelve of us or something, 1012 of us playing don't Style. Yeah, it's pretty good. That game is great. I actually re downloaded it. I'm gonna start playing it again because the I haven't played in a while. I was thinking, you know, I don't want to go out and drink or anything at the moment. I just want to stay at home.
+So I think I will start playing it just to distract me as well. But I do have something I prepared something but today if you would like to see it. Yeah. Okay, let me belo. Okay, here we go. DDD I don't know if you've ever seen this before. Have you ever seen Jeopardy on TV?
+Vinh D. | 40:20
+ I applied it before when I was in school.
+Lewis | 40:24
+ Okay, so it's me versus you, and it's Jeopardy. Okay. So there are extra hidden things inside. But obviously, you have fishing trivia, Wild UK history, surprising US history, untold European history, epic Vietnam history.
+Okay, so as you know, it gets difficult with the rule. What was it called as the price goes up? So if you don't answer, it gets passed. Then if you get it wrong, it minuses the points. Okay, so which category would you like?
+And how much for?
+Vinh D. | 41:09
+ So when I just want to clarify. So I have to big it. And if IB it I have to answer it alight...
+Lewis | 41:18
+ You don't have to answer it, you can skip and it just gets deleted. The question gets deleted, but if you can guess and if you get it right, you obviously get the point. But if you guess and get it wrong, it minuses the points.
+Okay?
+Vinh D. | 41:34
+ Okay so if not sure like I shouldn't like...
+Lewis | 41:36
+ Yeah.
+Vinh D. | 41:39
+ And sorry yeah just keep it dr okay so I'll go first... Okay al be surprising US. History hundred dollars...
+Lewis | 41:56
+ Okay, I... With the question, so I don't know, I... In 1803, the US doubled its size overnight by buying 828,000 square miles from France for $15 million. What was the massive real estate deal called?
+Okay, I know the answer. It's called the Louisiana Purchase. I believe I could be wrong. So I think it's the Louisiana Purchase.
+Vinh D. | 42:37
+ Wow, cool. Okay...
+Lewis | 42:37
+ Yeah, I...
+Vinh D. | 42:40
+ That's a hundred dollars one that's as magnsense come on...
+Lewis | 42:47
+ I think it's because it's so famous. I think it's because it's so famous even I know it. When I was reading it, I was like, "I would not know this." Then when it got to France, I was like, "It's the Louisiana Purchase." I did not know until it was...
+Vinh D. | 43:05
+ Let's get...
+Lewis | 43:05
+ Get the...
+Vinh D. | 43:05
+ To know...
+Lewis | 43:05
+ $100. Yeah. Okay, so now it's my goal. I will go for a wild UK history for $300. Nice. In 1605, Guy Fawkes was caught guarding 36 barrels of gunpowder beneath Parliament. How do Britain still remember that failed plot every November?
+So basically, someone tried to blow up our government, right? 1605. So they... Like, burnt him on... They put him on a fire, and they burned them. So every year in England, on November 5th, we do it again. We make a figure, like a guy, and then we burn him on a fire, right? Which is crazy.
+Then we have fireworks, like the Fourth of July, right? It's a bit weird, yeah. So bonfire night with fireworks, giant bonfires, it's a huge fire and burning a guy an effigy, it's pretty cool.
+It's really cool.
+Vinh D. | 44:20
+ Okay. And f...
+Lewis | 44:20
+ Yeah, so, and we have hot chocolate, hot dogs, marshmallows, and it's very cold, right? It's really cold, but we...
+Vinh D. | 44:28
+ Is it going to be a one bigger than that or? It's just. The fires.
+Lewis | 44:35
+ The fire...
+Vinh D. | 44:36
+ Okay...
+Lewis | 44:36
+ It's normally huge. We burn a lot in Ireland, they make it really big, like the size of a building, but children love it, and there's lots of fireworks. Very normal English thing. Okay, so which one would you like?
+Vinh D. | 44:51
+ I'll pick the fishing.
+Lewis | 44:55
+ Hundred dollars. Okay. Nicknamed "Oy a bucket mouth" by American anglers, which freshwater fish is the number one most popular sport fish in the US, including Virginia Lakes?
+Vinh D. | 45:13
+ It's gotta be bas fishing.
+Lewis | 45:15
+ Bass okay, here we go. Hey, there we go. Yeah, fast question. Nice. I'm going to go for an epic Vietnamese history 100. No way I'm not going to get this unless it's about... Here we go. Don't invading Southern Chun fleet over hidden iron-tipped wooden stakes at high tide. Did not know this ending 1000 years of northern rule. Where was this legendary trap? Okay.
+Where would...
+Vinh D. | 46:01
+ Don't it up...
+Lewis | 46:02
+ Heart that I'm going to guess everything happens in... Yeah, I feel like everything happens...
+Vinh D. | 46:11
+ No, it's...
+Lewis | 46:12
+ Okay...
+Vinh D. | 46:12
+ Gonna be in the north. Nope, I think we...
+Lewis | 46:14
+ Is it in the normal...?
+Vinh D. | 46:15
+ Don't her yet at the time we don't have her yet we haven't have her. It's gonna be a but down here.
+Lewis | 46:21
+ Okay wow okay I'm gonna research this today I'm I have no idea of this history the back dang river where...
+Vinh D. | 46:35
+ Actually that was my school name wing was my, middle school name a middle school. Yeah...
+Lewis | 46:44
+ So what did he do? What did he lure? How did he do it? He lured a fleet of ships onto spikes.
+Vinh D. | 46:54
+ Like he we for the tide...
+Lewis | 46:59
+ Yes...
+Vinh D. | 47:00
+ How do I say it?
+Lewis | 47:02
+ The tide.
+Vinh D. | 47:04
+ Yeah. And then when the waters is when they get in, the water is high. And when they. And they just try to find them and like, they use the small, smaller bolat compared to the Chinese boat. And they just try to, like, keep them in dusk errors until the water is going low. I don't know, it's tied up low tide.
+Yeah, they wait for the low tie and then it's good, yeah...
+Lewis | 47:35
+ Alright, I'm gonna add...
+Vinh D. | 47:36
+ And the...
+Lewis | 47:36
+ It to my...
+Vinh D. | 47:36
+ The Chinese boat was stuck, yeah, at the time, so...
+Lewis | 47:42
+ Bucked River. Okay, you get which one would you like? The...
+Vinh D. | 47:48
+ Okay, so, let me be. Untold Europe history. Hundred dollars.
+Lewis | 47:56
+ A hundred dollars. Here we go.
+Vinh D. | 47:59
+ Wish a hundred of...
+Lewis | 48:00
+ Yes, nearly 500 years before Columbus sailed in 1492. Which Scandinavian seafarers, led by Leif Erikson, around the year 1000, built a settlement in North America? I don't know the exact name.
+Vinh D. | 48:22
+ What is the seafarer?
+Lewis | 48:24
+ Seafarers are people who are very good at the sea. They're very good at traveling the sea. You could call the British seafarers. The British and the Americans, to be fair, but not Vietnamese. The Vietnamese are not seafarers, and neither are the Chinese, right?
+But the Europeans are very good seafarers, and there's a culture of seafarers from Scandinavia. They... You want to...
+Vinh D. | 48:59
+ You can answer this.
+Lewis | 49:01
+ Skip, I...
+Vinh D. | 49:01
+ You... Yeah...
+Lewis | 49:02
+ Think I don't know what they're going to call it, but the Vikings, yeah, the Vikings...
+Vinh D. | 49:10
+ Yeah.
+Lewis | 49:10
+ So the Vikings went to America, right? They went...
+Vinh D. | 49:16
+ Really? Before the Columbia Columbia...
+Lewis | 49:18
+ Yeah, I think they went to North Scotia or something. North Scotia is that what it's called, the island place in America north of New York? You have no Scotia or something...
+Vinh D. | 49:32
+ In the...
+Lewis | 49:32
+ Right?
+Vinh D. | 49:32
+ Bay Area...
+Lewis | 49:34
+ Yeah, they were there. Yeah...
+Vinh D. | 49:39
+ But what happened to them? Why they don't live when the Columbus explore the US they couldn't find them.
+Lewis | 49:49
+ Because they're not settlers. They like, they go somewhere and they take and they run away. They're bikings, right? They rade you say they raid, so they I think...
+Vinh D. | 50:01
+ Yeah.
+Lewis | 50:01
+ They were in Greenland, right? Greenland as well... But they go and they steal, right? So they'll come to England and they'll steal our women, right? That's why they're so good-looking because they go to different countries and steal all the pretty...
+Vinh D. | 50:18
+ You told me that...
+Lewis | 50:19
+ Women. Yeah. Okay, so now it's my go. I will go for... I'll leave this for you. I'll see if you can get this one. But I'll go for shipping. Surprising. Sorry, US history, which now I'm not going to get. Which US President worked at Dakota Cattle Ranch led the Rough Riders and inspired Teddy Bear after refusing to shoot a tied-up bear on a hunting trip? Roosevelt, President Roosevelt.
+Vinh D. | 50:53
+ This is. How do you know? These are h...
+Lewis | 50:58
+ How do I know? I...
+Vinh D. | 51:01
+ Heard this before...
+Lewis | 51:03
+ Well, I don't know, but the teddy bear, right? Teddy Roosevelt is his nickname. Teddy Roosevelt. I don't know that that's the answer, but I think and I know that it's a Roosevelt, right? Let's have a...
+Vinh D. | 51:27
+ After the...
+Lewis | 51:27
+ Look, it's... Yeah, so I just know his nickname, right? Teddy Roosevelt? But...
+Vinh D. | 51:36
+ What do you know that was the tied-up bear on a hunting trip?
+Lewis | 51:46
+ I don't know. The room Teddy Roosevelt refused to shoot up a tied-up bear during a hunting trip...
+Vinh D. | 52:08
+ Yeah. Okay, so somebody tied it up for him to shoot, but he refused to shoot it.
+Lewis | 52:17
+ And that was the that's how the teddy bear came to me. The invention of the teddy bear. The soft plush toy, right? The. The toy?
+Vinh D. | 52:27
+ That's fun. Yeah.
+Lewis | 52:28
+ Yeah. I did not know that. Because there was a political cartoon about it and it inspired the toy. Wow, I did not know that that's how the teddy bear came to be. That's weird, that's crazy.
+Okay, did I do 200? Okay, which one would you like?
+Vinh D. | 52:54
+ I do epic history. I'll get the point back. Maybe, 500 so I can be you long before.
+Lewis | 53:05
+ Okay, Denang or HubSpot? Which central Vietnamese port?
+Vinh D. | 53:11
+ It's going to be easy, Hoang.
+Lewis | 53:13
+ I yeah, this is easy, yeah. Yeah, damn it...
+Vinh D. | 53:18
+ Do you know, Carol...?
+Lewis | 53:20
+ Yeah.
+Vinh D. | 53:21
+ It's... Yeah, I think...
+Lewis | 53:22
+ Sure...
+Vinh D. | 53:22
+ It's Japanese, Ram...
+Lewis | 53:26
+ It's nice...
+Vinh D. | 53:27
+ Udan, but Vietnamese style, maybe.
+Lewis | 53:31
+ Yeah, it's more like the sauce, right? The noodle and the sauce, right? The sauce is really nice. The...
+Vinh D. | 53:37
+ My father told me that the Japanese couldn't find a way to make the Udon down here. So that's the only way that they met. An attempt to try to mimic the real one but they couldn't do it.
+Lewis | 53:51
+ It's nice. It's nice.
+Vinh D. | 53:52
+ Yeah...
+Lewis | 53:53
+ You know, I think that I always underestimate it. I think I may have said before because it doesn't seem Vietnamese, it seems Chinese or...
+Vinh D. | 54:05
+ That's right.
+Lewis | 54:05
+ Chinese or Japanese, you know, but I like it. I do like it. Yeah, it's nice, but I eat it with children, I normally eat it with kids love it, they love that dish. Yeah, they love the dish. It's like... The reason. I don't know if it's Chinese or Japanese, but the reason why I think it's Chinese is because it tastes like Chinese food in England. That's what Chinese food in England tastes like.
+Vinh D. | 54:32
+ Maybe because of...
+Lewis | 54:32
+ Like. Like that. Because of the whatsa I...
+Vinh D. | 54:36
+ So sauce. Maybe the men were intd as sauces.
+Lewis | 54:41
+ Yeah, it's nice, yeah, for sure. Yeah, it's nice though, it's nice. So it's your... It's my good. And that was the easy one for 500. I'll go try 500 for UK history in 1752. Britain went straight from...
+I think I can wipe this out as far as...
+In September, what happens in September? Eleven days. I have no idea why we lost 11 days.
+Vinh D. | 55:41
+ You gonna e scape it...
+Lewis | 55:43
+ Yeah. What's the answer? We switched calendars. I didn't realize. We switched from the old Julian calendar to the Gregorian, so we just moved to the European calendar. Okay? I did not know that we changed when we switched.
+Okay, fair enough. So we changed to the modern calendar.
+Vinh D. | 56:07
+ Rich? Straight from stuck to inspiring a general. Angry yelling. Give us... I -811 1. Okay.
+Lewis | 56:19
+ Yeah, because we favored... I think we this favors the year, but in the past, we favored the month, but in the... Because obviously, we care about how many days in a year, right? Not how many months in a year. How many days in a month? We care about how many months in a year now, okay, right, pass, which one would you like?
+Vinh D. | 56:46
+ I'll do 500 fishing...
+Lewis | 56:51
+ In British angling, fishing for carp, pike, and perch is called coarse fishing versus trout, salmon, and game fishing. Where did the word coarse come from?
+Vinh D. | 57:07
+ Speak British angling so I'm done.
+Lewis | 57:14
+ Co s can you guess? Do you know what the word "coerced" means?
+Vinh D. | 57:19
+ The carve bike butge is more like...
+Lewis | 57:23
+ Do you know what "coerced" means to...?
+Vinh D. | 57:26
+ No.
+Lewis | 57:27
+ Come here? Like I kind of tricked you, I... Persuaded you...
+Vinh D. | 57:34
+ Maybe that's the same meaning as TED to make the fish chase out a lower.
+Lewis | 57:43
+ Yeah, do you want to guess?
+Vinh D. | 57:48
+ I only have 500, let's do it.
+Lewis | 57:54
+ Okay. Okay, you're right. Yeah.
+Course like ra...
+Vinh D. | 58:06
+ Ca release...
+Lewis | 58:12
+ Catch a rese...
+Vinh D. | 58:12
+ Because they can eat try someone not the other te because the tastes bad, right?
+Lewis | 58:19
+ I won't take the points because I misled you. I thought it was a coerc.
+Vinh D. | 58:23
+ No...
+Lewis | 58:25
+ Okay, did you... Know this? Did you know this?
+Vinh D. | 58:29
+ Catch it. Yeah, I always do catch and release.
+Lewis | 58:32
+ Yeah... Like, okay, you sure?
+Vinh D. | 58:40
+ Yeah, that's right.
+Lewis | 58:42
+ Okay, I'll do Epic Vietnam. No, I do European history. After a massive volcano eruption caused Europe's freezing year without a summer in 1816, an 18-year-old British writer stuck indoors at late Geneva invented which famous monster.
+Vinh D. | 59:04
+ What? Europe. Living here with us in the 18 years old posts.
+Lewis | 59:24
+ Maybe Dracula, maybe Frankenstein. I'm going to go from... I think it's a girl, I think a girl wrote Frankenstein. Yay. Yes, Mary Shelley. Yeah, I always remember it's the first book I read in secondary school. In high school, I read this.
+It's the first book I got out of the library in high school. Rankenstein... Do you know Frankenstein? Yeah, they make a human, right? They make a monster. Yeah, wow, that's pretty good. Yeah, and Netflix has a good movie. They have a brand new Frankenstein movie of Del Toro. Del Toro.
+Okay, which one would you like?
+Vinh D. | 60:20
+ Well, so 400 years in Vietnam history. That's how I get the point.
+Lewis | 60:31
+ In 400 AD, I know the answer. I think of these two heroic sisters who led an uprising against Han rule, famelessly, okay, riding war elephants into battle and ruling an independent Vietnam for three years. Who were they? I don't know their names, but I would guess their names they're famous for. They lost because they fought a naked army, right? Eventually they lost because the army...
+Vinh D. | 61:05
+ Only one? I don't remember the name of the other one.
+Lewis | 61:11
+ Do they not have the same family name?
+Vinh D. | 61:15
+ No, we call one is Batun, one is Bachk. I think so...
+Lewis | 61:21
+ Yeah, okay, you ready?
+Vinh D. | 61:22
+ Chung and...
+Lewis | 61:26
+ Chun yp, yeah, Chun and track...
+Vinh D. | 61:28
+ Chun and track, and I have by Chun so one Chun and one Chun. Okay. So...
+Lewis | 61:33
+ Yeah, that's fine. The True Sisters. Yeah, they lost, right against the Naked Army.
+Vinh D. | 61:43
+ I don't really remember.
+Lewis | 61:46
+ Yeah. They're famous for, they went they were successful with elephants, right? And then, when they lost the this is so silly how they lost basically the Chinese they lost the gos of Chinese. How did they lose? When they lost against, here we go, famously against.
+Did go. Did they lose? Did they lose against a naked army? Here we go.
+Vinh D. | 62:37
+ Make it up. Arm me.
+Lewis | 62:43
+ That my girlfriend, she lied to me, but what's my girlfriend was like, they lost because the army was naked and they were embarrassed. I was like, what? That's so crazy. I remember. I was in a museum with her. I was in a museum, I was...
+Vinh D. | 63:06
+ I think the reason that they find is that I think they already both of them ha both have had have a half had husband. And, yeah, one of the husband was killed by Chinese. So that's why they raised the what we call it.
+Lewis | 63:30
+ The army...
+Vinh D. | 63:32
+ Yeah, they raised me to fight back because one of their husbands was ill.
+Lewis | 63:39
+ Man. I was in a museum and she was telling me lies. Okay, good to know, good to hear we go. Screen.
+Vinh D. | 63:50
+ That's a good game. About how you can love Vietnam from the beginning until the end. What is they will do by AI, I think they just built recently. The graphic is okay, but I mean, the best way we can learn the history or something.
+No, that have... I think it should have the good versions. Let me share with you. So in case that you can share with the kid in the class so they can...
+Lewis | 64:42
+ Okay. Thank you very much.
+Vinh D. | 64:45
+ History story or something. I it's really cool. Like...
+Lewis | 64:51
+ Thank you very much.
+Vinh D. | 64:52
+ But as ris the MA. You're gonna menace the poli the government and, build the, everything. It's, you know, total war game.
+Lewis | 65:02
+ Yeah, cool.
+Vinh D. | 65:03
+ It seems like that sort of work, but... Yeah, but it's from the beginning and it's going to tell the history of Vietnam. Yeah. On the first day.
+Lewis | 65:16
+ Thank you very much. That's really cool to do. Okay, thank you. Yeah, that's pretty cool. I'm going to send it to my friends' kids today. They love history as well, they as that. That's what's really cool about, Vietnamese boys, right? They love history, right?
+Like English boys, the girls don't care. They're like, I don't know what they like. Domson. Yeah, crazy part is it my cha? Yeah.
+Vinh D. | 65:56
+ Your time...
+Lewis | 65:58
+ Okay, I'll go wild. UK history in 1666, a fire started in a bakery on Pudding Lane and destroyed 13 London houses. Yeah, historians note one huge silver lining. Did the great fire accidentally help Londoners? It killed all the rats. It...
+Vinh D. | 66:16
+ In 19 of he.
+Lewis | 66:18
+ In 1666 a fire started off in a bakery on Pudding Lane and destroyed 13,000 London houses. It's the Great Fire of London. We call it and we have a famous song and we say we have the song goes like this. London's burning. Fetch the water, fetch the water, and it goes on like that.
+But the fire killed the rats. We had the black. The bubonic plague was rife in London. It was killing everybody and no one knew about germs. We had no idea what germs was. It was killing one in four people in London. The plague. One in four people.
+So the fire helped kill lots of the rats. It wiped out the slums and helped end the great plague of London, killing the rats and fleas. Yeah, so it was a good thing, but now this is Pudding Lane is Baker Street. We call it Baker Street now, and it's the train you get to Oxford. So Baker Street is how you get to Oxford from London. But famous, really famous. All children learn in England the songs of this fire, which is very famous. Which one would you like?
+Vinh D. | 67:52
+ Hold on. Lois. I have a question about the silver lining. What? What? What does it mean?
+Lewis | 67:58
+ Good. So when something bad happens, but it has an unforeseen bonus, a good thing unforeseen bonus for...
+Vinh D. | 68:08
+ Okay, so it's because of Silver Linings.
+Lewis | 68:10
+ Silver lining. Yeah, like a cloud. We say every cloud has a silver lining, so even if it rains, right? There's a good thing about it, right? So in a bad situation, there's always a good thing. Okay, so a silver lining might be like, "It's raining."
+But I get to spend time with my family, right? I can't go out and do what I want, but at least I got to stay inside. So we say, "The silver lining was I got to stay at home or my flight was canceled." But the silver lining was I met new people, I met a new friend.
+So in a...
+Vinh D. | 68:52
+ Like Lucky in...
+Lewis | 68:55
+ Yeah...
+Vinh D. | 68:56
+ Same level LA.
+Lewis | 68:56
+ Luckily, maybe optimistic...
+Vinh D. | 68:59
+ Okay.
+Lewis | 69:00
+ Thinking like, when something is bad, not bad, but it's not ideal, you see the good in it, you see the good. Okay, yeah, I don't know, let's see, I missed the flight got canceled, but I met new friends. I met some new friends because they were like, "Stay with us while you get the next flight." It was cool, and I had a great time, right? Even though it was annoying, I met some new people, right? Silver lining... Yeah, did you have any silver linings recently?
+Vinh D. | 69:43
+ I cannot recall any. Silver lining...
+Lewis | 69:49
+ Okay, I think I've had one. The AI messaging, I couldn't... I was really annoyed with myself because I couldn't get the website to work. I was like, "Is there something wrong with me?" Because obviously the language I am... I just being stupid.
+But then I felt really bad, right? But then I managed to create something new, my AI Zallo messaging service, and now I realized there's nothing wrong with me. It was just the website. Now I have this cool tool so now I can annoy people. I'm going to annoy my friends now, which is really good.
+Okay, so silver lining. Is it my time or your time? Yeah...
+Vinh D. | 70:39
+ My time. So I do 300 minutes history.
+Lewis | 70:44
+ Okay, sure thing. What did you get the daily double so you can either decide how you can say if you get double, right? So it should be 800, but you get to choose who plays me or you. Yeah. Okay, here we go. Around 600 BC to 200 AD Northern Vietnam's Domson culture. What the hell is Domson culture? Cast massive bronze instruments decorated with sun rays, boats, and flying birds. What are these iconic treasures called? Don't...
+Vinh D. | 71:33
+ My God, my 800 score points. Come on, this should be the 501.
+Lewis | 71:45
+ Massive instruments. Why have I not seen sunrise v...
+Vinh D. | 71:51
+ No, yeah, what are the treasures? This is asking about the drum...
+Lewis | 72:02
+ To do, yeah, okay, yeah, it's a drop. Okay to...
+Vinh D. | 72:12
+ Drumums drum. Yeah...
+Lewis | 72:13
+ Yeah, don't... Yeah, chon dong, okay. I never looked at what the big drum or the small...
+Vinh D. | 72:27
+ The drum. It's going to be a drum, but...
+Lewis | 72:29
+ Yeah...
+Vinh D. | 72:29
+ They like how to say the... How to they mark? They draw some boats and flying birds on it. In the middle, it's going to be a sun ray.
+Lewis | 72:48
+ I never really looked at Trom Loom before, like, you know what I mean? Like, I never looked like I've seen them. I never looked closely at them. I don't really see drums anymore. Okay? Pretty cool.
+Vinh D. | 73:02
+ I haven't seen them in. In like physically and...
+Lewis | 73:07
+ Yeah. I don't know...
+Vinh D. | 73:08
+ Because I think...
+Lewis | 73:08
+ When the...
+Vinh D. | 73:09
+ They are in the north side in the south...
+Lewis | 73:13
+ Okay, m okay.
+Vinh D. | 73:15
+ Because yeah, I think at the time in the south is the south follow the Thai culture not the Chinese culture. So we are different. They were different country at the time. Ass...
+Lewis | 73:36
+ Who do you think has bigger weddings? The North for the South weddings like, who has bigger weddings?
+Vinh D. | 73:44
+ Now, you mean now...
+Lewis | 73:46
+ Yeah, generally. Now, do you think there's bigger weddings in the North or the South?
+Vinh D. | 73:54
+ I think we should be the norm because they. Yeah, they try to. No, I mean for the South, some of them make it big, but for the North, because there's a lots of culture and the historic historical site and they follow the specific groups.
+Yeah, but for the South e eer, they don't sometime the like my wife's family, they don't request a lots of like, step by step to, married to get to married her and take her home, but for the not. Yeah, the. The. The. The yeah, the husband have to do lots of things to able to like take the wife.
+Lewis | 74:39
+ Fight this dragon? No, yeah, like gold, right? What things like gold you have to give gold and normally or I don't know.
+Vinh D. | 74:52
+ No, they're going to request us for the sound. I'm not sure about the North. I haven't attended any wedding in the North. Just see it, the video or on the social media. So... But for the South, they go... I think both are going to request a specific amount of money.
+So yeah, you...
+Lewis | 75:14
+ Yeah.
+Vinh D. | 75:17
+ Should have some money to be able. Yeah, and then after that money you have to repair a lots of, like food a lots of things. And, yeah, and you have to host the wedding network as well. In I think in the US it's better, right? For the US the right?
+Lewis | 75:40
+ Yeah, the bri bris father pays...
+Vinh D. | 75:44
+ Yeah, we got to share. If somebody buys the rings, the auto is going to pay for the wedding. So it's fair. But in...
+Lewis | 75:53
+ In Vietnam, in Western culture, the dad of the bride pays... Right? Yeah, and if he doesn't, it's a huge shame, it's really bad. So if you get married, right? Say you get married to an American, right? Or a British person, and the father does not pay, you can bully that guy for the rest of your life. Not really, but it's the culture like... I would never do that. I would never do that.
+But he's like a piece of trash. It's a thing. My parents would never do this, right? My parents are normal people. But if I married a woman, right? And she did not pay for the event.
+I'm a normal English person or American, and my parents or my side of the family had to pay for my... My dad would hate him forever. They would... Trash, right? That's how it is. It's not nice, right?
+Vinh D. | 77:01
+ The same like in... You mean inland. So the...
+Lewis | 77:05
+ Even in...
+Vinh D. | 77:05
+ The bright...
+Lewis | 77:08
+ Yeah. The bride's father of the bride. We say the father of the bride. If he doesn't do it, then if he doesn't pay, right, then he's a loser. So, for example, you know Prince Harry and Meghan Merkel, right?
+Vinh D. | 77:26
+ Okay.
+Lewis | 77:26
+ The American woman who married into the royal family. That's why she's hated, right? Because obviously she could not pay for the wedding. There is no way her family can pay. It's a royal wedding, right?
+But it doesn't help that the dad doesn't talk to Meghan... Right? So in England, it's like low class, right? It's low class, but no one cares. It's the media, right? Because they can tap into this culture, but yeah, you... The groom pays, right? But in Vietnam, you share, right? In Vietnam...
+Vinh D. | 78:05
+ No...
+Lewis | 78:05
+ No, who pays?
+Vinh D. | 78:09
+ The husband's family should pay for everything maybe in... Yeah, I think the husband's family is going to pay for everything.
+Lewis | 78:21
+ I understand. Yes, but then...
+Vinh D. | 78:22
+ Maybe hers, in Ho Chi Minh City and our family. All my friends as well. Like the husband's going to pay for everything.
+Lewis | 78:36
+ But people give you money.
+Vinh D. | 78:40
+ Yes, but not the last. Compared to... I haven't... My wedding is going to be in the future, not now. Next year, maybe. So...
+Lewis | 78:59
+ Okay, yeah.
+Vinh D. | 79:00
+ Basically, we're not going to expect any money from people. So, if we host this as beautiful as we want, but we don't expect money from people if a...
+Lewis | 79:19
+ Where is your wedding going to be?
+Vinh D. | 79:22
+ It's gonna be in, Hotman City.
+Lewis | 79:25
+ Okay, take the money then, take the money, everyone's going to give you money. When I go to a wedding in Vietnam, they have a box, right? And everyone gives a lot of money, right? Yeah, like you pay for the wedding. You pay for the wedding, but the community pays, right?
+It's normal. Like every...
+Vinh D. | 79:46
+ Yeah, I mean, that is normal, but people do like... So we like Swano. You expect... $10,000, I mean, $500,000... Down from beta, right?
+Lewis | 80:00
+ Yeah...
+Vinh D. | 80:00
+ And then you're gonna, just try to, take a table like buy the five thousands Vietname dong n not 5005 millions vin down...
+Lewis | 80:18
+ Per table.
+Vinh D. | 80:19
+ Table to table. Yeah, to cover the fee and everything expense. But for me... No, I don't see the wedding thing as the event to make money. So...
+Lewis | 80:37
+ Okay, yeah, fair enough. I understand, but in Vietnam, people definitely see it to make money, right?
+Vinh D. | 80:45
+ Yeah, a lot of people see it as a...
+Lewis | 80:45
+ Yeah.
+Vinh D. | 80:47
+ Way to make money. No...
+Lewis | 80:50
+ My girlfriend says you make money at the wedding, you make money. Okay.
+Vinh D. | 80:56
+ But the problem is, I don't like it. There's a lot of events in a wedding before your official wedding in the restaurants. There's going to be a lot of steps.
+Lewis | 81:11
+ Yeah. So do you have to pay for the whole wedding? Yes...
+Vinh D. | 81:19
+ Yes...
+Lewis | 81:19
+ Wow, crazy, yeah...
+Vinh D. | 81:24
+ Crazy, but no choice.
+Lewis | 81:26
+ Pard, this one...
+Vinh D. | 81:28
+ But, I mean, there's no choice. We have no choice. Yeah...
+Lewis | 81:31
+ Yeah. I like it, but in modern England, not culturally, but modern England, the husband and the wife both pay, no one else. So if modern people pay for their weddings in England, I would pay for my wedding with my wife.
+Right, we wouldn't...
+Vinh D. | 81:55
+ Yes.
+Lewis | 81:55
+ Include the families, we wouldn't include the families because just to make it easier... No one gives money, right? It's not normal. But that's modern England. Yeah, but historically... Yeah, it's better.
+Vinh D. | 82:13
+ Co like you only invite a birboarder to, like, are your favorite people instead...
+Lewis | 82:19
+ Yeah.
+Vinh D. | 82:19
+ Of like in like people you never met before, your parents, friends or somebody that you haven't seen them for a while. 1020 years. Yeahs...
+Lewis | 82:33
+ I remember once, my friend, he sent me a message, right? He was like, I'm very sorry. I'm not inviting anyone to my wedding. We're going abroad for the wedding, and we just. Obviously, it's going to be expensive and, you know, we're inviting no one.
+And I said to him, where are you going for your wedding? And he's like, the Caribbean to Barbados. And I was like, Man, I live next door, I'll come. And he was like, damn it. Yeah, I don't think he wanted to fight me. I don't think so, but I went. I went ca.
+It's like. It costs like. 50 pounds.
+Vinh D. | 83:11
+ A trend here. I mean, there's a trend in the US because how expensive the wedding is. And they can, get. I mean, they can buy a house instead of, like, creating a wedding in. In the US, people don't come with money. They don't give you the money as a gift.
+So now, is that a trend in my friend and my brother's friend group is that we're gonna, like, rent a ABB like a big house and then invite everyone to that house and lay in droy with us like a few days, and that's gonna be that that's it, nothing else.
+You know, it's more ceremony. Yeah.
+Lewis | 84:03
+ Yeah, that's pretty good. So you have to do the morning ceremony, right? So you have to wake up early and you have to have the red carpet right on the floor or something. I think when you get married on the day, and then you're in the house, right?
+So you'll be in whose house? Will you be in your family house when you get married in the morning?
+Vinh D. | 84:27
+ So it's going to be an outhouse. We drive to my wife's house...
+Lewis | 84:34
+ Yes.
+Vinh D. | 84:34
+ And then, we do some, I don't know, some ceremonies. There's, like. Yep, and then, I'm not really I'm not sure about the process. I'm. I'm waiting to hear from my parents as well. So...
+Lewis | 84:52
+ I think you exchange gold.
+Vinh D. | 84:54
+ It's complicated.
+Lewis | 84:55
+ Yeah, for sure, I think you exchange gold, right? You exchange gifts...
+Vinh D. | 85:02
+ Yeah, I...
+Lewis | 85:02
+ You give her.
+Vinh D. | 85:02
+ Think so, but I'm not sure it's going to be in her house or our house. Then we will drive back all the way back to our house at the specific time. 8 o'clock on 08:30 something?
+Lewis | 85:19
+ Yeah, I...
+Vinh D. | 85:20
+ Yeah, w.
+Lewis | 85:24
+ I always get in trouble, right? Because my girlfriend's always late. So when we go to a wedding, her dad's like, "Where have you been?" I'll be like, "You have to talk to her. She just sleeps, she's lazy."
+Yeah, but 08:30, right? 08:00 08:30...
+Vinh D. | 85:39
+ No noise. Depends. My parents... They asked the monk about the date. The date that we get married. The time that we should go to her house. The time that we drive back the time that we show her to our family, and there are lots of things.
+So that's why I was like, "Why? But she said, as my parents said, you have to follow it. It's a. It's a culture.
+Lewis | 86:15
+ That's crazy, I did not know you had to ask a monk that's crazy.
+Vinh D. | 86:20
+ Yeah...
+Lewis | 86:22
+ Do you get on with her family, do you get on with her does she have brothers sisters, i imagine so, right?
+Vinh D. | 86:30
+ That's why... But I haven't had a loss of time with them because I live in the US so...
+Lewis | 86:36
+ Yeah, are they... But they said they live in Vietnam, are they super Vietnamese?
+Vinh D. | 86:46
+ That he doesn't... I'm going to be in a better position than you, so...
+Lewis | 86:58
+ I see what you mean. He can't drink like he's osh he.
+Vinh D. | 87:02
+ No, he doesn't at all.
+Lewis | 87:04
+ Okay, okay. Wow, that's unusual.
+Vinh D. | 87:11
+ That's uns...
+Lewis | 87:15
+ Yeah...
+Vinh D. | 87:16
+ But that's...
+Lewis | 87:16
+ It's pretty good.
+Vinh D. | 87:17
+ Good for me because I don't like to drink as much, so I'd like to drink, but I don't like to drink like the Vietnamese style like...
+Lewis | 87:26
+ But you're going to have to drink, right? Because you're going to
+Vinh D. | 87:30
+ Yes.
+Lewis | 87:30
+ Have guests, right? They're going to be like, "Come on..."
+Vinh D. | 87:36
+ So the first day I visited her family here in the US, she has a cousin and friends uncle here. I visited them at the TA and I drank whiskey with them and chocolate and I was the only one who was saying and why this is not a... It wasn't a... Then I think, yeah, I people like me.
+Lewis | 88:10
+ Okay, yeah, you're going to do well at this wedding, yeah, you're going to do well... Yeah, so... Super helpful, okay, very good. He got this one right. I love the word for drum. Right, chroomdom is a nice word. Okay, is it Migo or is it...? Yeah, it's Migo. Right, and so I'm going to go for surprising US history. 500 in 1969. The US Defense Research Project called ARPEDET sent its very first message, "Hello," and it crashed before finishing login between two California universities. Sure. I suppose... What are the universities in California?
+That's for the Internet. What is it? I can't remember the California. It's not MIT. It's not... Is it Princeton? No, I will skip. I can't remember the names of the universities. What's the answer? Being for the invention of the Internet, were the two universities?
+Vinh D. | 89:43
+ I'm not really sure. I think I've read this thing before, but I don't remember. Maybe... I would guess... Yeah, maybe... Yeah, Cal Tech and Berkeley.
+No, they asked for the boy with a...
+Lewis | 90:08
+ I misread the question. Okay, I thought the question was "Which two universities?" I didn't read the last bit. Okay, fair enough. I'll give you the points because I messed up. Cheese... I can't even... I messed up.
+Okay, go...
+Vinh D. | 90:30
+ I think 400 fishing... It's going to be easier for me.
+Lewis | 90:39
+ In 2022, fishermen in the Mekong River caught and released a 300-kilo giant something officially setting the Guinness World Record for the heaviest freshwater fish ever documented. What was it?
+Vinh D. | 91:03
+ Catfish, maybe catfish...
+Lewis | 91:05
+ Catfish are you gonna gamble...
+Vinh D. | 91:07
+ Yeah, I'll gamble. I'll let you.
+Lewis | 91:12
+ Catfish, yeah.
+Vinh D. | 91:14
+ Stingra. Yeah. Sting dr.
+Lewis | 91:17
+ Stig so you got it wrong...
+Vinh D. | 91:19
+ Yeah.
+Lewis | 91:20
+ Stick with it. Okay, now it's my go. I'll go. Untold European history 400 years before the euro launched in 1999. Europeans travel travelers juggled Mark Franks, NBS, and pet. I can't remember what it had to say. That which 9092 Dutch city treaty created the European Union and set the path to the euro. Which Dutch as...
+Vinh D. | 92:01
+ Long deep a tro.
+Lewis | 92:05
+ Gangst? Yeah, so basically, which city in... No, which Dutch city? I don't know. I'm going to guess. Dutch. Which Dutch city? Maybe, Amsterdam. Why would it be anything but Amsterdam? I'll go for Amsterdam. Probably not. I got it wrong. My street... No, I got it wrong... I didn't...
+Vinh D. | 92:58
+ Should be cleared this tamp. So. I want to take that.
+Lewis | 93:01
+ It's the time... Sorry. Yeah, so before we go, there's the final Jeopardy, okay? So you have to bet now. Okay, so you're winning $1,500. We get the same question. So we might get it both get it right. One of us might get it wrong.
+So I'm going to bet. And you can only bet how much you have, so I'm going to bet all of it. Okay...
+Vinh D. | 93:25
+ Me too...
+Lewis | 93:29
+ So here's the question. In 1621, the Pilgrims at Plymouth nearly starved during the first winter until Native Americans named Squanto taught them to catch local river fish and bury them in the soil next to corn seeds. Why did Squanto use fish for?
+I mean, I have no idea.
+Vinh D. | 94:02
+ Was born a Native American named Squanto.
+Lewis | 94:07
+ Maybe to help germinate. Maybe to help germinate the seeds. I don't know. So is the ground...
+Vinh D. | 94:24
+ No, porethum is solar next to chloridm and so next to conc. See why this wants to use fish because fish... We are some, invasive fish.
+Lewis | 94:41
+ Now that this is... They're trying to help them fish, right, because they're hungry. Maybe it helps grow the seeds. Let's see, so you think it's an invasive species...
+Vinh D. | 94:52
+ Yeah...
+Lewis | 94:52
+ But this is about Thanksgiving?
+Vinh D. | 94:56
+ Why did the cash to use fish?
+Lewis | 95:00
+ Yeah, and...
+Vinh D. | 95:01
+ I have. I have no idea.
+Lewis | 95:03
+ Maybe it helps germinate an outlook. Okay, it's for fertilizer. Fertilizer?
+Vinh D. | 95:10
+ The first...
+Lewis | 95:12
+ Producing a huge harvest leading to the first Thanksgiving. Okay, so I think you lost 1,000, I lost 1,000, so I think it's a draw. I think it's a draw now if you bet. No, is it true? See, you should have bet $1,300 like less than me, right? Yeah, I think you should have watched that. Okay, well...
+Vinh D. | 95:43
+ Thank you, all of us.
+Lewis | 95:45
+ Thank you very much, have a good Thanksgiving. Okay, have a Thanksgiving. Good Thanksgiving, and I'll see you next week. Do you have your interview this week?
+Vinh D. | 95:53
+ No, not yet. Yeah...
+Lewis | 95:54
+ Okay. We'll have a long time.
+Vinh D. | 95:58
+ Enjoy. Black yup, black Friday and, yeah, see...
+Lewis | 96:00
+ Yeah...
+Vinh D. | 96:00
+ You next...
+Lewis | 96:00
+ You too. Chia Ch ja bye.

@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vinh's Round 2+ Cost Engineer Mock Interview Simulator | Holder Construction</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    :root {
+      --bg-main: #090d16;
+      --bg-card: #111827;
+      --bg-sub: #1e293b;
+      --border-col: #1f2937;
+      --text-primary: #f8fafc;
+      --text-secondary: #94a3b8;
+    }
+    html:not(.dark) {
+      --bg-main: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-sub: #f1f5f9;
+      --border-col: #e2e8f0;
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+    }
+    body {
+      background-color: var(--bg-main);
+      color: var(--text-primary);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .glass-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-col);
+    }
+    .sub-card {
+      background-color: var(--bg-sub);
+      border: 1px solid var(--border-col);
+    }
+  </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col selection:bg-emerald-500 selection:text-white">
+
+  <!-- TOP HEADER -->
+  <header class="sticky top-0 z-40 border-b border-slate-800/80 dark:bg-slate-950/90 bg-white/90 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-500 to-blue-600 flex items-center justify-center text-white font-extrabold text-lg shadow-md">
+          V2
+        </div>
+        <div>
+          <div class="flex flex-wrap items-center gap-2">
+            <h1 class="font-extrabold text-base sm:text-lg tracking-tight">
+              Cost Engineer Mock Interview Arena (Round 2+)
+            </h1>
+            <span class="px-2.5 py-0.5 text-[11px] font-mono font-semibold rounded-full bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">
+              Holder Construction • Project Controls
+            </span>
+          </div>
+          <p class="text-xs text-slate-400 mt-0.5">
+            Built from Vinh's Nov 18 Krisp Transcripts + Holder Construction JD (Ashburn / Bristow, VA)
+          </p>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2">
+        <a href="index.html" class="px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-700 bg-slate-900 text-slate-200 hover:bg-slate-800 transition flex items-center gap-1.5">
+          <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i>
+          <span>Nov 18 Playbook</span>
+        </a>
+        <button onclick="setSpeechRate(0.88)" id="rate-slow" class="px-2.5 py-1.5 rounded-lg text-xs font-mono border border-slate-700 bg-slate-900 text-slate-300 hover:bg-slate-800 transition">
+          🐢 0.88×
+        </button>
+        <button onclick="setSpeechRate(1.0)" id="rate-norm" class="px-2.5 py-1.5 rounded-lg text-xs font-mono border border-blue-500/40 bg-blue-600 text-white font-semibold transition">
+          🔊 1.0×
+        </button>
+        <button onclick="toggleTheme()" class="p-2 rounded-lg border border-slate-700 bg-slate-900 text-slate-200 hover:bg-slate-800 transition" title="Toggle Dark / Light Mode">
+          <i data-lucide="sun-moon" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- TABS -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-2.5">
+      <nav class="flex flex-wrap gap-1.5" aria-label="Simulator Tabs">
+        <button onclick="switchTab('arena')" id="tab-btn-arena" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition flex items-center gap-1.5 bg-emerald-600 text-white shadow-sm">
+          <i data-lucide="mic" class="w-4 h-4"></i>
+          <span>1. Live Mock Arena (8 New Questions)</span>
+        </button>
+        <button onclick="switchTab('clinic')" id="tab-btn-clinic" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition flex items-center gap-1.5 bg-slate-800/80 text-slate-300 hover:bg-slate-800">
+          <i data-lucide="wrench" class="w-4 h-4 text-amber-400"></i>
+          <span>2. Nov 18 Slip Clinic & Consonants</span>
+        </button>
+        <button onclick="switchTab('mindset')" id="tab-btn-mindset" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition flex items-center gap-1.5 bg-slate-800/80 text-slate-300 hover:bg-slate-800">
+          <i data-lucide="mail-check" class="w-4 h-4 text-blue-400"></i>
+          <span>3. Confidence Reframe & Follow-Up Emails</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
+
+    <!-- =================================================================== -->
+    <!-- TAB 1: LIVE MOCK ARENA (8 NEW HOLDER COST ENGINEER QUESTIONS)       -->
+    <!-- =================================================================== -->
+    <section id="panel-arena" class="tab-panel space-y-6">
+
+      <!-- WEBCAM PACE & TIMER CONSOLE -->
+      <div class="glass-card rounded-2xl p-5 sm:p-6 border border-emerald-500/30 bg-gradient-to-r from-emerald-950/30 via-slate-900 to-slate-900">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <div class="space-y-1.5">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="text-xs font-mono uppercase text-emerald-400 font-bold">Think-On-Your-Feet Trainer</span>
+              <span id="progress-pill" class="px-2.5 py-0.5 rounded-full text-[11px] font-mono bg-blue-500/20 text-blue-300 border border-blue-500/30">0 / 8 Practiced</span>
+            </div>
+            <h2 class="text-xl font-extrabold">1.5s Webcam Wait → 3-Step Skeleton → 90s Answer</h2>
+            <p class="text-xs text-slate-300 max-w-2xl">
+              On Nov 18 you built clean 3-step answers once prompted, but froze on surprise questions. Use the <strong>Skeleton Hint</strong> first—say it in your own words before revealing the full answer!
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3">
+            <div class="sub-card px-4 py-2.5 rounded-xl text-center min-w-[130px]">
+              <div id="sim-phase-label" class="text-[10px] font-mono uppercase text-slate-400">Ready</div>
+              <div id="sim-timer-display" class="text-2xl font-mono font-extrabold text-emerald-400">01:30</div>
+              <div class="text-[10px] font-mono text-slate-400">Includes 1.5s wait</div>
+            </div>
+
+            <div class="flex flex-col gap-1.5">
+              <div class="flex gap-1.5">
+                <button onclick="startWebcamCountdown(90)" class="px-3 py-1.5 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs transition">
+                  ▶ 1.5s Wait + 90s
+                </button>
+                <button onclick="startWebcamCountdown(60)" class="px-3 py-1.5 rounded-lg bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs transition">
+                  ▶ 1.5s Wait + 60s
+                </button>
+                <button onclick="resetSimTimer()" class="px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-semibold transition">
+                  Reset
+                </button>
+              </div>
+              <button onclick="addSilentPause()" class="px-3 py-1.5 rounded-lg bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/40 text-amber-300 text-xs font-bold transition flex items-center justify-center gap-1.5">
+                <span>🤫 Silent Pause Used (No "Um"):</span>
+                <span id="sim-pause-count" class="font-mono text-sm text-white">0</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FILTER BAR -->
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div class="flex flex-wrap gap-2">
+          <button onclick="filterQuestions('all')" id="filter-all" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-blue-600 text-white">All (8)</button>
+          <button onclick="filterQuestions('technical')" id="filter-technical" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-800 text-slate-300 hover:bg-slate-700">Technical & Cost (4)</button>
+          <button onclick="filterQuestions('cashflow')" id="filter-cashflow" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-800 text-slate-300 hover:bg-slate-700">Cashflow & Risk (2)</button>
+          <button onclick="filterQuestions('behavioral')" id="filter-behavioral" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-800 text-slate-300 hover:bg-slate-700">Behavioral & Culture (2)</button>
+        </div>
+        <button onclick="pickRandomQuestion()" class="px-3.5 py-1.5 rounded-lg text-xs font-bold bg-purple-600 hover:bg-purple-500 text-white transition flex items-center gap-1.5">
+          <i data-lucide="shuffle" class="w-3.5 h-3.5"></i>
+          <span>Surprise Me!</span>
+        </button>
+      </div>
+
+      <!-- QUESTIONS CONTAINER -->
+      <div id="questions-container" class="space-y-4"></div>
+
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- TAB 2: NOV 18 TRANSCRIPT SLIP CLINIC & CONSONANT RELEASE            -->
+    <!-- =================================================================== -->
+    <section id="panel-clinic" class="tab-panel hidden space-y-6">
+
+      <div class="glass-card rounded-2xl p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-3">
+          <div>
+            <span class="text-xs font-mono uppercase text-amber-400 font-bold">Direct From Nov 18 Krisp Audio (part2 & part3)</span>
+            <h2 class="text-xl sm:text-2xl font-extrabold mt-0.5">10 Exact Slip Upgrades — Click to Flip & Listen</h2>
+          </div>
+          <span class="text-xs text-slate-400">Practice saying the green upgrade 3× with crisp word endings!</span>
+        </div>
+
+        <div id="slips-grid" class="grid grid-cols-1 md:grid-cols-2 gap-3.5"></div>
+      </div>
+
+      <!-- FINAL CONSONANT & VOWEL CLARITY GYM -->
+      <div class="glass-card rounded-2xl p-6 space-y-4 border-l-4 border-l-emerald-500">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="text-xs font-mono uppercase text-emerald-400 font-bold">2-Minute Pre-Interview Mouth Warm-Up</span>
+            <h3 class="text-lg font-extrabold">High-Stakes Cost Engineering Word Pairs</h3>
+          </div>
+          <button onclick="speakText('Cost, cast. Variance, variant. Foot the bill, fit the bill. Discrepancies, reconciled, thresholds, manifests, subcontractors.')" class="px-3 py-1.5 rounded-xl bg-emerald-600/20 text-emerald-300 border border-emerald-500/30 text-xs font-bold flex items-center gap-1.5">
+            <i data-lucide="volume-2" class="w-4 h-4"></i>
+            <span>Play Full Warm-Up</span>
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs">
+          <div class="sub-card p-3.5 rounded-xl space-y-1">
+            <div class="font-mono font-bold text-amber-400">COST /kɒst/ vs. CAST /kɑːst/</div>
+            <p class="text-slate-300">Round your lips for <strong>Cost</strong> and pop the final <strong>-st</strong>: <em>"Cost Engineer, cost delta, cost overrun."</em></p>
+          </div>
+          <div class="sub-card p-3.5 rounded-xl space-y-1">
+            <div class="font-mono font-bold text-blue-400">RFP vs. RFD</div>
+            <p class="text-slate-300"><strong>Request for Proposal = R-F-P</strong> (say each letter cleanly, ending with a crisp <strong>P</strong>).</p>
+          </div>
+          <div class="sub-card p-3.5 rounded-xl space-y-1">
+            <div class="font-mono font-bold text-emerald-400">VOLATILE /ˈvɒlətaɪl/</div>
+            <p class="text-slate-300">3 syllables: <strong>VOL-uh-tile</strong>. Great for copper/material prices: <em>"Copper prices have been volatile."</em></p>
+          </div>
+          <div class="sub-card p-3.5 rounded-xl space-y-1">
+            <div class="font-mono font-bold text-purple-400">UNCOUNTABLE NOUNS</div>
+            <p class="text-slate-300">Never say <em>"an advice"</em> or <em>"every information"</em> → say <strong>"some advice / guidance"</strong> and <strong>"all the information"</strong>.</p>
+          </div>
+          <div class="sub-card p-3.5 rounded-xl space-y-1">
+            <div class="font-mono font-bold text-rose-400">RELEASE FINAL -S / -ED</div>
+            <p class="text-slate-300"><em>"three data source<strong>s</strong> • twenty row<strong>s</strong> • reconcile<strong>d</strong> • discrepancies • threshold<strong>s</strong>"</em></p>
+          </div>
+          <div class="sub-card p-3.5 rounded-xl space-y-1">
+            <div class="font-mono font-bold text-cyan-400">FOOT vs. FIT THE BILL</div>
+            <p class="text-slate-300"><strong>Foot the bill</strong> = pay the cost. <strong>Fit the bill</strong> = match what is needed (<em>"My Excel skills fit the bill!"</em>).</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- VOICELESS /θ/ GYM: THROW, ANTHROPIC, THRESHOLD, THREE -->
+      <div class="glass-card rounded-2xl p-6 space-y-4 border-l-4 border-l-cyan-400">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-3">
+          <div>
+            <span class="text-xs font-mono uppercase text-cyan-400 font-bold">Targeted Articulation Drill • Voiceless /θ/ + /θr/ Cluster</span>
+            <h3 class="text-lg sm:text-xl font-extrabold mt-0.5">The "TH" Sound in <em>throw</em> &amp; <em>Anthropic</em> (/θ/)</h3>
+            <p class="text-xs text-slate-300 mt-1">
+              <strong>Mouth Position:</strong> Rest the tip of your tongue lightly between/against the edge of your top front teeth and blow steady air—<strong>no voice vibration</strong>, and do NOT stop the air into <code>/t/</code> or <code>/s/</code>. Hold <code>/θ/</code> for half a second before pulling back for <code>r</code>!
+            </p>
+          </div>
+          <button onclick="speakText('Throw. Anthropic. Three. Through. Threshold. Method. Growth. Month. Both.')" class="px-3 py-1.5 rounded-xl bg-cyan-600/20 hover:bg-cyan-600/30 text-cyan-300 border border-cyan-500/30 text-xs font-bold flex items-center gap-1.5 shrink-0">
+            <i data-lucide="volume-2" class="w-4 h-4"></i>
+            <span>Play Word Drill</span>
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs">
+          <button onclick="speakText('Throw. Throw it out. Do not throw away the data.')" class="sub-card hover:border-cyan-500/50 text-left p-3.5 rounded-xl space-y-1 transition">
+            <div class="flex items-center justify-between font-mono font-bold text-cyan-400">
+              <span>1. THROW /θrəʊ/</span>
+              <i data-lucide="volume-2" class="w-3.5 h-3.5"></i>
+            </div>
+            <p class="text-slate-300">Air first (<strong>thhhh-row</strong>), not <em>trow</em> or <em>srow</em>. Practice: <em>"Don't <strong>throw</strong> out that line item."</em></p>
+          </button>
+
+          <button onclick="speakText('Anthropic. An-throp-ic. AI companies like Anthropic need massive data centers.')" class="sub-card hover:border-cyan-500/50 text-left p-3.5 rounded-xl space-y-1 transition">
+            <div class="flex items-center justify-between font-mono font-bold text-cyan-400">
+              <span>2. ANTHROPIC /ænˈθrɒpɪk/</span>
+              <i data-lucide="volume-2" class="w-3.5 h-3.5"></i>
+            </div>
+            <p class="text-slate-300">Break it cleanly: <strong>an-THROP-ik</strong> (tongue tip hits teeth right between <em>an-</em> and <em>-rop</em>).</p>
+          </button>
+
+          <button onclick="speakText('Three, tree. Three steps, not tree steps.')" class="sub-card hover:border-cyan-500/50 text-left p-3.5 rounded-xl space-y-1 transition">
+            <div class="flex items-center justify-between font-mono font-bold text-emerald-400">
+              <span>3. THREE /θriː/ vs. TREE /triː/</span>
+              <i data-lucide="volume-2" class="w-3.5 h-3.5"></i>
+            </div>
+            <p class="text-slate-300">Crucial for your Rule of 3: <em>"I'd approach this in <strong>three</strong> steps"</em> (soft air before <em>r</em>).</p>
+          </button>
+
+          <button onclick="speakText('Through, true. Walk you through the spreadsheet.')" class="sub-card hover:border-cyan-500/50 text-left p-3.5 rounded-xl space-y-1 transition">
+            <div class="flex items-center justify-between font-mono font-bold text-emerald-400">
+              <span>4. THROUGH /θruː/ vs. TRUE /truː/</span>
+              <i data-lucide="volume-2" class="w-3.5 h-3.5"></i>
+            </div>
+            <p class="text-slate-300"><em>"Let me walk you <strong>through</strong> the MEP manifest."</em></p>
+          </button>
+
+          <button onclick="speakText('Threshold. Within my approval threshold.')" class="sub-card hover:border-cyan-500/50 text-left p-3.5 rounded-xl space-y-1 transition">
+            <div class="flex items-center justify-between font-mono font-bold text-amber-400">
+              <span>5. THRESHOLD /ˈθreʃhəʊld/</span>
+              <i data-lucide="volume-2" class="w-3.5 h-3.5"></i>
+            </div>
+            <p class="text-slate-300">Same <strong>/θr/</strong> start as <em>throw</em>: <em>"within my approval <strong>threshold</strong>."</em></p>
+          </button>
+
+          <button onclick="speakText('Month, worth, growth, both, method.')" class="sub-card hover:border-cyan-500/50 text-left p-3.5 rounded-xl space-y-1 transition">
+            <div class="flex items-center justify-between font-mono font-bold text-purple-400">
+              <span>6. ENDING /θ/ (MONTH • GROWTH)</span>
+              <i data-lucide="volume-2" class="w-3.5 h-3.5"></i>
+            </div>
+            <p class="text-slate-300">Finish with gentle air on the teeth: <em>mon<strong>th</strong>, grow<strong>th</strong>, wor<strong>th</strong>, bo<strong>th</strong>, me<strong>th</strong>od.</em></p>
+          </button>
+        </div>
+
+        <div class="space-y-2 pt-1">
+          <div class="text-[11px] font-mono uppercase text-cyan-400 font-bold">3 Interview Sentences Packed With /θ/ — Click &amp; Repeat Slowly</div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs">
+            <button onclick="speakText('I would approach this in three steps and walk you through my method.')" class="sub-card hover:border-cyan-500/50 text-left p-3 rounded-xl flex items-start justify-between gap-2 transition">
+              <span>"I'd approach this in <strong>thr</strong>ee steps and walk you <strong>thr</strong>ough my me<strong>th</strong>od."</span>
+              <i data-lucide="volume-2" class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5"></i>
+            </button>
+            <button onclick="speakText('Companies like Anthropic and major hyperscalers are driving massive data-center growth.')" class="sub-card hover:border-cyan-500/50 text-left p-3 rounded-xl flex items-start justify-between gap-2 transition">
+              <span>"Companies like An<strong>thr</strong>opic and hyperscalers are driving massive data-center grow<strong>th</strong>."</span>
+              <i data-lucide="volume-2" class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5"></i>
+            </button>
+            <button onclick="speakText('If a claim exceeds my approval threshold, we do not throw it out—we check both monthly logs.')" class="sub-card hover:border-cyan-500/50 text-left p-3 rounded-xl flex items-start justify-between gap-2 transition">
+              <span>"If a claim exceeds my <strong>thr</strong>eshold, we don't <strong>thr</strong>ow it out—we check bo<strong>th</strong> mon<strong>th</strong>ly logs."</span>
+              <i data-lucide="volume-2" class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- TAB 3: CONFIDENCE REFRAME & POST-INTERVIEW FOLLOW-UP EMAILS         -->
+    <!-- =================================================================== -->
+    <section id="panel-mindset" class="tab-panel hidden space-y-6">
+
+      <!-- CONFIDENCE REFRAME (FROM NOV 18 PART 2 TRANSCRIPT) -->
+      <div class="glass-card rounded-2xl p-6 space-y-4 border-l-4 border-l-blue-500">
+        <div>
+          <span class="text-xs font-mono uppercase text-blue-400 font-bold">From Your Nov 18 Conversation With Lewis</span>
+          <h2 class="text-xl sm:text-2xl font-extrabold mt-0.5">Turning "Being Different at the Table" Into Your Superpower</h2>
+          <p class="text-xs sm:text-sm text-slate-300 mt-1">
+            On Nov 18 you noticed Holder's LinkedIn team looked homogeneous and mentioned feeling self-conscious about your English when you're the only Vietnamese analyst in the room. Remember these 3 facts before Round 2+:
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="sub-card p-4 rounded-xl space-y-1.5 border-t-2 border-t-emerald-500">
+            <div class="text-xs font-mono font-bold text-emerald-400">1. THEY SCREENED FOR YOUR EXACT PROFILE</div>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              Holder's JD literally says <em>"construction management <strong>OR a quantitative-related field</strong>"</em>. They invited you through a selective screen because serious Excel P&amp;L modelers who understand tendering are hard to find.
+            </p>
+          </div>
+          <div class="sub-card p-4 rounded-xl space-y-1.5 border-t-2 border-t-blue-500">
+            <div class="text-xs font-mono font-bold text-blue-400">2. CLARITY BEATS ACCENT EVERY TIME</div>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              In American construction &amp; finance, executives don't expect native UK/US accents—they respect <strong>structure (Rule of 3), calm 1.5s pauses, and clean numbers</strong>. When you slow down, you sound authoritative.
+            </p>
+          </div>
+          <div class="sub-card p-4 rounded-xl space-y-1.5 border-t-2 border-t-purple-500">
+            <div class="text-xs font-mono font-bold text-purple-400">3. GLOBAL STANDARDS EXPERIENCE</div>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              Reporting financials to a European headquarters while handling local operations proves you thrive across cultures, time zones, and strict compliance checklists—ideal for hyperscaler data-center owners.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- FOLLOW-UP THANK YOU EMAIL TEMPLATES -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="glass-card rounded-2xl p-6 space-y-3">
+          <div class="flex items-center justify-between">
+            <div>
+              <span class="text-xs font-mono uppercase text-emerald-400 font-bold">Template A • Recruiter Follow-Up</span>
+              <h3 class="text-lg font-extrabold">Thank-You Note to Delaney O'Brien</h3>
+            </div>
+            <button onclick="copyTemplate('email-delaney', this)" class="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold transition">
+              Copy Email
+            </button>
+          </div>
+          <pre id="email-delaney" class="sub-card p-4 rounded-xl text-xs text-slate-200 whitespace-pre-wrap font-sans leading-relaxed">Subject: Thank you — Cost Engineer Interview (Vinh D.)
+
+Hi Delaney,
+
+Thank you again for coordinating my Cost Engineer interview with Holder Construction. I really enjoyed learning more about the Project Controls team in Bristow and how the group supports Holder's data-center builds across Northern Virginia.
+
+The focus on MEP manifest billing accuracy, subcontractor change-order analysis, and calm, data-driven conflict resolution aligns directly with my background in financial modeling and tendering. As my wife and I prepare to relocate to the Bristow/Ashburn area, I am very excited about the opportunity to build a long-term career at Holder.
+
+Please let me know if there is any additional information I can provide ahead of the next round.
+
+Best regards,
+Vinh</pre>
+        </div>
+
+        <div class="glass-card rounded-2xl p-6 space-y-3">
+          <div class="flex items-center justify-between">
+            <div>
+              <span class="text-xs font-mono uppercase text-blue-400 font-bold">Template B • Hiring Manager / Panel</span>
+              <h3 class="text-lg font-extrabold">Thank-You Note After Technical / PM Round</h3>
+            </div>
+            <button onclick="copyTemplate('email-hm', this)" class="px-3 py-1.5 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold transition">
+              Copy Email
+            </button>
+          </div>
+          <pre id="email-hm" class="sub-card p-4 rounded-xl text-xs text-slate-200 whitespace-pre-wrap font-sans leading-relaxed">Subject: Thank you — Cost Engineer Conversation | Project Controls
+
+Hi [Interviewer Name],
+
+Thank you for taking the time to speak with me today about the Cost Engineer role on Holder's Project Controls team. I especially appreciated hearing your perspective on [mention 1 specific topic discussed—e.g., managing MEP manifest billing / working with long-term data-center partners].
+
+Our conversation reinforced how seamlessly my experience—cross-referencing multi-source financial data in Excel, isolating cost variances, and partnering with project teams to resolve discrepancies—translates to keeping subcontractor cashflows and owner billing on track.
+
+Thank you again for your time and consideration. I look forward to the possibility of contributing to the Bristow team.
+
+Best regards,
+Vinh</pre>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <script>
+    lucide.createIcons();
+
+    const QUESTIONS = [
+      {
+        id: "pco_escalation",
+        category: "technical",
+        badge: "TECHNICAL • PCOs & SCOPE CREEP",
+        question: "A mechanical subcontractor submits a $180,000 Potential Change Order (PCO) claiming copper and chiller costs jumped on a fixed-price contract. How do you evaluate it?",
+        skeleton: [
+          "Step 1 (Contract & Baseline Check): Verify whether the contract is lump-sum/fixed-price or includes an escalation clause.",
+          "Step 2 (Line-Item Variance Analysis): Pull original tender schedule, purchase orders, and supplier quotes into Excel to isolate true delta vs. baseline.",
+          "Step 3 (Escalate & Present 2 Options): Circle back with PM/SME and return with two constructive options—never approve or reject blindly on the spot."
+        ],
+        answer: "I'd evaluate this in three steps. First, before touching the numbers, I review the executed contract and baseline schedule to confirm whether it's strictly fixed-price or includes any material-escalation allowance. Secondly, I pull their original bid breakdown, purchase orders, and updated vendor invoices into an Excel variance model to isolate exactly which line items spiked and whether the claim is a legitimate scope change or already priced in. Finally, I circle back with my Project Manager and MEP lead to review project risk, and then respond to the subcontractor with two clear options—for example, processing verified undisputed progress billing now while reviewing documented escalation receipts separately.",
+        vocab: ["Potential Change Order (PCO)", "escalation clause", "baseline pricing", "cost delta"]
+      },
+      {
+        id: "owner_billing_93",
+        category: "cashflow",
+        badge: "CASHFLOW • OWNER BILLING & 93% REPEAT CLIENTS",
+        question: "Holder has a 93% repeat client rate with major data-center owners. How do you manage subcontractor cashflows and ensure owner billing packages are accurate and compliant?",
+        skeleton: [
+          "Step 1 (Data & Checklist Compliance): Gather owner submission checklists, ERP historical cashflow data, and approved progress logs.",
+          "Step 2 (Reconcile Inflow vs. Outflow): Match subcontractor pay applications against verified field progress in Excel so owner billing and sub payouts stay aligned.",
+          "Step 3 (Proactive Flagging): Flag missing lien waivers or variances early with the PM before the monthly deadline so repeat-client trust is protected."
+        ],
+        answer: "I'd manage this in three steps. First, because 93% of Holder's work is with repeat clients, I'd leverage our historical cashflow records in the ERP system alongside the owner's strict submission checklist so every required backup document is tracked from day one. Secondly, I reconcile subcontractor pay applications against field delivery logs and percentage-complete data in Excel to ensure we never overbill the owner or fall behind on valid subcontractor cashflows. Finally, I flag any missing documentation or discrepancies early with the Project Manager before the monthly cutoff—drawing on my experience preparing strict compliance reporting for European headquarters.",
+        vocab: ["owner billing package", "ERP historical data", "compliance checklist", "progress alignment"]
+      },
+      {
+        id: "pm_overrun",
+        category: "technical",
+        badge: "TECHNICAL • CHALLENGING A $500K OVERRUN",
+        question: "A Senior Project Manager tells you a $500,000 MEP overrun is 'unavoidable' and asks you to just update the forecast. How do you push back diplomatically?",
+        skeleton: [
+          "Step 1 (Respect & Isolate): Acknowledge their field pressure, then isolate the exact 10–20 line items driving the $500K delta in Excel.",
+          "Step 2 (Cross-Check Root Cause): Compare field logs, manifest deliveries, and PCOs to separate one-time timing errors from true overruns.",
+          "Step 3 (Data-Driven Review): Present a concise summary with mitigation options rather than arguing opinions."
+        ],
+        answer: "I'd approach this diplomatically in three steps. First, rather than challenging the Project Manager emotionally, I respect their field experience and ask to walk through the numbers together. Secondly, I isolate the specific 10 to 20 line items driving that $500,000 variance in Excel—checking against delivery manifests and ERP records to verify whether part of it is a timing mismatch, unallocated allowance, or recoverable back-charge. Finally, I circle back with a one-page breakdown showing the root cause and two forecast scenarios so upper management has full visibility before we lock the forecast.",
+        vocab: ["isolate line items", "timing mismatch", "back-charge", "executive visibility"]
+      },
+      {
+        id: "sub_due_diligence",
+        category: "cashflow",
+        badge: "RISK • SUBCONTRACTOR FINANCIAL DUE DILIGENCE",
+        question: "Before onboarding a new subcontractor or approving a large advance payment on a critical MEP package, how do you check their financial health?",
+        skeleton: [
+          "Step 1 (Financial & Credit Records): Request recent financial statements, tax/business filings, insurance certificates, and bonding capacity.",
+          "Step 2 (Red-Flag Screening): Check whether they are in arrears, over-leveraged, or reliant on a single credit line.",
+          "Step 3 (Protect Risk via Terms): Escalate any warning signs to management and structure milestone-based payments instead of risky upfront advances."
+        ],
+        answer: "I'd handle financial due diligence in three steps. First, I gather independent verification—requesting the vendor's recent financial declarations, tax compliance records, insurance coverage, and bonding or line-of-credit details. Secondly, I review their ratios and payment history to spot red flags—such as whether they are in arrears with suppliers or carrying excessive short-term debt that could stall our job site. Finally, I share a clear risk summary with my supervisor and recommend protective payment terms, such as tying releases strictly to verified MEP equipment deliveries rather than large upfront deposits.",
+        vocab: ["in arrears", "line of credit", "bonding capacity", "milestone-based payment"]
+      },
+      {
+        id: "excel_audit",
+        category: "technical",
+        badge: "TECHNICAL • EXCEL MODELING & AUDIT TRAIL",
+        question: "Tell me about the most complex Excel financial model you have built. How did you make sure senior executives could audit and trust your numbers?",
+        skeleton: [
+          "Step 1 (Inputs & Source Separation): Separate raw tendering/accounting inputs cleanly from calculation tabs.",
+          "Step 2 (Automated Variance Checks): Build cross-footing checks, error flags, and filter views so anomalies jump off the page.",
+          "Step 3 (Executive Summary Layer): Add plain-English comments and an executive P&L summary tab for leadership."
+        ],
+        answer: "In my current role building P&L models from tendering estimates, I follow three rules so executives can trust every number. First, I separate raw source inputs from calculation sheets so every figure traces back to a verifiable tendering or accounting document. Secondly, I build automated reconciliation checks and filterable variance flags that immediately highlight mismatches instead of hiding them in nested formulas. Finally, I summarize the impact on a clean top-level dashboard with concise comments—so senior managers and CPAs can audit the logic in two minutes without digging through thousands of rows.",
+        vocab: ["audit trail", "reconciliation checks", "traceable inputs", "executive summary"]
+      },
+      {
+        id: "datacenter_drivers",
+        category: "technical",
+        badge: "INDUSTRY • NORTHERN VIRGINIA DATA CENTERS",
+        question: "You don't come from civil engineering—what do you understand about the biggest cost risks on Northern Virginia data-center builds?",
+        skeleton: [
+          "Step 1 (MEP Dominance): Recognize that Mechanical, Electrical, and Plumbing (power, switchgear, chillers, generators) dominate data-center budgets.",
+          "Step 2 (Lead Times & Commodity Volatility): Watch long-lead equipment deliveries and volatile materials like copper and electrical gear.",
+          "Step 3 (Schedule = Money): On hyperscaler builds in Ashburn/Bristow, any delayed manifest or disputed PCO directly threatens handover."
+        ],
+        answer: "I view data-center cost risk in three key areas. First, unlike standard commercial buildings, the majority of data-center cost sits in specialized MEP systems—switchgear, backup generators, chillers, and dense cabling—which makes accurate MEP manifest billing critical. Secondly, global supply-chain lead times and volatile commodity prices like copper create constant pressure for subcontractor change requests. Finally, for hyperscaler clients here in Northern Virginia, schedule delays are extraordinarily expensive, so Project Controls must reconcile variances quickly and keep subcontractors paid and aligned without sacrificing contract discipline.",
+        vocab: ["switchgear & chillers", "long-lead equipment", "commodity volatility", "hyperscaler schedule"]
+      },
+      {
+        id: "bad_news_stakeholder",
+        category: "behavioral",
+        badge: "BEHAVIORAL • DELIVERING BAD FINANCIAL NEWS",
+        question: "Tell me about a time you had to deliver unwelcome financial news or push back on a stakeholder who disagreed with your analysis.",
+        skeleton: [
+          "Step 1 (Situation & Empathy): Set the context briefly and acknowledge the stakeholder's target or pressure.",
+          "Step 2 (Objective Evidence): Walk them through the 2–3 verified data sources in Excel—focus on numbers, not blame.",
+          "Step 3 (Constructive Options): Offer two realistic adjustments to protect margin or hit the goal."
+        ],
+        answer: "I handle those moments using three steps. First, when a tendering forecast showed lower margins than expected, I acknowledged the commercial team's pressure to win the bid rather than just saying 'the numbers don't work.' Secondly, I walked them line by line through the verified cost inputs in Excel so they could see exactly which assumptions drove the gap. Finally, instead of stopping at bad news, I brought two alternative cost scenarios—showing where we could adjust scope or vendor assumptions to protect margin—which turned a tense meeting into a collaborative decision.",
+        vocab: ["objective evidence", "protect margin", "two scenarios", "collaborative decision"]
+      },
+      {
+        id: "why_bristow_growth",
+        category: "behavioral",
+        badge: "CULTURE • RELOCATION & MERIT GROWTH",
+        question: "Why are you moving to Bristow/Ashburn, and how do you approach learning construction-specific ERP tools on the job?",
+        skeleton: [
+          "Step 1 (Personal Commitment): Share your planned relocation to Bristow/Ashburn with your wife—long-term local roots.",
+          "Step 2 (Fast Tech Onboarding): Connect your data-science/Excel background to picking up construction ERP systems rapidly.",
+          "Step 3 (Proactive Feedback): Mention scheduling proactive 1-on-1 check-ins rather than waiting for annual reviews."
+        ],
+        answer: "There are three reasons I'm excited about this move. First, my wife and I are actively relocating to the Bristow and Ashburn area, so an in-person role with the region's leading data-center builder is a long-term commitment for us. Secondly, with my foundation in data science and advanced Excel, learning a new ERP or Project Controls platform is simply mapping the same financial logic to a new interface—I study systems hands-on from day one. Finally, I thrive in merit-based environments; in my current role I proactively ask my manager for one-on-one feedback so I close any knowledge gaps quickly.",
+        vocab: ["long-term commitment", "ERP onboarding", "merit-based growth", "proactive feedback"]
+      }
+    ];
+
+    const SLIPS = [
+      { wrong: '"process the variant analysis"', right: '"run a variance analysis"', note: 'Say VAR-i-ance (/ˈveəriəns/), not variant.' },
+      { wrong: '"get their view on the description"', right: '"get their perspective on the discrepancies"', note: 'Discrepancies (/dɪˈskrepənsiz/) = data mismatches.' },
+      { wrong: '"they want us to fit the bill"', right: '"they want us to foot the bill"', note: 'Foot the bill = pay the cost; fit the bill = be suitable.' },
+      { wrong: '"contact my supervisor for an advice"', right: '"consult my supervisor for guidance / advice"', note: 'Advice & information are uncountable (no "an" / "every").' },
+      { wrong: '"if the amount is under the control"', right: '"if the amount is within my approval threshold"', note: 'Standard US corporate & Project Controls phrasing.' },
+      { wrong: '"I will lift maybe 20 to 30 rows"', right: '"I will filter it down to 20–30 discrepancy rows"', note: 'Avoid "lift" for Excel; use filter down to / isolate.' },
+      { wrong: '"check the difference of the price"', right: '"analyze the price variance / cost delta"', note: 'Crisp, executive quantitative phrasing.' },
+      { wrong: '"cast engineer... do the RFD bidding"', right: '"Cost Engineer — handling RFP bidding"', note: 'Keep /ɒ/ rounded in Cost + crisp -st; RFP ends in P.' },
+      { wrong: '"two or three hours of data"', right: '"two or three independent data sources"', note: 'Watch pronunciation of "sources" (/ˈsɔːsɪz/) vs "hours".' },
+      { wrong: '"the market is voltile / shamful"', right: '"volatile (/ˈvɒlətaɪl/) • shameful (/ˈʃeɪmfʊl/)"', note: '3 syllables in volatile; long /eɪ/ vowel in shameful.' }
+    ];
+
+    let speechRate = 1.0;
+    let practiced = new Set(JSON.parse(localStorage.getItem('vinh_sim_practiced_v1') || '[]'));
+    let currentFilter = 'all';
+
+    function setSpeechRate(rate) {
+      speechRate = rate;
+      const slow = document.getElementById('rate-slow');
+      const norm = document.getElementById('rate-norm');
+      if (rate < 1) {
+        slow.className = 'px-2.5 py-1.5 rounded-lg text-xs font-mono border border-blue-500/40 bg-blue-600 text-white font-semibold transition';
+        norm.className = 'px-2.5 py-1.5 rounded-lg text-xs font-mono border border-slate-700 bg-slate-900 text-slate-300 hover:bg-slate-800 transition';
+      } else {
+        norm.className = 'px-2.5 py-1.5 rounded-lg text-xs font-mono border border-blue-500/40 bg-blue-600 text-white font-semibold transition';
+        slow.className = 'px-2.5 py-1.5 rounded-lg text-xs font-mono border border-slate-700 bg-slate-900 text-slate-300 hover:bg-slate-800 transition';
+      }
+    }
+
+    function speakText(text) {
+      if (!('speechSynthesis' in window)) return;
+      window.speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(text);
+      u.rate = speechRate;
+      const voices = window.speechSynthesis.getVoices();
+      const v = voices.find(x => x.lang === 'en-US' || x.lang === 'en-GB');
+      if (v) u.voice = v;
+      window.speechSynthesis.speak(u);
+    }
+
+    function toggleTheme() {
+      document.documentElement.classList.toggle('dark');
+    }
+
+    function switchTab(id) {
+      ['arena', 'clinic', 'mindset'].forEach(t => {
+        document.getElementById('panel-' + t).classList.toggle('hidden', t !== id);
+        const btn = document.getElementById('tab-btn-' + t);
+        if (t === id) {
+          btn.className = 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition flex items-center gap-1.5 bg-emerald-600 text-white shadow-sm';
+        } else {
+          btn.className = 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition flex items-center gap-1.5 bg-slate-800/80 text-slate-300 hover:bg-slate-800';
+        }
+      });
+    }
+
+    function updateProgressPill() {
+      document.getElementById('progress-pill').textContent = `${practiced.size} / ${QUESTIONS.length} Practiced`;
+    }
+
+    function togglePracticed(id) {
+      if (practiced.has(id)) practiced.delete(id);
+      else practiced.add(id);
+      localStorage.setItem('vinh_sim_practiced_v1', JSON.stringify([...practiced]));
+      updateProgressPill();
+      renderQuestions();
+    }
+
+    function filterQuestions(cat) {
+      currentFilter = cat;
+      document.querySelectorAll('.filter-btn').forEach(b => {
+        b.className = 'filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-800 text-slate-300 hover:bg-slate-700';
+      });
+      document.getElementById('filter-' + cat).className = 'filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-blue-600 text-white';
+      renderQuestions();
+    }
+
+    function toggleBlock(id) {
+      document.getElementById(id).classList.toggle('hidden');
+    }
+
+    function renderQuestions(highlightId = null) {
+      const wrap = document.getElementById('questions-container');
+      const items = currentFilter === 'all' ? QUESTIONS : QUESTIONS.filter(q => q.category === currentFilter);
+      wrap.innerHTML = '';
+
+      items.forEach((q, idx) => {
+        const done = practiced.has(q.id);
+        const card = document.createElement('div');
+        card.id = 'qcard-' + q.id;
+        card.className = `glass-card rounded-2xl p-5 sm:p-6 space-y-4 border-l-4 ${done ? 'border-l-emerald-500' : 'border-l-blue-500'} ${highlightId === q.id ? 'ring-2 ring-purple-500' : ''}`;
+
+        card.innerHTML = `
+          <div class="flex flex-wrap items-start justify-between gap-3">
+            <div class="space-y-1 max-w-4xl">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="px-2.5 py-0.5 rounded-md bg-blue-500/15 text-blue-400 font-mono text-[11px] font-bold">${q.badge}</span>
+                ${done ? '<span class="px-2 py-0.5 rounded-md bg-emerald-500/20 text-emerald-400 font-mono text-[11px] font-bold">✓ PRACTICED</span>' : ''}
+              </div>
+              <h3 class="text-base sm:text-lg font-extrabold leading-snug">Q${idx + 1}. "${q.question}"</h3>
+            </div>
+            <div class="flex flex-wrap gap-2 shrink-0">
+              <button onclick="speakQuestion('${q.id}')" class="px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-semibold flex items-center gap-1">
+                <i data-lucide="volume-2" class="w-3.5 h-3.5 text-blue-400"></i> Ask Aloud
+              </button>
+              <button onclick="togglePracticed('${q.id}')" class="px-2.5 py-1.5 rounded-lg ${done ? 'bg-emerald-600 text-white' : 'bg-slate-800 text-slate-300 hover:bg-slate-700'} text-xs font-bold transition">
+                ${done ? '✓ Done' : 'Mark Practiced'}
+              </button>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-2">
+            <button onclick="toggleBlock('skel-${q.id}')" class="px-3 py-1.5 rounded-lg bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/30 text-amber-300 text-xs font-bold transition">
+              🧩 3-Step Skeleton Hint
+            </button>
+            <button onclick="toggleBlock('ans-${q.id}')" class="px-3 py-1.5 rounded-lg bg-emerald-600/20 hover:bg-emerald-600/30 border border-emerald-500/30 text-emerald-300 text-xs font-bold transition">
+              💡 Reveal Full Model Answer
+            </button>
+          </div>
+
+          <div id="skel-${q.id}" class="hidden sub-card rounded-xl p-4 space-y-2 border-l-4 border-l-amber-400">
+            <div class="text-[11px] font-mono uppercase text-amber-400 font-bold">Build It Yourself First (Don't Read a Script!)</div>
+            <ul class="space-y-1 text-xs sm:text-sm text-slate-200 list-disc pl-5">
+              ${q.skeleton.map(s => `<li>${s}</li>`).join('')}
+            </ul>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              ${q.vocab.map(v => `<span class="px-2 py-0.5 rounded bg-slate-900 text-[11px] font-mono text-cyan-300 border border-slate-700">${v}</span>`).join('')}
+            </div>
+          </div>
+
+          <div id="ans-${q.id}" class="hidden sub-card rounded-xl p-4 space-y-2 border-l-4 border-l-emerald-400">
+            <div class="flex items-center justify-between">
+              <span class="text-[11px] font-mono uppercase text-emerald-400 font-bold">Executive 3-Step Model Answer</span>
+              <button onclick="speakAnswer('${q.id}')" class="px-2.5 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold flex items-center gap-1">
+                <i data-lucide="volume-2" class="w-3.5 h-3.5"></i> Hear Model Answer
+              </button>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-100 leading-relaxed">${q.answer}</p>
+          </div>
+        `;
+        wrap.appendChild(card);
+      });
+      lucide.createIcons();
+    }
+
+    function pickRandomQuestion() {
+      currentFilter = 'all';
+      filterQuestions('all');
+      const q = QUESTIONS[Math.floor(Math.random() * QUESTIONS.length)];
+      renderQuestions(q.id);
+      const el = document.getElementById('qcard-' + q.id);
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      speakText(q.question);
+    }
+
+    function speakQuestion(id) {
+      const q = QUESTIONS.find(x => x.id === id);
+      if (q) speakText(q.question);
+    }
+
+    function speakAnswer(id) {
+      const q = QUESTIONS.find(x => x.id === id);
+      if (q) speakText(q.answer);
+    }
+
+    function speakSlip(idx) {
+      const s = SLIPS[idx];
+      if (s) speakText(s.right.replace(/"/g, ''));
+    }
+
+    function renderSlips() {
+      const grid = document.getElementById('slips-grid');
+      grid.innerHTML = '';
+      SLIPS.forEach((s, i) => {
+        const div = document.createElement('div');
+        div.className = 'sub-card p-4 rounded-xl space-y-2 border border-slate-800';
+        div.innerHTML = `
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-mono text-rose-400 line-through">${s.wrong}</span>
+            <button onclick="speakSlip(${i})" class="p-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-emerald-400 shrink-0" title="Listen">
+              <i data-lucide="volume-2" class="w-4 h-4"></i>
+            </button>
+          </div>
+          <div class="text-sm font-bold text-emerald-400">${i + 1}. ${s.right}</div>
+          <p class="text-[11px] text-slate-400">${s.note}</p>
+        `;
+        grid.appendChild(div);
+      });
+      lucide.createIcons();
+    }
+
+    // Webcam Countdown + Speaking Timer
+    let simTimer = null;
+    let simPauses = 0;
+
+    function fmtTime(sec) {
+      const m = String(Math.floor(sec / 60)).padStart(2, '0');
+      const s = String(sec % 60).padStart(2, '0');
+      return `${m}:${s}`;
+    }
+
+    function startWebcamCountdown(speakSeconds) {
+      clearInterval(simTimer);
+      const phaseEl = document.getElementById('sim-phase-label');
+      const dispEl = document.getElementById('sim-timer-display');
+      let waitMs = 1500;
+      phaseEl.textContent = 'WAIT FOR WEBCAM TURN...';
+      dispEl.textContent = '1.5s';
+      dispEl.className = 'text-2xl font-mono font-extrabold text-amber-400';
+
+      simTimer = setInterval(() => {
+        if (waitMs > 0) {
+          waitMs -= 500;
+          if (waitMs > 0) {
+            dispEl.textContent = (waitMs / 1000).toFixed(1) + 's';
+            return;
+          }
+          // Switch to speaking countdown
+          let rem = speakSeconds;
+          phaseEl.textContent = 'SPEAK NOW (3 STEPS)';
+          dispEl.textContent = fmtTime(rem);
+          dispEl.className = 'text-2xl font-mono font-extrabold text-emerald-400';
+          clearInterval(simTimer);
+          simTimer = setInterval(() => {
+            rem -= 1;
+            dispEl.textContent = fmtTime(Math.max(0, rem));
+            if (rem <= 15 && rem > 0) {
+              dispEl.className = 'text-2xl font-mono font-extrabold text-amber-400';
+            }
+            if (rem <= 0) {
+              clearInterval(simTimer);
+              phaseEl.textContent = 'WRAP UP';
+              dispEl.textContent = 'TIME';
+              dispEl.className = 'text-2xl font-mono font-extrabold text-rose-400';
+            }
+          }, 1000);
+        }
+      }, 500);
+    }
+
+    function resetSimTimer() {
+      clearInterval(simTimer);
+      simPauses = 0;
+      document.getElementById('sim-phase-label').textContent = 'Ready';
+      document.getElementById('sim-timer-display').textContent = '01:30';
+      document.getElementById('sim-timer-display').className = 'text-2xl font-mono font-extrabold text-emerald-400';
+      document.getElementById('sim-pause-count').textContent = '0';
+    }
+
+    function addSilentPause() {
+      simPauses++;
+      document.getElementById('sim-pause-count').textContent = String(simPauses);
+    }
+
+    function copyTemplate(elId, btn) {
+      const txt = document.getElementById(elId).textContent;
+      navigator.clipboard.writeText(txt).then(() => {
+        const orig = btn.textContent;
+        btn.textContent = 'Copied!';
+        setTimeout(() => { btn.textContent = orig; }, 1500);
+      });
+    }
+
+    updateProgressPill();
+    renderQuestions();
+    renderSlips();
+  </script>
+</body>
+</html>

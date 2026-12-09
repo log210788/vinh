@@ -1,0 +1,2271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aviation Supply Chain: Executive Communication & Diplomatic Data Negotiation</title>
+  <style>
+    :root {
+      --bg-dark: #090d16;
+      --bg-panel: #0f172a;
+      --bg-card: #1e293b;
+      --bg-card-hover: #27354f;
+      --card-border: rgba(255, 255, 255, 0.08);
+      --card-border-focus: rgba(99, 102, 241, 0.5);
+      
+      --primary: #6366f1;
+      --primary-hover: #4f46e5;
+      --primary-light: rgba(99, 102, 241, 0.15);
+      --indigo-glow: rgba(99, 102, 241, 0.25);
+      
+      --accent-cyan: #06b6d4;
+      --accent-emerald: #10b981;
+      --accent-amber: #f59e0b;
+      --accent-rose: #f43f5e;
+      --accent-purple: #a855f7;
+
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --text-dim: #64748b;
+      
+      --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      --transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: var(--font-family);
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      background-image: 
+        radial-gradient(at 0% 0%, rgba(99, 102, 241, 0.12) 0px, transparent 50%),
+        radial-gradient(at 100% 100%, rgba(6, 182, 212, 0.08) 0px, transparent 50%),
+        radial-gradient(at 50% 50%, rgba(15, 23, 42, 0.95) 0px, transparent 100%);
+      color: var(--text-main);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      padding: 1.5rem;
+      line-height: 1.6;
+    }
+
+    .app-container {
+      max-width: 1440px;
+      width: 100%;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    /* HEADER */
+    header {
+      background: rgba(15, 23, 42, 0.75);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 1.25rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+    }
+
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .brand-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--primary), var(--accent-cyan));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 16px var(--indigo-glow);
+    }
+
+    .brand-icon svg {
+      width: 28px;
+      height: 28px;
+      fill: none;
+      stroke: #ffffff;
+      stroke-width: 2;
+    }
+
+    .brand-text h1 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text-main);
+    }
+
+    .brand-text p {
+      font-size: 0.825rem;
+      color: var(--text-muted);
+    }
+
+    .header-controls {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+    }
+
+    .role-toggle-wrapper {
+      display: flex;
+      align-items: center;
+      background: rgba(30, 41, 59, 0.8);
+      border: 1px solid var(--card-border);
+      border-radius: 999px;
+      padding: 4px;
+      gap: 4px;
+    }
+
+    .role-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.825rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .role-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+      box-shadow: 0 2px 8px var(--indigo-glow);
+    }
+
+    .audio-status-pill {
+      font-size: 0.75rem;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      color: var(--accent-emerald);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* NAV TABS */
+    nav.tab-bar {
+      display: flex;
+      background: rgba(15, 23, 42, 0.6);
+      backdrop-filter: blur(10px);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      padding: 6px;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: thin;
+    }
+
+    .nav-tab {
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--text-muted);
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+      white-space: nowrap;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .nav-tab:hover {
+      color: var(--text-main);
+      background: rgba(255, 255, 255, 0.04);
+    }
+
+    .nav-tab.active {
+      background: var(--primary-light);
+      border-color: rgba(99, 102, 241, 0.35);
+      color: #ffffff;
+      box-shadow: 0 0 16px var(--indigo-glow);
+    }
+
+    /* MAIN CONTENT & TABS */
+    main {
+      flex: 1;
+    }
+
+    .tab-content {
+      display: none;
+      flex-direction: column;
+      gap: 1.5rem;
+      animation: fadeIn 0.3s ease-in-out;
+    }
+
+    .tab-content.active {
+      display: flex;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* CARDS & PANELS */
+    .panel {
+      background: rgba(15, 23, 42, 0.8);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 1.75rem;
+      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.25);
+    }
+
+    .panel-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 0.5rem;
+    }
+
+    .panel-subtitle {
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      margin-bottom: 1.5rem;
+    }
+
+    /* TEACHER SPECIFIC NOTICES (Progressive Disclosure) */
+    .tutor-note-box {
+      background: rgba(245, 158, 11, 0.08);
+      border-left: 4px solid var(--accent-amber);
+      border-radius: 0 10px 10px 0;
+      padding: 1rem 1.25rem;
+      margin-bottom: 1.25rem;
+      font-size: 0.85rem;
+      color: #fed7aa;
+      display: none;
+    }
+
+    body.teacher-mode .tutor-note-box {
+      display: block;
+    }
+
+    .tutor-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent-amber);
+      font-size: 0.75rem;
+      margin-bottom: 4px;
+    }
+
+    /* SECTION 1: MASTER PLAN STYLES */
+    .timeline-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .timeline-step {
+      background: var(--bg-card);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .timeline-step::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 4px;
+      height: 100%;
+      background: var(--primary);
+    }
+
+    .step-time {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--accent-cyan);
+      font-family: var(--font-mono);
+    }
+
+    .step-title {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .step-desc {
+      font-size: 0.825rem;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+
+    .profile-card {
+      background: linear-gradient(135deg, rgba(30, 41, 59, 0.9), rgba(15, 23, 42, 0.9));
+      border: 1px solid rgba(99, 102, 241, 0.25);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-top: 1.25rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .profile-item h4 {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent-cyan);
+      margin-bottom: 0.4rem;
+    }
+
+    .profile-item p, .profile-item ul {
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      list-style-position: inside;
+    }
+
+    /* SECTION 2: 3-PART FRAMEWORK & VOCAB */
+    .framework-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.25rem;
+      margin-bottom: 2rem;
+    }
+
+    .framework-card {
+      background: var(--bg-card);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      transition: var(--transition);
+      position: relative;
+    }
+
+    .framework-card:hover {
+      border-color: rgba(99, 102, 241, 0.4);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+    }
+
+    .framework-badge {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .part-1 { background: rgba(6, 182, 212, 0.15); color: var(--accent-cyan); border: 1px solid rgba(6, 182, 212, 0.3); }
+    .part-2 { background: rgba(99, 102, 241, 0.15); color: var(--primary); border: 1px solid rgba(99, 102, 241, 0.3); }
+    .part-3 { background: rgba(16, 185, 129, 0.15); color: var(--accent-emerald); border: 1px solid rgba(16, 185, 129, 0.3); }
+
+    .framework-card h3 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .framework-card p {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .framework-sample {
+      background: rgba(0, 0, 0, 0.3);
+      border-radius: 8px;
+      padding: 0.85rem;
+      font-size: 0.85rem;
+      color: #e2e8f0;
+      font-style: italic;
+      border-left: 3px solid var(--accent-cyan);
+    }
+
+    /* VOCAB GRID */
+    .vocab-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+      gap: 1rem;
+    }
+
+    .vocab-card {
+      background: var(--bg-card);
+      border: 1px solid var(--card-border);
+      border-radius: 10px;
+      padding: 1.1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      transition: var(--transition);
+    }
+
+    .vocab-card:hover {
+      background: var(--bg-card-hover);
+    }
+
+    .vocab-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .vocab-term {
+      font-weight: 700;
+      font-size: 1rem;
+      color: #ffffff;
+    }
+
+    .vocab-tag {
+      font-size: 0.7rem;
+      padding: 2px 8px;
+      border-radius: 4px;
+      text-transform: uppercase;
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--text-muted);
+    }
+
+    .vocab-def {
+      font-size: 0.825rem;
+      color: var(--text-muted);
+    }
+
+    .vocab-collocation {
+      font-size: 0.775rem;
+      color: var(--accent-cyan);
+      background: rgba(6, 182, 212, 0.08);
+      padding: 4px 8px;
+      border-radius: 4px;
+      font-family: var(--font-mono);
+    }
+
+    .audio-btn {
+      background: rgba(99, 102, 241, 0.15);
+      border: 1px solid rgba(99, 102, 241, 0.3);
+      color: var(--primary);
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: var(--transition);
+      flex-shrink: 0;
+    }
+
+    .audio-btn:hover {
+      background: var(--primary);
+      color: #ffffff;
+      transform: scale(1.08);
+    }
+
+    /* MINIMAL PAIRS INTONATION LAB */
+    .minimal-pairs-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1rem;
+    }
+
+    .minimal-pairs-table th {
+      text-align: left;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-dim);
+      padding: 0.75rem 1rem;
+      border-bottom: 1px solid var(--card-border);
+    }
+
+    .minimal-pairs-table td {
+      padding: 1rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+      font-size: 0.85rem;
+      vertical-align: middle;
+    }
+
+    .blunt-chip {
+      color: var(--accent-rose);
+      background: rgba(244, 63, 94, 0.1);
+      padding: 4px 8px;
+      border-radius: 6px;
+      display: inline-block;
+      font-weight: 500;
+    }
+
+    .diplomatic-chip {
+      color: var(--accent-emerald);
+      background: rgba(16, 185, 129, 0.1);
+      padding: 4px 8px;
+      border-radius: 6px;
+      display: inline-block;
+      font-weight: 500;
+    }
+
+    /* SECTION 3: REWRITE DRILLS */
+    .drills-container {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .drill-item {
+      background: var(--bg-card);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .drill-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .drill-title {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .drill-badge {
+      font-size: 0.75rem;
+      background: rgba(99, 102, 241, 0.2);
+      color: var(--primary);
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    .drill-blunt-box {
+      background: rgba(244, 63, 94, 0.08);
+      border-left: 4px solid var(--accent-rose);
+      padding: 1rem;
+      border-radius: 0 8px 8px 0;
+      font-size: 0.95rem;
+      color: #fecdd3;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .drill-input-wrapper {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .drill-textarea {
+      width: 100%;
+      min-height: 85px;
+      background: rgba(15, 23, 42, 0.8);
+      border: 1px solid var(--card-border);
+      border-radius: 8px;
+      padding: 0.85rem 1rem;
+      color: var(--text-main);
+      font-size: 0.9rem;
+      resize: vertical;
+      transition: var(--transition);
+    }
+
+    .drill-textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 12px var(--indigo-glow);
+    }
+
+    .drill-actions {
+      display: flex;
+      gap: 0.75rem;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border: 1px solid transparent;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-hover);
+      box-shadow: 0 4px 12px var(--indigo-glow);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.06);
+      border-color: var(--card-border);
+      color: var(--text-muted);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.1);
+      color: var(--text-main);
+    }
+
+    .btn-sm {
+      padding: 5px 10px;
+      font-size: 0.75rem;
+    }
+
+    .model-answer-panel {
+      background: rgba(16, 185, 129, 0.08);
+      border-left: 4px solid var(--accent-emerald);
+      border-radius: 0 8px 8px 0;
+      padding: 1rem 1.25rem;
+      font-size: 0.875rem;
+      color: #d1fae5;
+      display: none;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .model-answer-panel.show {
+      display: flex;
+    }
+
+    .feedback-live {
+      font-size: 0.825rem;
+      padding: 0.6rem 0.85rem;
+      border-radius: 6px;
+      display: none;
+    }
+
+    .feedback-live.success {
+      display: block;
+      background: rgba(16, 185, 129, 0.15);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      color: #34d399;
+    }
+
+    .feedback-live.warning {
+      display: block;
+      background: rgba(245, 158, 11, 0.15);
+      border: 1px solid rgba(245, 158, 11, 0.3);
+      color: #fbbf24;
+    }
+
+    /* SECTION 4: DATA RELUCTANCE STRATEGIES */
+    .matrix-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.25rem;
+      margin-bottom: 2rem;
+    }
+
+    .tier-card {
+      background: var(--bg-card);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      border-top: 4px solid var(--primary);
+    }
+
+    .tier-1 { border-top-color: var(--accent-cyan); }
+    .tier-2 { border-top-color: var(--accent-purple); }
+    .tier-3 { border-top-color: var(--accent-emerald); }
+
+    .tier-badge {
+      font-size: 0.75rem;
+      font-weight: 700;
+      font-family: var(--font-mono);
+      color: var(--accent-cyan);
+    }
+
+    .tier-card h4 {
+      font-size: 1.05rem;
+      color: var(--text-main);
+    }
+
+    .tier-card p {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .tier-quote {
+      background: rgba(0, 0, 0, 0.25);
+      padding: 0.75rem;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      color: #cbd5e1;
+      font-family: var(--font-mono);
+      border-left: 2px solid var(--text-muted);
+    }
+
+    /* INTERACTIVE SCENARIOS */
+    .scenario-challenge {
+      background: var(--bg-card);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .scenario-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .scenario-prompt {
+      font-size: 0.95rem;
+      color: #e2e8f0;
+      line-height: 1.5;
+    }
+
+    .options-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .option-label {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      background: rgba(15, 23, 42, 0.6);
+      border: 1px solid var(--card-border);
+      border-radius: 8px;
+      padding: 0.9rem 1.1rem;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .option-label:hover {
+      background: rgba(255, 255, 255, 0.04);
+      border-color: rgba(99, 102, 241, 0.4);
+    }
+
+    .option-label input[type="radio"] {
+      margin-top: 3px;
+      accent-color: var(--primary);
+    }
+
+    .option-text {
+      font-size: 0.875rem;
+      color: var(--text-muted);
+    }
+
+    .scenario-explanation {
+      margin-top: 0.5rem;
+      padding: 1rem;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      display: none;
+    }
+
+    .scenario-explanation.correct {
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      color: #a7f3d0;
+      display: block;
+    }
+
+    .scenario-explanation.incorrect {
+      background: rgba(244, 63, 94, 0.12);
+      border: 1px solid rgba(244, 63, 94, 0.3);
+      color: #fecdd3;
+      display: block;
+    }
+
+    /* SECTION 5: ROLEPLAY SIMULATOR */
+    .roleplay-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+    }
+
+    @media (max-width: 1024px) {
+      .roleplay-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .case-panel {
+      background: var(--bg-card);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .case-selector {
+      display: flex;
+      gap: 8px;
+    }
+
+    .case-btn {
+      flex: 1;
+      padding: 10px;
+      border-radius: 8px;
+      background: rgba(15, 23, 42, 0.6);
+      border: 1px solid var(--card-border);
+      color: var(--text-muted);
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: var(--transition);
+      text-align: center;
+    }
+
+    .case-btn.active {
+      background: var(--primary-light);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+
+    .scenario-brief {
+      background: rgba(15, 23, 42, 0.7);
+      border-radius: 8px;
+      padding: 1.25rem;
+      border: 1px solid var(--card-border);
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .brief-row {
+      display: flex;
+      gap: 8px;
+      font-size: 0.85rem;
+    }
+
+    .brief-label {
+      width: 110px;
+      font-weight: 600;
+      color: var(--accent-cyan);
+      flex-shrink: 0;
+    }
+
+    .brief-value {
+      color: var(--text-main);
+    }
+
+    /* SCORECARD */
+    .scorecard-panel {
+      background: var(--bg-card);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .rubric-item {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .rubric-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .rubric-title {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .rating-stars {
+      display: flex;
+      gap: 6px;
+    }
+
+    .star-btn {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--card-border);
+      color: var(--text-dim);
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.75rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .star-btn:hover {
+      background: rgba(245, 158, 11, 0.2);
+      color: var(--accent-amber);
+    }
+
+    .star-btn.selected {
+      background: var(--accent-amber);
+      color: #000000;
+      border-color: var(--accent-amber);
+      box-shadow: 0 0 8px rgba(245, 158, 11, 0.4);
+    }
+
+    .total-score-card {
+      background: rgba(15, 23, 42, 0.8);
+      border-radius: 10px;
+      padding: 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border: 1px solid rgba(99, 102, 241, 0.3);
+    }
+
+    .score-display {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+    }
+
+    .score-number {
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: #ffffff;
+      font-family: var(--font-mono);
+    }
+
+    .score-max {
+      font-size: 1rem;
+      color: var(--text-muted);
+    }
+
+    .performance-badge {
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .perf-master { background: rgba(16, 185, 129, 0.2); color: var(--accent-emerald); border: 1px solid var(--accent-emerald); }
+    .perf-senior { background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan); border: 1px solid var(--accent-cyan); }
+    .perf-developing { background: rgba(245, 158, 11, 0.2); color: var(--accent-amber); border: 1px solid var(--accent-amber); }
+    .perf-risk { background: rgba(244, 63, 94, 0.2); color: var(--accent-rose); border: 1px solid var(--accent-rose); }
+
+    .tutor-textarea {
+      width: 100%;
+      height: 80px;
+      background: rgba(15, 23, 42, 0.8);
+      border: 1px solid var(--card-border);
+      border-radius: 8px;
+      padding: 0.75rem;
+      color: var(--text-main);
+      font-size: 0.85rem;
+      resize: vertical;
+    }
+
+    .report-modal {
+      background: rgba(15, 23, 42, 0.95);
+      border: 1px solid rgba(99, 102, 241, 0.4);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-top: 1rem;
+      display: none;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .report-modal.show {
+      display: flex;
+    }
+
+    .report-content {
+      background: #000000;
+      border-radius: 8px;
+      padding: 1rem;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: #e2e8f0;
+      white-space: pre-wrap;
+      max-height: 250px;
+      overflow-y: auto;
+    }
+
+    /* FOOTER */
+    footer {
+      margin-top: 2rem;
+      padding: 1.5rem 0;
+      border-top: 1px solid var(--card-border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.8rem;
+      color: var(--text-dim);
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      body {
+        padding: 0.75rem;
+      }
+      header {
+        padding: 1rem;
+      }
+      .panel {
+        padding: 1.25rem;
+      }
+    }
+  </style>
+</head>
+<body class="teacher-mode">
+
+  <div class="app-container">
+
+    <!-- HEADER -->
+    <header>
+      <div class="brand-group">
+        <div class="brand-icon">
+          <svg viewBox="0 0 24 24">
+            <path d="M22 2L11 13" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M22 2L15 22L11 13L2 9L22 2Z" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1>Commercial Aviation: Diplomatic Data Negotiation</h1>
+          <p>ESL Executive Coaching • Airline Contract Bids & Supplier Communication</p>
+        </div>
+      </div>
+
+      <div class="header-controls">
+        <div class="audio-status-pill" id="speechSupportBadge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+          </svg>
+          <span id="speechStatusText">Audio Engine Ready</span>
+        </div>
+
+        <div class="role-toggle-wrapper">
+          <button class="role-btn active" id="btnModeTeacher" onclick="setMode('teacher')">
+            <span>👨‍🏫 Teacher Mode</span>
+          </button>
+          <button class="role-btn" id="btnModeStudent" onclick="setMode('student')">
+            <span>🧑‍💼 Student Mode</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- NAVIGATION TABS -->
+    <nav class="tab-bar">
+      <button class="nav-tab active" onclick="switchTab('tab-masterplan', this)">
+        <span>📋 1. Master Plan & Timing</span>
+      </button>
+      <button class="nav-tab" onclick="switchTab('tab-framework', this)">
+        <span>🏛️ 2. 3-Part Framework & Vocab</span>
+      </button>
+      <button class="nav-tab" onclick="switchTab('tab-rewrites', this)">
+        <span>✍️ 3. Diplomatic Rewrites</span>
+      </button>
+      <button class="nav-tab" onclick="switchTab('tab-reluctance', this)">
+        <span>🛡️ 4. Data Reluctance & Trust</span>
+      </button>
+      <button class="nav-tab" onclick="switchTab('tab-roleplay', this)">
+        <span>🎭 5. Live Roleplay Simulator</span>
+      </button>
+    </nav>
+
+    <!-- MAIN CONTENT CONTAINER -->
+    <main>
+
+      <!-- TAB 1: TEACHER MASTER PLAN -->
+      <section id="tab-masterplan" class="tab-content active">
+        <div class="panel">
+          <div class="panel-title">
+            <span>Teacher Master Plan & Curriculum Guide</span>
+          </div>
+          <div class="panel-subtitle">
+            60-minute executive communication architecture for commercial aviation supply chain specialists.
+          </div>
+
+          <div class="tutor-note-box">
+            <div class="tutor-badge">💡 Master Tutor Pedagogical Cue</div>
+            <p><strong>Primary Behavioral Objective:</strong> The student defaults to blunt, accusatory assertions ("Your formula is wrong", "Send me the raw Excel file") because they equate directness with efficiency. Our objective is to instill <em>Strategic Softeners</em>, <em>Depersonalized Inquiries</em>, and <em>Give-to-Get Transparency</em> without sacrificing clarity or rigor.</p>
+          </div>
+
+          <!-- TIMELINE BREAKDOWN -->
+          <h3 style="font-size: 1rem; color: var(--text-main); margin-top: 0.5rem;">Lesson Execution Roadmap (60 Minutes)</h3>
+          <div class="timeline-grid">
+            <div class="timeline-step">
+              <span class="step-time">00 – 08 MIN</span>
+              <div class="step-title">Diagnostic & Mindset Calibration</div>
+              <div class="step-desc">Review recent stakeholder feedback. Discuss the difference between "policing a supplier" vs. "joint financial reconciliation."</div>
+            </div>
+            <div class="timeline-step">
+              <span class="step-time">08 – 20 MIN</span>
+              <div class="step-title">The 3-Part Framework & Vocab</div>
+              <div class="step-desc">Introduce Softener -> Depersonalized Observation -> Low-Friction Offer. Drill minimal pairs with intonation contrasts.</div>
+            </div>
+            <div class="timeline-step">
+              <span class="step-time">20 – 35 MIN</span>
+              <div class="step-title">Guided Diplomatic Rewrite Lab</div>
+              <div class="step-desc">Transform 4 real-world aviation emails from blunt demands into high-trust inquiries. Analyze model answers.</div>
+            </div>
+            <div class="timeline-step">
+              <span class="step-time">35 – 48 MIN</span>
+              <div class="step-title">Reluctant Supplier Negotiation</div>
+              <div class="step-desc">Examine supplier fear factors (Audit vs. IP Leak). Master the Tier 1/2/3 workarounds and Give-to-Get scripts.</div>
+            </div>
+            <div class="timeline-step">
+              <span class="step-time">48 – 60 MIN</span>
+              <div class="step-title">High-Stakes Live Roleplays</div>
+              <div class="step-desc">Simulate the Catering Pricing Glitch and the Defensive Seating OEM. Live scorecard assessment and feedback generation.</div>
+            </div>
+          </div>
+
+          <!-- LEARNER PROFILE CARD -->
+          <div class="profile-card">
+            <div class="profile-item">
+              <h4>Target Learner Profile</h4>
+              <p>Mid-to-Senior Commercial Manager / Cost Modeler at an aerospace/airline supplier dealing with airline procurement, OEM sub-tier vendors, and internal cost engineering.</p>
+            </div>
+            <div class="profile-item">
+              <h4>Observed Pain Points</h4>
+              <ul>
+                <li>Accused of sounding "demanding" or "aggressive" in emails.</li>
+                <li>Uses imperative verbs ("Send me", "Fix this", "Explain why").</li>
+                <li>Triggers supplier defensiveness, leading to delayed bid reviews.</li>
+              </ul>
+            </div>
+            <div class="profile-item">
+              <h4>Core Target Competencies</h4>
+              <ul>
+                <li>Depersonalizing mathematical errors (passive voice & dummy subjects).</li>
+                <li>Establishing mutual alignment before requesting granular data.</li>
+                <li>Employing low-friction fallbacks (Tier 3: 10-min screen share).</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 2: 3-PART FRAMEWORK & VOCAB BANK -->
+      <section id="tab-framework" class="tab-content">
+        <div class="panel">
+          <div class="panel-title">
+            <span>The 3-Part Executive Framework</span>
+          </div>
+          <div class="panel-subtitle">
+            A reliable grammatical and diplomatic sequence to preserve partnerships while requesting sensitive audit-level data.
+          </div>
+
+          <div class="tutor-note-box">
+            <div class="tutor-badge">💡 Tutor Note: The Psychology of Framing</div>
+            <p>Emphasize to the student: Never start with the demand. Always lead with Part 1 (Shared Business Goal) to validate the vendor, transition to Part 2 (Neutral Observation) to protect their ego, and close with Part 3 (Low Friction) so saying "yes" is effortless.</p>
+          </div>
+
+          <!-- FRAMEWORK CARDS -->
+          <div class="framework-container">
+            <div class="framework-card">
+              <span class="framework-badge part-1">Part 1</span>
+              <h3>The Strategic Softener & Alignment Opener</h3>
+              <p>Anchor the conversation in a shared commercial milestone or airline client objective. Eliminates suspicion of a random audit.</p>
+              <div class="framework-sample">
+                "To make sure we are fully aligned with the airline's Q3 RFP timeline..."
+              </div>
+            </div>
+
+            <div class="framework-card">
+              <span class="framework-badge part-2">Part 2</span>
+              <h3>The Depersonalized Observation</h3>
+              <p>Direct attention to the <em>data point</em>, <em>cell formula</em>, or <em>underlying assumption</em> rather than the human who built it.</p>
+              <div class="framework-sample">
+                "It looks like the fuel surcharge index in row 18 might be pulling from last quarter's spot rate..."
+              </div>
+            </div>
+
+            <div class="framework-card">
+              <span class="framework-badge part-3">Part 3</span>
+              <h3>The Low-Friction Offer / Give-to-Get</h3>
+              <p>Provide an easy collaborative exit, offering cell-locking, anonymization, or a brief 10-minute calibration screen share.</p>
+              <div class="framework-sample">
+                "Would you be comfortable sharing a granular breakdown? Feel free to lock proprietary formulas, or we can do a quick 10-min walkthrough."
+              </div>
+            </div>
+          </div>
+
+          <!-- VOCABULARY BANK -->
+          <div class="panel-title" style="margin-top: 1rem;">
+            <span>Core High-Precision Lexicon</span>
+          </div>
+          <div class="panel-subtitle">
+            High-leverage verbs and nouns that convey executive polish and commercial diplomacy. Click the speaker icon to hear authentic pronunciation.
+          </div>
+
+          <div class="vocab-grid">
+            <!-- Verbs -->
+            <div class="vocab-card">
+              <div class="vocab-header">
+                <span class="vocab-term">Reconcile</span>
+                <span class="vocab-tag">Verb</span>
+                <button class="audio-btn" onclick="speakPhrase('Reconcile', 'To reconcile the cost variance between both working files.')" title="Listen">🔊</button>
+              </div>
+              <div class="vocab-def">To bring two discrepant numbers or models into agreement without assigning fault.</div>
+              <div class="vocab-collocation">"Reconcile the variance"</div>
+            </div>
+
+            <div class="vocab-card">
+              <div class="vocab-header">
+                <span class="vocab-term">Validate</span>
+                <span class="vocab-tag">Verb</span>
+                <button class="audio-btn" onclick="speakPhrase('Validate', 'To validate the baseline labor estimates against OEM standards.')" title="Listen">🔊</button>
+              </div>
+              <div class="vocab-def">To officially check or prove accuracy against contract benchmarks.</div>
+              <div class="vocab-collocation">"Validate the baseline assumptions"</div>
+            </div>
+
+            <div class="vocab-card">
+              <div class="vocab-header">
+                <span class="vocab-term">Streamline</span>
+                <span class="vocab-tag">Verb</span>
+                <button class="audio-btn" onclick="speakPhrase('Streamline', 'Streamline the data collection process to save your team time.')" title="Listen">🔊</button>
+              </div>
+              <div class="vocab-def">To make a system or negotiation simpler, faster, and more efficient.</div>
+              <div class="vocab-collocation">"Streamline the review workflow"</div>
+            </div>
+
+            <div class="vocab-card">
+              <div class="vocab-header">
+                <span class="vocab-term">Shed light on</span>
+                <span class="vocab-tag">Idiom / Verb</span>
+                <button class="audio-btn" onclick="speakPhrase('Shed light on', 'Could you shed light on the unexpected spike in sea freight rates?')" title="Listen">🔊</button>
+              </div>
+              <div class="vocab-def">To politely request clarification without implying incompetence or deception.</div>
+              <div class="vocab-collocation">"Shed light on the driver behind..."</div>
+            </div>
+
+            <div class="vocab-card">
+              <div class="vocab-header">
+                <span class="vocab-term">Safeguard</span>
+                <span class="vocab-tag">Verb</span>
+                <button class="audio-btn" onclick="speakPhrase('Safeguard', 'We want to safeguard your proprietary manufacturing margin.')" title="Listen">🔊</button>
+              </div>
+              <div class="vocab-def">To actively protect intellectual property, margin secrets, or sensitive supplier data.</div>
+              <div class="vocab-collocation">"Safeguard proprietary logic"</div>
+            </div>
+
+            <!-- Nouns -->
+            <div class="vocab-card">
+              <div class="vocab-header">
+                <span class="vocab-term">Granular breakdown</span>
+                <span class="vocab-tag">Noun</span>
+                <button class="audio-btn" onclick="speakPhrase('Granular breakdown', 'Would you be open to sharing a granular breakdown of installation hours?')" title="Listen">🔊</button>
+              </div>
+              <div class="vocab-def">Detailed, line-by-line itemization rather than a single lump-sum figure.</div>
+              <div class="vocab-collocation">"Provide a granular breakdown"</div>
+            </div>
+
+            <div class="vocab-card">
+              <div class="vocab-header">
+                <span class="vocab-term">Underlying assumptions</span>
+                <span class="vocab-tag">Noun</span>
+                <button class="audio-btn" onclick="speakPhrase('Underlying assumptions', 'Let us review the underlying assumptions for fuel burn escalation.')" title="Listen">🔊</button>
+              </div>
+              <div class="vocab-def">The foundational premises (inflation, scrap rate, crew hours) driving a model.</div>
+              <div class="vocab-collocation">"Re-evaluate underlying assumptions"</div>
+            </div>
+
+            <div class="vocab-card">
+              <div class="vocab-header">
+                <span class="vocab-term">High-level summary</span>
+                <span class="vocab-tag">Noun</span>
+                <button class="audio-btn" onclick="speakPhrase('High-level summary', 'If a granular sheet is sensitive, a high-level summary will suffice.')" title="Listen">🔊</button>
+              </div>
+              <div class="vocab-def">A concise executive overview omitting operational weeds.</div>
+              <div class="vocab-collocation">"Prepare a high-level summary"</div>
+            </div>
+
+            <div class="vocab-card">
+              <div class="vocab-header">
+                <span class="vocab-term">Source inputs</span>
+                <span class="vocab-tag">Noun</span>
+                <button class="audio-btn" onclick="speakPhrase('Source inputs', 'We just need to verify the source inputs for seating composites.')" title="Listen">🔊</button>
+              </div>
+              <div class="vocab-def">The original raw data feeds, quotes, or catalog prices feeding a final spreadsheet.</div>
+              <div class="vocab-collocation">"Verify the source inputs"</div>
+            </div>
+
+            <div class="vocab-card">
+              <div class="vocab-header">
+                <span class="vocab-term">Working file</span>
+                <span class="vocab-tag">Noun</span>
+                <button class="audio-btn" onclick="speakPhrase('Working file', 'Could you provide the live working file with formulas intact?')" title="Listen">🔊</button>
+              </div>
+              <div class="vocab-def">An active spreadsheet with live calculations (as opposed to an uneditable flat PDF).</div>
+              <div class="vocab-collocation">"Share the working file"</div>
+            </div>
+          </div>
+
+          <!-- MINIMAL PAIRS & INTONATION LAB -->
+          <div class="panel-title" style="margin-top: 2rem;">
+            <span>Minimal Pairs & Intonation Contours</span>
+          </div>
+          <div class="panel-subtitle">
+            Notice how accusatory downward plunges can be softened with tentative rising/neutral contours and passive constructions.
+          </div>
+
+          <table class="minimal-pairs-table">
+            <thead>
+              <tr>
+                <th style="width: 40px;">Audio</th>
+                <th>Blunt / Accusatory (Sharp Falling Tone)</th>
+                <th>Diplomatic / Executive (Gentle Neutral Contour)</th>
+                <th>Core Linguistic Shift</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <button class="audio-btn" onclick="speakPhrase('Contrast 1', 'Blunt: Your formula in column D is wrong. Diplomatic: It looks like the formula in column D might be pulling from last quarter rate card.')">🔊</button>
+                </td>
+                <td>
+                  <span class="blunt-chip">"Your formula in column D is wrong."</span>
+                  <div style="font-size: 0.75rem; color: var(--text-dim); margin-top: 3px;">Accusatory 'You' + Absolutist 'Wrong'</div>
+                </td>
+                <td>
+                  <span class="diplomatic-chip">"It looks like the formula in column D might be pulling from last quarter's rate card..."</span>
+                  <div style="font-size: 0.75rem; color: var(--accent-emerald); margin-top: 3px;">Dummy 'It' + Tentative Modal 'Might be' + Probable Rationale</div>
+                </td>
+                <td>Shift blame from the person to the reference dataset.</td>
+              </tr>
+              <tr>
+                <td>
+                  <button class="audio-btn" onclick="speakPhrase('Contrast 2', 'Blunt: Send me the raw Excel file for seating installation labor hours now. Diplomatic: To help align with budget targets, would you be comfortable sharing the working Excel file? Happy to pull numbers myself.')">🔊</button>
+                </td>
+                <td>
+                  <span class="blunt-chip">"Send me the raw Excel file for labor hours now."</span>
+                  <div style="font-size: 0.75rem; color: var(--text-dim); margin-top: 3px;">Imperative command + Urgent temporal adverb</div>
+                </td>
+                <td>
+                  <span class="diplomatic-chip">"To help align with budget targets, would you be comfortable sharing the working file? Happy to pull numbers myself..."</span>
+                  <div style="font-size: 0.75rem; color: var(--accent-emerald); margin-top: 3px;">Softener 'Would you be comfortable' + Labor-saving offer</div>
+                </td>
+                <td>Offer to absorb the manual burden to reduce reluctance.</td>
+              </tr>
+              <tr>
+                <td>
+                  <button class="audio-btn" onclick="speakPhrase('Contrast 3', 'Blunt: Why won\'t you give me the breakdown for freight rates? Diplomatic: To give you full visibility on our end, could you shed light on the primary drivers behind the latest shipping rate escalation?')">🔊</button>
+                </td>
+                <td>
+                  <span class="blunt-chip">"Why won't you give me the breakdown for freight rates?"</span>
+                  <div style="font-size: 0.75rem; color: var(--text-dim); margin-top: 3px;">Combative interrogative assuming bad faith</div>
+                </td>
+                <td>
+                  <span class="diplomatic-chip">"To give you full visibility on our end, could you shed light on the primary drivers behind the latest freight variance?"</span>
+                  <div style="font-size: 0.75rem; color: var(--accent-emerald); margin-top: 3px;">Give-to-get transparency + Idiomatic 'Shed light on'</div>
+                </td>
+                <td>Frame inquiry as joint problem-solving against market volatility.</td>
+              </tr>
+            </tbody>
+          </table>
+
+        </div>
+      </section>
+
+      <!-- TAB 3: EXERCISE 1: DIPLOMATIC REWRITES -->
+      <section id="tab-rewrites" class="tab-content">
+        <div class="panel">
+          <div class="panel-title">
+            <span>Exercise 1: Diplomatic Rewrite Drills</span>
+          </div>
+          <div class="panel-subtitle">
+            Transform harsh, direct engineering/supplier communications into polished, executive inquiries. Type your answer and click "Evaluate Phrasing" or toggle the tutor model.
+          </div>
+
+          <div class="tutor-note-box">
+            <div class="tutor-badge">💡 Coaching Checkpoints for Exercise 1</div>
+            <p>Ensure the student avoids starting with "I want" or "You must". Guide them to incorporate at least two target keywords: <em>reconcile, validate, granular breakdown, source inputs, working file</em>. Encourage depersonalizing via <em>"It appears that..."</em> or <em>"There seems to be..."</em>.</p>
+          </div>
+
+          <div class="drills-container">
+
+            <!-- DRILL 1 -->
+            <div class="drill-item" id="drill1">
+              <div class="drill-header">
+                <div class="drill-title">
+                  <span>Drill 1: The Erroneous Pricing Formula</span>
+                  <span class="drill-badge">Fuel Surcharge Logic</span>
+                </div>
+                <button class="audio-btn" onclick="speakPhrase('Drill 1 Blunt', 'Your formula in column D is wrong. Fix the logic.')">🔊</button>
+              </div>
+
+              <div class="drill-blunt-box">
+                <div><strong>Blunt Prompt:</strong> "Your formula in column D is wrong. Fix the logic."</div>
+              </div>
+
+              <div class="drill-input-wrapper">
+                <label style="font-size: 0.8rem; color: var(--text-muted);">Your Diplomatic Rewrite:</label>
+                <textarea class="drill-textarea" id="rewriteInput1" placeholder="Apply the 3-part framework: Softener + Depersonalized Observation + Collaborative Step..."></textarea>
+                <div class="feedback-live" id="feedback1"></div>
+              </div>
+
+              <div class="drill-actions">
+                <button class="btn btn-primary" onclick="evaluateRewrite(1)">
+                  <span>🔍 Evaluate Phrasing</span>
+                </button>
+                <button class="btn btn-secondary" onclick="toggleModelAnswer(1)">
+                  <span>👁️ Toggle Model Answer</span>
+                </button>
+                <button class="btn btn-secondary btn-sm" onclick="speakPhrase('Model 1', document.getElementById('modelAnswer1Text').innerText)">
+                  <span>🔊 Listen to Model</span>
+                </button>
+              </div>
+
+              <div class="model-answer-panel" id="modelAnswer1">
+                <div style="font-weight: 700; color: var(--accent-emerald);">Model Executive Answer:</div>
+                <div id="modelAnswer1Text">"It looks like the formula in column D might be pulling from last quarter's rate card. Could we reconcile this against the updated index together to make sure we're aligned with the client's cap?"</div>
+                <div style="font-size: 0.775rem; color: var(--text-muted); margin-top: 4px;">
+                  <em>Why it works:</em> Uses tentative modal "might be", isolates the dataset instead of blaming the analyst, and uses "reconcile together" to share responsibility.
+                </div>
+              </div>
+            </div>
+
+            <!-- DRILL 2 -->
+            <div class="drill-item" id="drill2">
+              <div class="drill-header">
+                <div class="drill-title">
+                  <span>Drill 2: The Proprietary Labor Hours File</span>
+                  <span class="drill-badge">Seating Retrofit Bidding</span>
+                </div>
+                <button class="audio-btn" onclick="speakPhrase('Drill 2 Blunt', 'Send me the raw Excel file for seating installation labor hours now.')">🔊</button>
+              </div>
+
+              <div class="drill-blunt-box">
+                <div><strong>Blunt Prompt:</strong> "Send me the raw Excel file for seating installation labor hours now."</div>
+              </div>
+
+              <div class="drill-input-wrapper">
+                <label style="font-size: 0.8rem; color: var(--text-muted);">Your Diplomatic Rewrite:</label>
+                <textarea class="drill-textarea" id="rewriteInput2" placeholder="Include: Softener + Rationale + Low-friction offer (happy to pull numbers myself / lock cells)..."></textarea>
+                <div class="feedback-live" id="feedback2"></div>
+              </div>
+
+              <div class="drill-actions">
+                <button class="btn btn-primary" onclick="evaluateRewrite(2)">
+                  <span>🔍 Evaluate Phrasing</span>
+                </button>
+                <button class="btn btn-secondary" onclick="toggleModelAnswer(2)">
+                  <span>👁️ Toggle Model Answer</span>
+                </button>
+                <button class="btn btn-secondary btn-sm" onclick="speakPhrase('Model 2', document.getElementById('modelAnswer2Text').innerText)">
+                  <span>🔊 Listen to Model</span>
+                </button>
+              </div>
+
+              <div class="model-answer-panel" id="modelAnswer2">
+                <div style="font-weight: 700; color: var(--accent-emerald);">Model Executive Answer:</div>
+                <div id="modelAnswer2Text">"To help us align with budget targets and meet Friday's airline RFP deadline, would you be comfortable sharing the working Excel file for seating installation labor hours? I'm happy to pull the metrics myself to save your team time, and please feel free to lock or hide any proprietary labor margin logic."</div>
+                <div style="font-size: 0.775rem; color: var(--text-muted); margin-top: 4px;">
+                  <em>Why it works:</em> Provides commercial rationale (RFP deadline), lowers effort (pulling numbers myself), and preemptively protects supplier IP (locking proprietary logic).
+                </div>
+              </div>
+            </div>
+
+            <!-- DRILL 3 -->
+            <div class="drill-item" id="drill3">
+              <div class="drill-header">
+                <div class="drill-title">
+                  <span>Drill 3: The Hidden Logistics Surcharge</span>
+                  <span class="drill-badge">Freight Rate Volatility</span>
+                </div>
+                <button class="audio-btn" onclick="speakPhrase('Drill 3 Blunt', 'Why won\'t you give me the breakdown for freight rates?')">🔊</button>
+              </div>
+
+              <div class="drill-blunt-box">
+                <div><strong>Blunt Prompt:</strong> "Why won't you give me the breakdown for freight rates?"</div>
+              </div>
+
+              <div class="drill-input-wrapper">
+                <label style="font-size: 0.8rem; color: var(--text-muted);">Your Diplomatic Rewrite:</label>
+                <textarea class="drill-textarea" id="rewriteInput3" placeholder="Include: Transparency + Trust-building (To give you full visibility on our end... shed light on)..."></textarea>
+                <div class="feedback-live" id="feedback3"></div>
+              </div>
+
+              <div class="drill-actions">
+                <button class="btn btn-primary" onclick="evaluateRewrite(3)">
+                  <span>🔍 Evaluate Phrasing</span>
+                </button>
+                <button class="btn btn-secondary" onclick="toggleModelAnswer(3)">
+                  <span>👁️ Toggle Model Answer</span>
+                </button>
+                <button class="btn btn-secondary btn-sm" onclick="speakPhrase('Model 3', document.getElementById('modelAnswer3Text').innerText)">
+                  <span>🔊 Listen to Model</span>
+                </button>
+              </div>
+
+              <div class="model-answer-panel" id="modelAnswer3">
+                <div style="font-weight: 700; color: var(--accent-emerald);">Model Executive Answer:</div>
+                <div id="modelAnswer3Text">"To give you full visibility on our end, the airline procurement team is requesting clarity on recent long-haul freight variances. Could you shed light on the primary drivers behind the latest shipping rate escalation? We want to ensure we're representing your cost realities accurately to leadership."</div>
+                <div style="font-size: 0.775rem; color: var(--text-muted); margin-top: 4px;">
+                  <em>Why it works:</em> Establishes partnership ("give you full visibility on our end"), uses idiom "shed light on" to invite discussion, and aligns as an advocate ("representing your cost realities").
+                </div>
+              </div>
+            </div>
+
+            <!-- DRILL 4 -->
+            <div class="drill-item" id="drill4">
+              <div class="drill-header">
+                <div class="drill-title">
+                  <span>Drill 4: Widebody Catering Passenger Count Discrepancy</span>
+                  <span class="drill-badge">In-Flight Services</span>
+                </div>
+                <button class="audio-btn" onclick="speakPhrase('Drill 4 Blunt', 'You made a big error in the passenger headcount for widebody catering. Change it.')">🔊</button>
+              </div>
+
+              <div class="drill-blunt-box">
+                <div><strong>Blunt Prompt:</strong> "You made a big error in the passenger headcount for widebody catering. Change it."</div>
+              </div>
+
+              <div class="drill-input-wrapper">
+                <label style="font-size: 0.8rem; color: var(--text-muted);">Your Diplomatic Rewrite:</label>
+                <textarea class="drill-textarea" id="rewriteInput4" placeholder="Depersonalize the mistake and propose validating the schedule together..."></textarea>
+                <div class="feedback-live" id="feedback4"></div>
+              </div>
+
+              <div class="drill-actions">
+                <button class="btn btn-primary" onclick="evaluateRewrite(4)">
+                  <span>🔍 Evaluate Phrasing</span>
+                </button>
+                <button class="btn btn-secondary" onclick="toggleModelAnswer(4)">
+                  <span>👁️ Toggle Model Answer</span>
+                </button>
+                <button class="btn btn-secondary btn-sm" onclick="speakPhrase('Model 4', document.getElementById('modelAnswer4Text').innerText)">
+                  <span>🔊 Listen to Model</span>
+                </button>
+              </div>
+
+              <div class="model-answer-panel" id="modelAnswer4">
+                <div style="font-weight: 700; color: var(--accent-emerald);">Model Executive Answer:</div>
+                <div id="modelAnswer4Text">"There appears to be a slight variance in the widebody passenger load estimates between our two sheets. To ensure we're completely aligned with the carrier's summer schedule, could we validate the source inputs together on a quick 5-minute call?"</div>
+                <div style="font-size: 0.775rem; color: var(--text-muted); margin-top: 4px;">
+                  <em>Why it works:</em> Replaces "You made an error" with "There appears to be a slight variance", focuses on alignment, and offers a lightweight call.
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 4: DATA RELUCTANCE & TRUST BUILDING -->
+      <section id="tab-reluctance" class="tab-content">
+        <div class="panel">
+          <div class="panel-title">
+            <span>Exercise 2: Data Reluctance & Trust Building</span>
+          </div>
+          <div class="panel-subtitle">
+            How to neutralize supplier defensiveness when requesting sensitive cost models using the 3-Tier Spectrum and "Give-to-Get" transparency.
+          </div>
+
+          <div class="tutor-note-box">
+            <div class="tutor-badge">💡 Tutor Guide: The 2 Core Supplier Fears</div>
+            <p>Suppliers withhold models for two distinct reasons:
+              <br>1. <strong>Fear of Audit/Blame:</strong> "If they see my calculation error, I will be penalized or lose future bids." (Antidote: Sanity-check framing).
+              <br>2. <strong>Fear of IP/Margin Squeeze:</strong> "If they see my raw labor cost, the airline will force my margins to zero." (Antidote: Tiered redaction & screenshares).
+            </p>
+          </div>
+
+          <!-- 3-TIER MATRIX -->
+          <div class="matrix-grid">
+            <div class="tier-card tier-1">
+              <span class="tier-badge">TIER 1 (IDEAL SOLUTION)</span>
+              <h4>Redacted / Cell-Locked Working File</h4>
+              <p>Supplier provides the live Excel working file with proprietary margin multipliers locked or hidden.</p>
+              <div class="tier-quote">
+                "Feel free to password-protect column G (margins) or export with values locked; we only need to test the logic of columns B through E."
+              </div>
+            </div>
+
+            <div class="tier-card tier-2">
+              <span class="tier-badge">TIER 2 (FALLBACK SOLUTION)</span>
+              <h4>Standardized Aggregation Template</h4>
+              <p>Supplier inputs data into an agreed high-level cost category template that masks internal sub-tier rates.</p>
+              <div class="tier-quote">
+                "If the raw build-up is sensitive, would you be open to populating our high-level cost bucket template instead?"
+              </div>
+            </div>
+
+            <div class="tier-card tier-3">
+              <span class="tier-badge">TIER 3 (ZERO-FRICTION WORKAROUND)</span>
+              <h4>The 10-Minute Screen Share</h4>
+              <p>No files exchange hands. The supplier shares screen, walks through cell formulas live, and answers verification questions.</p>
+              <div class="tier-quote">
+                "We don't need the file on our servers. Would you be open to a 10-minute screenshare so we can sanity-check the numbers together?"
+              </div>
+            </div>
+          </div>
+
+          <!-- INTERACTIVE MULTI-CHOICE SCENARIOS -->
+          <div class="panel-title" style="margin-top: 1rem;">
+            <span>Tactical Response Challenges</span>
+          </div>
+          <div class="panel-subtitle">
+            Select the most diplomatic and commercially effective executive response for each defensive vendor scenario.
+          </div>
+
+          <!-- CHALLENGE 1 -->
+          <div class="scenario-challenge" id="scen1">
+            <div class="scenario-header">
+              <span style="font-weight: 700; color: var(--accent-cyan);">Scenario A: Overcoming "Fear of Audit"</span>
+              <span style="font-size: 0.75rem; color: var(--text-dim);">Commercial Avionics Supplier</span>
+            </div>
+            <div class="scenario-prompt">
+              Your flight deck sensor supplier replies defensively: <em>"Our pricing calculation was approved by your predecessor last year. Why are you suddenly auditing our formulas and questioning our numbers?"</em>
+            </div>
+
+            <div class="options-stack">
+              <label class="option-label">
+                <input type="radio" name="scen1_opt" value="a" onchange="checkScenario(1, 'a')">
+                <div class="option-text"><strong>Option A:</strong> "Company policy has changed, and our audit team requires all historical vendor formulas to be verified before quarterly renewals."</div>
+              </label>
+
+              <label class="option-label">
+                <input type="radio" name="scen1_opt" value="b" onchange="checkScenario(1, 'b')">
+                <div class="option-text"><strong>Option B:</strong> "This is not an audit of your past work. To ensure we both stay protected under the airline's new compliance guidelines, we are running a routine joint sanity check to reconcile any index discrepancies together."</div>
+              </label>
+
+              <label class="option-label">
+                <input type="radio" name="scen1_opt" value="c" onchange="checkScenario(1, 'c')">
+                <div class="option-text"><strong>Option C:</strong> "Last year's formulas have multiple errors in column F, which is why we must inspect the working file immediately."</div>
+              </label>
+            </div>
+
+            <div class="scenario-explanation" id="scenExpl1"></div>
+          </div>
+
+          <!-- CHALLENGE 2 -->
+          <div class="scenario-challenge" id="scen2">
+            <div class="scenario-header">
+              <span style="font-weight: 700; color: var(--accent-cyan);">Scenario B: Overcoming "Fear of IP Exposure"</span>
+              <span style="font-size: 0.75rem; color: var(--text-dim);">Cabin Interior Composite Fabricator</span>
+            </div>
+            <div class="scenario-prompt">
+              The vendor emails: <em>"We cannot share the working sheet for overhead stowage bins. Our manufacturing labor hours and resin cure cycles are proprietary trade secrets."</em>
+            </div>
+
+            <div class="options-stack">
+              <label class="option-label">
+                <input type="radio" name="scen2_opt" value="a" onchange="checkScenario(2, 'a')">
+                <div class="option-text"><strong>Option A:</strong> "Under our master service agreement section 4.2, we have legal rights to inspect all production cost factors."</div>
+              </label>
+
+              <label class="option-label">
+                <input type="radio" name="scen2_opt" value="b" onchange="checkScenario(2, 'b')">
+                <div class="option-text"><strong>Option B:</strong> "We completely respect your proprietary manufacturing logic and want to safeguard your IP. Would you be comfortable sharing an export with the cure cycle tabs hidden, or even doing a brief 10-minute screenshare just to validate the raw material inputs?"</div>
+              </label>
+
+              <label class="option-label">
+                <input type="radio" name="scen2_opt" value="c" onchange="checkScenario(2, 'c')">
+                <div class="option-text"><strong>Option C:</strong> "Can you at least tell us your exact profit margin so we can back-calculate the labor hours ourselves?"</div>
+              </label>
+            </div>
+
+            <div class="scenario-explanation" id="scenExpl2"></div>
+          </div>
+
+          <!-- CHALLENGE 3 -->
+          <div class="scenario-challenge" id="scen3">
+            <div class="scenario-header">
+              <span style="font-weight: 700; color: var(--accent-cyan);">Scenario C: The "Give-to-Get" Reciprocity Strategy</span>
+              <span style="font-size: 0.75rem; color: var(--text-dim);">Long-Haul Galley Equipment Bid</span>
+            </div>
+            <div class="scenario-prompt">
+              You need the vendor to explain why their freight surcharge increased by 45%. How do you initiate the request using Give-to-Get transparency?
+            </div>
+
+            <div class="options-stack">
+              <label class="option-label">
+                <input type="radio" name="scen3_opt" value="a" onchange="checkScenario(3, 'a')">
+                <div class="option-text"><strong>Option A:</strong> "To give you full visibility on our end, the airline has placed a strict 12% cap on ancillary logistics inflation across our entire supply chain. Could you shed light on what port or fuel factors are driving the recent increase so we can help present your business case to the committee?"</div>
+              </label>
+
+              <label class="option-label">
+                <input type="radio" name="scen3_opt" value="b" onchange="checkScenario(3, 'b')">
+                <div class="option-text"><strong>Option B:</strong> "Your 45% freight increase is well above market average. Please provide invoices from your shipping line to prove these costs."</div>
+              </label>
+
+              <label class="option-label">
+                <input type="radio" name="scen3_opt" value="c" onchange="checkScenario(3, 'c')">
+                <div class="option-text"><strong>Option C:</strong> "We will only share our budget if you share your freight contract first."</div>
+              </label>
+            </div>
+
+            <div class="scenario-explanation" id="scenExpl3"></div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- TAB 5: LIVE ROLEPLAY SIMULATOR -->
+      <section id="tab-roleplay" class="tab-content">
+        <div class="panel">
+          <div class="panel-title">
+            <span>Live Roleplay Simulator & Assessment Rubric</span>
+          </div>
+          <div class="panel-subtitle">
+            Execute high-stakes commercial negotiations with real-time rubric scoring, performance analytics, and executive feedback generation.
+          </div>
+
+          <div class="tutor-note-box">
+            <div class="tutor-badge">💡 Tutor Roleplay Facilitation Note</div>
+            <p>Play the counterpart with realistic resistance. In Scenario 1, be slightly rushed and prickly. In Scenario 2, be protective and firm. Grade the student dynamically using the 5 assessment criteria below. After finishing, click <em>"Generate Feedback Report"</em> for an instant takeaway summary.</p>
+          </div>
+
+          <div class="roleplay-grid">
+
+            <!-- LEFT COLUMN: SCENARIO BRIEF -->
+            <div class="case-panel">
+              <div class="case-selector">
+                <button class="case-btn active" id="btnCase1" onclick="selectCase(1)">
+                  <span>Scenario 1: The Flawed Catering Model</span>
+                </button>
+                <button class="case-btn" id="btnCase2" onclick="selectCase(2)">
+                  <span>Scenario 2: The Defensive Seating OEM</span>
+                </button>
+              </div>
+
+              <!-- SCENARIO 1 BRIEF CONTENT -->
+              <div class="scenario-brief" id="briefCase1">
+                <div style="font-weight: 700; font-size: 1.05rem; color: #ffffff;">Scenario 1: Reviewing a Flawed Catering Model</div>
+                <div class="brief-row">
+                  <div class="brief-label">Counterpart:</div>
+                  <div class="brief-value">Marcus Vance, Lead Pricing Director at AeroCuisine Global</div>
+                </div>
+                <div class="brief-row">
+                  <div class="brief-label">The Context:</div>
+                  <div class="brief-value">AeroCuisine submitted a unit pricing sheet for 42 European airport hubs. The per-meal price jumped 34% due to an apparent calculation error in their galley trolley restocking formula.</div>
+                </div>
+                <div class="brief-row">
+                  <div class="brief-label">Counterpart State:</div>
+                  <div class="brief-value">Defensive, exhausted after RFP deadlines, fears looking incompetent or losing contract share.</div>
+                </div>
+                <div class="brief-row">
+                  <div class="brief-label">Student Goal:</div>
+                  <div class="brief-value">Alert Marcus to the formula glitch without calling it an "error" or embarrassing him; secure an updated working file with reconciled figures.</div>
+                </div>
+                <div style="background: rgba(0,0,0,0.3); padding: 0.75rem; border-radius: 6px; font-size: 0.8rem; color: var(--accent-amber); margin-top: 0.5rem;">
+                  <strong>Recommended Phrasing Setup:</strong> "Marcus, to make sure we're fully aligned for tomorrow's carrier review, it appears the trolley turnaround multiplier in row 62 might be compounding twice..."
+                </div>
+              </div>
+
+              <!-- SCENARIO 2 BRIEF CONTENT -->
+              <div class="scenario-brief" id="briefCase2" style="display: none;">
+                <div style="font-weight: 700; font-size: 1.05rem; color: #ffffff;">Scenario 2: Persuading a Defensive Supplier</div>
+                <div class="brief-row">
+                  <div class="brief-label">Counterpart:</div>
+                  <div class="brief-value">Elena Rostova, VP of Commercial at SkyComfort Seating Systems</div>
+                </div>
+                <div class="brief-row">
+                  <div class="brief-label">The Context:</div>
+                  <div class="brief-value">SkyComfort quoted a $4.8M lump-sum bid for retrofitting lie-flat business class suites on 12 Boeing 787s. The airline client insists on seeing direct labor hours vs. composite tooling costs.</div>
+                </div>
+                <div class="brief-row">
+                  <div class="brief-label">Counterpart State:</div>
+                  <div class="brief-value">Refuses to share details, stating: <em>"Our engineering hours are proprietary IP. We do not unbundle lump-sum bids."</em></div>
+                </div>
+                <div class="brief-row">
+                  <div class="brief-label">Student Goal:</div>
+                  <div class="brief-value">Acknowledge IP concerns, share client context (Give-to-Get), and negotiate down to a Tier 2 (cost buckets) or Tier 3 (10-minute screen walkthrough) solution.</div>
+                </div>
+                <div style="background: rgba(0,0,0,0.3); padding: 0.75rem; border-radius: 6px; font-size: 0.8rem; color: var(--accent-emerald); margin-top: 0.5rem;">
+                  <strong>Recommended Phrasing Setup:</strong> "Elena, we completely safeguard your proprietary rate cards. To give you visibility into why the committee is asking, could we explore a 10-minute screen share or an aggregated summary?"
+                </div>
+              </div>
+
+              <!-- ROLEPLAY PROMPTS FOR TUTOR -->
+              <div class="tutor-note-box" style="margin-top: auto;">
+                <div class="tutor-badge">🎭 Counterpart Live Objections (Say these to test student)</div>
+                <ul style="padding-left: 1rem; margin-top: 4px; line-height: 1.4;">
+                  <li><em>"Look, we checked this sheet three times. Our team doesn't make basic Excel mistakes."</em></li>
+                  <li><em>"If I give you the raw formula, your procurement team is just going to squeeze our margin."</em></li>
+                  <li><em>"I don't have hours to build custom exports for your audit."</em></li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- RIGHT COLUMN: INTERACTIVE SCORECARD -->
+            <div class="scorecard-panel">
+              <div class="panel-title" style="font-size: 1.05rem;">
+                <span>Executive Assessment Scorecard</span>
+              </div>
+
+              <!-- RUBRIC 1 -->
+              <div class="rubric-item">
+                <div class="rubric-header">
+                  <div class="rubric-title">1. Strategic Softener & Alignment Opening</div>
+                  <div class="rating-stars" data-metric="r1">
+                    <button class="star-btn" onclick="rateMetric('r1', 1)">1</button>
+                    <button class="star-btn" onclick="rateMetric('r1', 2)">2</button>
+                    <button class="star-btn" onclick="rateMetric('r1', 3)">3</button>
+                    <button class="star-btn selected" onclick="rateMetric('r1', 4)">4</button>
+                    <button class="star-btn" onclick="rateMetric('r1', 5)">5</button>
+                  </div>
+                </div>
+                <div style="font-size: 0.75rem; color: var(--text-dim);">Frames request in mutual client goals rather than abrupt demands.</div>
+              </div>
+
+              <!-- RUBRIC 2 -->
+              <div class="rubric-item">
+                <div class="rubric-header">
+                  <div class="rubric-title">2. Depersonalized Data Phrasing</div>
+                  <div class="rating-stars" data-metric="r2">
+                    <button class="star-btn" onclick="rateMetric('r2', 1)">1</button>
+                    <button class="star-btn" onclick="rateMetric('r2', 2)">2</button>
+                    <button class="star-btn" onclick="rateMetric('r2', 3)">3</button>
+                    <button class="star-btn selected" onclick="rateMetric('r2', 4)">4</button>
+                    <button class="star-btn" onclick="rateMetric('r2', 5)">5</button>
+                  </div>
+                </div>
+                <div style="font-size: 0.75rem; color: var(--text-dim);">Uses passive/tentative phrasing ("appears to be", "slight variance") instead of accusatory pronouns.</div>
+              </div>
+
+              <!-- RUBRIC 3 -->
+              <div class="rubric-item">
+                <div class="rubric-header">
+                  <div class="rubric-title">3. Give-to-Get Rationale & Trust-Building</div>
+                  <div class="rating-stars" data-metric="r3">
+                    <button class="star-btn" onclick="rateMetric('r3', 1)">1</button>
+                    <button class="star-btn" onclick="rateMetric('r3', 2)">2</button>
+                    <button class="star-btn" onclick="rateMetric('r3', 3)">3</button>
+                    <button class="star-btn selected" onclick="rateMetric('r3', 4)">4</button>
+                    <button class="star-btn" onclick="rateMetric('r3', 5)">5</button>
+                  </div>
+                </div>
+                <div style="font-size: 0.75rem; color: var(--text-dim);">Volunteers business context, RFP pressures, or baseline constraints to build safety.</div>
+              </div>
+
+              <!-- RUBRIC 4 -->
+              <div class="rubric-item">
+                <div class="rubric-header">
+                  <div class="rubric-title">4. Tiered Solutions Deployment (Tier 1 / 2 / 3)</div>
+                  <div class="rating-stars" data-metric="r4">
+                    <button class="star-btn" onclick="rateMetric('r4', 1)">1</button>
+                    <button class="star-btn" onclick="rateMetric('r4', 2)">2</button>
+                    <button class="star-btn" onclick="rateMetric('r4', 3)">3</button>
+                    <button class="star-btn selected" onclick="rateMetric('r4', 4)">4</button>
+                    <button class="star-btn" onclick="rateMetric('r4', 5)">5</button>
+                  </div>
+                </div>
+                <div style="font-size: 0.75rem; color: var(--text-dim);">Offers cell locking, high-level cost buckets, or 10-minute screen walkthrough.</div>
+              </div>
+
+              <!-- RUBRIC 5 -->
+              <div class="rubric-item">
+                <div class="rubric-header">
+                  <div class="rubric-title">5. Executive Tone & Calm De-escalation</div>
+                  <div class="rating-stars" data-metric="r5">
+                    <button class="star-btn" onclick="rateMetric('r5', 1)">1</button>
+                    <button class="star-btn" onclick="rateMetric('r5', 2)">2</button>
+                    <button class="star-btn" onclick="rateMetric('r5', 3)">3</button>
+                    <button class="star-btn selected" onclick="rateMetric('r5', 4)">4</button>
+                    <button class="star-btn" onclick="rateMetric('r5', 5)">5</button>
+                  </div>
+                </div>
+                <div style="font-size: 0.75rem; color: var(--text-dim);">Maintains emotional composure when supplier shows resistance.</div>
+              </div>
+
+              <!-- TOTAL SCORE DISPLAY -->
+              <div class="total-score-card">
+                <div>
+                  <div style="font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase;">Composite Score</div>
+                  <div class="score-display">
+                    <span class="score-number" id="totalScoreVal">20</span>
+                    <span class="score-max">/ 25</span>
+                  </div>
+                </div>
+                <div class="performance-badge perf-senior" id="perfBadge">
+                  Senior Negotiator
+                </div>
+              </div>
+
+              <!-- TUTOR QUALITATIVE NOTES -->
+              <div style="display: flex; flex-direction: column; gap: 0.4rem;">
+                <label style="font-size: 0.8rem; color: var(--text-muted);">Tutor Live Observations & Personalized Feedback:</label>
+                <textarea class="tutor-textarea" id="tutorLiveNotes" placeholder="Note specific phrasing habits, pronunciation notes, or successful diplomatic reframes..."></textarea>
+              </div>
+
+              <!-- ACTIONS -->
+              <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+                <button class="btn btn-primary" onclick="generateReport()">
+                  <span>📄 Generate Feedback Report</span>
+                </button>
+                <button class="btn btn-secondary" onclick="resetRubric()">
+                  <span>🔄 Reset Rubric</span>
+                </button>
+              </div>
+
+              <!-- REPORT MODAL / EXPORT CONTAINER -->
+              <div class="report-modal" id="reportContainer">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                  <span style="font-weight: 700; color: #ffffff;">Executive Roleplay Debrief Summary</span>
+                  <button class="btn btn-secondary btn-sm" onclick="copyReport()">📋 Copy Report</button>
+                </div>
+                <div class="report-content" id="reportText"></div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      <div>Commercial Aviation Executive English Lab • Designed for Aerospace & Airline Suppliers</div>
+      <div>Offline Responsive Single-Page Application • Powered by Vanilla JS & Web Speech API</div>
+    </footer>
+
+  </div>
+
+  <!-- JAVASCRIPT LOGIC -->
+  <script>
+    // APP STATE
+    const state = {
+      mode: 'teacher', // 'teacher' or 'student'
+      activeTab: 'tab-masterplan',
+      activeCase: 1,
+      scores: { r1: 4, r2: 4, r3: 3, r4: 4, r5: 5 },
+      speechVoice: null
+    };
+
+    // INITIALIZATION
+    window.addEventListener('DOMContentLoaded', () => {
+      initSpeech();
+      updateScoreDisplay();
+    });
+
+    // MODE TOGGLING
+    function setMode(mode) {
+      state.mode = mode;
+      document.body.classList.remove('teacher-mode', 'student-mode');
+      document.body.classList.add(mode + '-mode');
+
+      document.getElementById('btnModeTeacher').classList.toggle('active', mode === 'teacher');
+      document.getElementById('btnModeStudent').classList.toggle('active', mode === 'student');
+    }
+
+    // TAB NAVIGATION
+    function switchTab(tabId, tabButton) {
+      document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
+      document.querySelectorAll('.nav-tab').forEach(el => el.classList.remove('active'));
+
+      const targetTab = document.getElementById(tabId);
+      if (targetTab) {
+        targetTab.classList.add('active');
+      }
+      if (tabButton) {
+        tabButton.classList.add('active');
+      }
+      state.activeTab = tabId;
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // WEB SPEECH API INITIALIZATION & FALLBACK
+    function initSpeech() {
+      const statusBadge = document.getElementById('speechStatusText');
+      if ('speechSynthesis' in window) {
+        function loadVoices() {
+          const voices = window.speechSynthesis.getVoices();
+          // Look for British or American English executive voices
+          state.speechVoice = voices.find(v => v.name.includes('UK') || v.name.includes('British') || v.lang === 'en-GB') 
+                           || voices.find(v => v.lang === 'en-US' && (v.name.includes('Natural') || v.name.includes('Daniel') || v.name.includes('Samantha') || v.name.includes('Google')))
+                           || voices.find(v => v.lang.startsWith('en'))
+                           || null;
+          if (voices.length > 0) {
+            statusBadge.innerText = state.speechVoice ? `Audio: ${state.speechVoice.name.slice(0, 18)}` : 'Audio Engine Active';
+          }
+        }
+        loadVoices();
+        if (window.speechSynthesis.onvoiceschanged !== undefined) {
+          window.speechSynthesis.onvoiceschanged = loadVoices;
+        }
+      } else {
+        document.getElementById('speechSupportBadge').style.display = 'none';
+      }
+    }
+
+    // AUDIO PLAYBACK
+    function speakPhrase(title, text) {
+      if (!('speechSynthesis' in window)) {
+        alert('Web Speech API is not supported in this browser environment.');
+        return;
+      }
+      window.speechSynthesis.cancel(); // Stop ongoing speech
+
+      const utterance = new SpeechSynthesisUtterance(text);
+      if (state.speechVoice) {
+        utterance.voice = state.speechVoice;
+      }
+      utterance.rate = 0.95; // Slightly measured pace for professional executive clarity
+      utterance.pitch = 1.0;
+      window.speechSynthesis.speak(utterance);
+    }
+
+    // EXERCISE 1: EVALUATION & TOGGLES
+    function evaluateRewrite(drillNum) {
+      const input = document.getElementById('rewriteInput' + drillNum).value.trim();
+      const feedback = document.getElementById('feedback' + drillNum);
+
+      if (!input) {
+        feedback.className = 'feedback-live warning';
+        feedback.innerText = 'Please write your proposed diplomatic version before evaluating.';
+        return;
+      }
+
+      const lower = input.toLowerCase();
+      let score = 0;
+      let tips = [];
+
+      // Check for harsh/blunt triggers
+      const harshWords = ['wrong', 'must', 'fix it', 'send now', 'error in your', 'why won\'t you', 'change it'];
+      const foundHarsh = harshWords.filter(w => lower.includes(w));
+
+      if (foundHarsh.length > 0) {
+        tips.push(`Avoid direct/accusatory words like "${foundHarsh.join(', ')}".`);
+      } else {
+        score += 2;
+      }
+
+      // Check for diplomatic softeners & dummy subjects
+      const softeners = ['it looks like', 'it appears', 'might be', 'could we', 'would you be comfortable', 'slight variance', 'to make sure', 'to give you visibility', 'to help us align', 'happy to'];
+      const foundSofteners = softeners.filter(s => lower.includes(s));
+      if (foundSofteners.length > 0) {
+        score += 2;
+      } else {
+        tips.push('Try adding a strategic opener like "It appears that..." or "Would you be comfortable...".');
+      }
+
+      // Check for target domain vocabulary
+      const targetVocab = ['reconcile', 'validate', 'streamline', 'granular', 'breakdown', 'assumptions', 'working file', 'source inputs', 'proprietary', 'lock', 'align', 'variance', 'shed light'];
+      const foundVocab = targetVocab.filter(v => lower.includes(v));
+      if (foundVocab.length > 0) {
+        score += 2;
+      } else {
+        tips.push('Incorporate target lexicon such as "reconcile", "working file", or "granular breakdown".');
+      }
+
+      // Feedback output
+      if (score >= 5) {
+        feedback.className = 'feedback-live success';
+        feedback.innerText = '🌟 Outstanding executive phrasing! Excellent depersonalization and collaborative framing.';
+      } else if (score >= 3) {
+        feedback.className = 'feedback-live success';
+        feedback.innerText = '👍 Good diplomatic tone. Coaching recommendation: ' + (tips[0] || 'Refine the closing offer.');
+      } else {
+        feedback.className = 'feedback-live warning';
+        feedback.innerText = '⚠️ Tone still leans blunt or underspecified. ' + tips.join(' ');
+      }
+    }
+
+    function toggleModelAnswer(drillNum) {
+      const panel = document.getElementById('modelAnswer' + drillNum);
+      panel.classList.toggle('show');
+    }
+
+    // EXERCISE 2: SCENARIO CHECKING
+    function checkScenario(scenNum, selectedOpt) {
+      const expl = document.getElementById('scenExpl' + scenNum);
+
+      if (scenNum === 1) {
+        if (selectedOpt === 'b') {
+          expl.className = 'scenario-explanation correct';
+          expl.innerHTML = '<strong>✅ Master Diplomatic Choice:</strong> Reframes the review away from punitive policing ("not an audit") to mutual defense ("protect us both under new guidelines"). Replaces blame with joint reconciliation.';
+        } else {
+          expl.className = 'scenario-explanation incorrect';
+          expl.innerHTML = '<strong>❌ Sub-optimal:</strong> Option ' + selectedOpt.toUpperCase() + ' confirms the supplier\'s worst fears of being scrutinized or directly attacks their past work, causing further lockdown.';
+        }
+      } else if (scenNum === 2) {
+        if (selectedOpt === 'b') {
+          expl.className = 'scenario-explanation correct';
+          expl.innerHTML = '<strong>✅ Master Diplomatic Choice:</strong> Validates their right to protect IP first ("We completely safeguard your proprietary logic"), then offers low-friction options (redacted exports or a 10-minute screenshare).';
+        } else {
+          expl.className = 'scenario-explanation incorrect';
+          expl.innerHTML = '<strong>❌ Sub-optimal:</strong> Invoking contractual/legal threats (Option A) or probing margin secrets (Option C) destroys commercial rapport and will trigger formal supplier escalation.';
+        }
+      } else if (scenNum === 3) {
+        if (selectedOpt === 'a') {
+          expl.className = 'scenario-explanation correct';
+          expl.innerHTML = '<strong>✅ Master Diplomatic Choice:</strong> Exemplifies "Give-to-Get" transparency by revealing the airline\'s internal 12% ceiling and positioning yourself as their advocate before committee.';
+        } else {
+          expl.className = 'scenario-explanation incorrect';
+          expl.innerHTML = '<strong>❌ Sub-optimal:</strong> Demanding external invoices (Option B) or playing defensive ultimatum poker (Option C) breeds deep distrust.';
+        }
+      }
+    }
+
+    // ROLEPLAY LOGIC
+    function selectCase(caseNum) {
+      state.activeCase = caseNum;
+      document.getElementById('btnCase1').classList.toggle('active', caseNum === 1);
+      document.getElementById('btnCase2').classList.toggle('active', caseNum === 2);
+
+      document.getElementById('briefCase1').style.display = caseNum === 1 ? 'flex' : 'none';
+      document.getElementById('briefCase2').style.display = caseNum === 2 ? 'flex' : 'none';
+    }
+
+    function rateMetric(metricKey, score) {
+      state.scores[metricKey] = score;
+
+      const starContainer = document.querySelector(`.rating-stars[data-metric="${metricKey}"]`);
+      if (starContainer) {
+        const buttons = starContainer.querySelectorAll('.star-btn');
+        buttons.forEach((btn, index) => {
+          btn.classList.toggle('selected', index + 1 === score);
+        });
+      }
+      updateScoreDisplay();
+    }
+
+    function updateScoreDisplay() {
+      const sum = Object.values(state.scores).reduce((a, b) => a + b, 0);
+      document.getElementById('totalScoreVal').innerText = sum;
+
+      const badge = document.getElementById('perfBadge');
+      badge.className = 'performance-badge';
+
+      if (sum >= 23) {
+        badge.classList.add('perf-master');
+        badge.innerText = 'Master Diplomat';
+      } else if (sum >= 18) {
+        badge.classList.add('perf-senior');
+        badge.innerText = 'Senior Negotiator';
+      } else if (sum >= 13) {
+        badge.classList.add('perf-developing');
+        badge.innerText = 'Developing Practitioner';
+      } else {
+        badge.classList.add('perf-risk');
+        badge.innerText = 'Blunt Risk Level';
+      }
+    }
+
+    function resetRubric() {
+      state.scores = { r1: 3, r2: 3, r3: 3, r4: 3, r5: 3 };
+      ['r1', 'r2', 'r3', 'r4', 'r5'].forEach(k => rateMetric(k, 3));
+      document.getElementById('tutorLiveNotes').value = '';
+      document.getElementById('reportContainer').classList.remove('show');
+    }
+
+    function generateReport() {
+      const sum = Object.values(state.scores).reduce((a, b) => a + b, 0);
+      const caseTitle = state.activeCase === 1 ? 'Scenario 1: Reviewing a Flawed Catering Model' : 'Scenario 2: Persuading a Defensive Seating OEM';
+      const notes = document.getElementById('tutorLiveNotes').value.trim() || 'Strong command of technical data. Continued focus on passive voice openers recommended.';
+      const badgeText = document.getElementById('perfBadge').innerText;
+
+      const report = 
+`=============================================================
+COMMERCIAL AVIATION EXECUTIVE COMMUNICATION ASSESSMENT REPORT
+=============================================================
+Simulation: ${caseTitle}
+Roleplay Counterpart: ${state.activeCase === 1 ? 'Marcus Vance (AeroCuisine)' : 'Elena Rostova (SkyComfort)'}
+Overall Competency Band: ${badgeText}
+Composite Score: ${sum} / 25 (${Math.round((sum / 25) * 100)}%)
+
+CRITERIA BREAKDOWN:
+1. Strategic Softener & Alignment Opening : ${state.scores.r1} / 5
+2. Depersonalized Data Phrasing           : ${state.scores.r2} / 5
+3. Give-to-Get Rationale & Trust-Building  : ${state.scores.r3} / 5
+4. Deployment of Tiered Solutions (1/2/3) : ${state.scores.r4} / 5
+5. Executive Tone & Calm De-escalation    : ${state.scores.r5} / 5
+
+TUTOR OBSERVATIONS & ACTION PLAN:
+${notes}
+
+KEY HIGH-LEVERAGE PHRASES MASTERED:
+• "To make sure we are fully aligned with the airline's RFP timeline..."
+• "It appears there is a slight variance in the rate calculations..."
+• "We completely safeguard your proprietary logic; feel free to lock sensitive columns."
+• "Would you be comfortable sharing a 10-minute screen share to reconcile?"
+=============================================================`;
+
+      document.getElementById('reportText').innerText = report;
+      document.getElementById('reportContainer').classList.add('show');
+    }
+
+    function copyReport() {
+      const text = document.getElementById('reportText').innerText;
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(() => alert('Assessment report copied to clipboard!'));
+      } else {
+        const temp = document.createElement('textarea');
+        temp.value = text;
+        document.body.appendChild(temp);
+        temp.select();
+        document.execCommand('copy');
+        document.body.removeChild(temp);
+        alert('Assessment report copied to clipboard!');
+      }
+    }
+  </script>
+</body>
+</html>
